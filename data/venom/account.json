@@ -5,19 +5,19 @@
     "highWater": 51.243797346080015,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.3390616893120346,
-      "SSL.MI": 1.8312927668191599,
-      "BVB.DE": 3.219845782559313,
-      "MANU": 19.89113338569632,
-      "AJAX.AS": 7.750611344946328,
-      "CCP.L": 2.302225498695187,
-      "FENER.IS": 0.03485517424842498,
-      "GSRAY.IS": 0.012232705601865202,
-      "BJKAS.IS": 0.020862661115741074,
-      "TSPOR.IS": 0.012944910674283392,
-      "SCP.LS": 0.9160699064944401,
-      "SLBEN.LS": 6.283901933630875,
-      "FCP.LS": 2.6976533972439225
+      "JUVE.MI": 1.3375435435657694,
+      "SSL.MI": 1.8298991099629265,
+      "BVB.DE": 3.2245216791350146,
+      "MANU": 19.89517515173008,
+      "AJAX.AS": 7.740583756718885,
+      "CCP.L": 2.3051523744392184,
+      "FENER.IS": 0.034864677270412224,
+      "GSRAY.IS": 0.01220980164510763,
+      "BJKAS.IS": 0.02087392505465986,
+      "TSPOR.IS": 0.012957769219752039,
+      "SCP.LS": 0.9144311307413099,
+      "SLBEN.LS": 6.281385064415704,
+      "FCP.LS": 2.701435448769169
     },
     "model": {
       "calibration": 61,
@@ -3497,6 +3497,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude FCP.LS per segnale difensivo",
       "detail": "chiude FCP.LS per segnale difensivo",
       "tag": "AUTO"
@@ -3790,14 +3795,9 @@
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,50 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-11-28T09:28:05.751Z"
+  "updatedAt": "2026-11-28T17:49:48.562Z"
 }
