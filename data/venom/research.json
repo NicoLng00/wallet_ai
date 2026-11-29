@@ -3640,6 +3640,10 @@
             {
               "returnPct": -0.09165355578516919,
               "at": "2026-11-28T09:28:05.443Z"
+            },
+            {
+              "returnPct": -0.07092322670811482,
+              "at": "2026-11-29T13:13:11.934Z"
             }
           ]
         }
@@ -3689,22 +3693,6 @@
     },
     "tradeEpisodes": {
       "bollinger_reversion@1D": [
-        {
-          "tradeId": "SIM-0360580",
-          "symbol": "SCP.LS",
-          "returnPct": 1.9905491518243386,
-          "outcomeTag": "forced_win",
-          "snapshot": {
-            "strategyKey": "bollinger_reversion@1D",
-            "entryPrice": 0.9750452944551812,
-            "confidence": 80,
-            "score": 90,
-            "tier": "forced",
-            "volatilityRegime": "normal",
-            "aiEngine": "gemini"
-          },
-          "at": "2026-09-29T13:59:20.580Z"
-        },
         {
           "tradeId": "SIM-6685847",
           "symbol": "SCP.LS",
@@ -4488,6 +4476,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-11-28T09:28:05.444Z"
+        },
+        {
+          "tradeId": "SIM-7991936",
+          "symbol": "FCP.LS",
+          "returnPct": -0.07092322670811482,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "bollinger_reversion@1D",
+            "entryPrice": 2.7016977958288626,
+            "confidence": 78,
+            "score": 90,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-11-29T13:13:11.936Z"
         }
       ],
       "engulfing@1D": [
@@ -24519,5 +24523,5 @@
       }
     }
   },
-  "updatedAt": "2026-11-29T03:56:41.856Z"
+  "updatedAt": "2026-11-29T13:13:12.272Z"
 }
