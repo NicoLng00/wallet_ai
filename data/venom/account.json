@@ -5,19 +5,19 @@
     "highWater": 51.243797346080015,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.3381513976639166,
-      "SSL.MI": 1.8307531472092902,
-      "BVB.DE": 3.2247122687683905,
-      "MANU": 19.868334488804145,
-      "AJAX.AS": 7.731038508224414,
-      "CCP.L": 2.3048572803732466,
-      "FENER.IS": 0.03489646141897479,
-      "GSRAY.IS": 0.012227212794603275,
-      "BJKAS.IS": 0.020891052298243395,
-      "TSPOR.IS": 0.012957544627423368,
-      "SCP.LS": 0.9138412414995907,
-      "SLBEN.LS": 6.279529684755513,
-      "FCP.LS": 2.6997816645761588
+      "JUVE.MI": 1.3373320930852883,
+      "SSL.MI": 1.8288669237682327,
+      "BVB.DE": 3.221300668012162,
+      "MANU": 19.876736285266645,
+      "AJAX.AS": 7.739130894972271,
+      "CCP.L": 2.3069477426177833,
+      "FENER.IS": 0.03490674013793725,
+      "GSRAY.IS": 0.012220669429719652,
+      "BJKAS.IS": 0.02087177299431313,
+      "TSPOR.IS": 0.012946860280625427,
+      "SCP.LS": 0.9138846475900534,
+      "SLBEN.LS": 6.28358393049623,
+      "FCP.LS": 2.70282786652208
     },
     "model": {
       "calibration": 61,
@@ -3531,6 +3531,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude FCP.LS per segnale difensivo",
       "detail": "chiude FCP.LS per segnale difensivo",
       "tag": "AUTO"
@@ -3819,19 +3829,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.141149 FCP.LS",
       "detail": "0,38 € · fill simulato 2,66 € · SIM-1622402",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-11-29T13:13:12.266Z"
+  "updatedAt": "2026-11-29T21:24:33.908Z"
 }
