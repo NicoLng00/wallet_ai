@@ -1,48 +1,47 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.055590080357454,
+    "cash": 51.24344733519704,
     "highWater": 51.243797346080015,
-    "positions": {
-      "FCP.LS": {
-        "quantity": 0.1389724535750711,
-        "averagePrice": 2.6983764793173917,
-        "stopLoss": 2.616947866335868,
-        "takeProfit": 2.8408765520350583,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 2.6983764793173917,
-          "confidence": 78,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-11-30T02:51:18.161Z"
-      }
-    },
+    "positions": {},
     "market": {
-      "JUVE.MI": 1.3378508859154385,
-      "SSL.MI": 1.8325000135000609,
-      "BVB.DE": 3.2227850493361854,
-      "MANU": 19.893023925369018,
-      "AJAX.AS": 7.734929707903457,
-      "CCP.L": 2.306561019966003,
-      "FENER.IS": 0.0348711835355993,
-      "GSRAY.IS": 0.01223446537480282,
-      "BJKAS.IS": 0.020909893727110926,
-      "TSPOR.IS": 0.012955981757677353,
-      "SCP.LS": 0.914376889427755,
-      "SLBEN.LS": 6.282387239157289,
-      "FCP.LS": 2.6983764793173917
+      "JUVE.MI": 1.2829177025673217,
+      "SSL.MI": 1.824996424464439,
+      "BVB.DE": 3.178521372966822,
+      "MANU": 19.8879413899122,
+      "AJAX.AS": 7.7097004255180295,
+      "CCP.L": 2.2997220470726654,
+      "FENER.IS": 0.03475428244186076,
+      "GSRAY.IS": 0.012412260174878339,
+      "BJKAS.IS": 0.02070785356584602,
+      "TSPOR.IS": 0.013143538570490677,
+      "SCP.LS": 0.9138069890749707,
+      "SLBEN.LS": 6.135581839271587,
+      "FCP.LS": 2.7009471674674144
     },
     "model": {
       "calibration": 61,
-      "outcomes": 103,
-      "wins": 53
+      "outcomes": 104,
+      "wins": 54
     },
     "trades": [
+      {
+        "id": "SIM-4934656",
+        "symbol": "FCP.LS",
+        "side": "sell",
+        "quantity": 0.1389724535750711,
+        "price": 2.7009471674674144,
+        "notional": 0.37535725483958504,
+        "realizedPnl": 0.00035725483958501565,
+        "origin": "Autopilot (Gemini)",
+        "at": "2026-11-30T13:22:14.656Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-7078161",
         "symbol": "FCP.LS",
@@ -3566,6 +3565,26 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude FCP.LS per segnale difensivo",
+      "detail": "chiude FCP.LS per segnale difensivo",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot (Gemini): vendita demo 0.138972 FCP.LS",
+      "detail": "0,38 € · fill simulato 2,70 € · SIM-4934656",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -3844,29 +3863,9 @@
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude FCP.LS per segnale difensivo",
-      "detail": "chiude FCP.LS per segnale difensivo",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.141149 FCP.LS",
-      "detail": "0,38 € · fill simulato 2,66 € · SIM-7582009",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-11-30T02:51:18.458Z"
+  "updatedAt": "2026-11-30T13:22:15.237Z"
 }
