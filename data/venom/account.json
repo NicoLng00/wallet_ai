@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.243090080357454,
+    "cash": 51.055590080357454,
     "highWater": 51.243797346080015,
-    "positions": {},
+    "positions": {
+      "FCP.LS": {
+        "quantity": 0.1389724535750711,
+        "averagePrice": 2.6983764793173917,
+        "stopLoss": 2.616947866335868,
+        "takeProfit": 2.8408765520350583,
+        "strategyKey": "bollinger_reversion@1D",
+        "decisionSnapshot": {
+          "strategyKey": "bollinger_reversion@1D",
+          "entryPrice": 2.6983764793173917,
+          "confidence": 78,
+          "score": 90,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-11-30T02:51:18.161Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.3373320930852883,
-      "SSL.MI": 1.8288669237682327,
-      "BVB.DE": 3.221300668012162,
-      "MANU": 19.876736285266645,
-      "AJAX.AS": 7.739130894972271,
-      "CCP.L": 2.3069477426177833,
-      "FENER.IS": 0.03490674013793725,
-      "GSRAY.IS": 0.012220669429719652,
-      "BJKAS.IS": 0.02087177299431313,
-      "TSPOR.IS": 0.012946860280625427,
-      "SCP.LS": 0.9138846475900534,
-      "SLBEN.LS": 6.28358393049623,
-      "FCP.LS": 2.70282786652208
+      "JUVE.MI": 1.3378508859154385,
+      "SSL.MI": 1.8325000135000609,
+      "BVB.DE": 3.2227850493361854,
+      "MANU": 19.893023925369018,
+      "AJAX.AS": 7.734929707903457,
+      "CCP.L": 2.306561019966003,
+      "FENER.IS": 0.0348711835355993,
+      "GSRAY.IS": 0.01223446537480282,
+      "BJKAS.IS": 0.020909893727110926,
+      "TSPOR.IS": 0.012955981757677353,
+      "SCP.LS": 0.914376889427755,
+      "SLBEN.LS": 6.282387239157289,
+      "FCP.LS": 2.6983764793173917
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 53
     },
     "trades": [
+      {
+        "id": "SIM-7078161",
+        "symbol": "FCP.LS",
+        "side": "buy",
+        "quantity": 0.1389724535750711,
+        "price": 2.6983764793173917,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-11-30T02:51:18.161Z",
+        "stopLoss": 2.616947866335868,
+        "takeProfit": 2.8408765520350583,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-7991936",
         "symbol": "FCP.LS",
@@ -3531,6 +3566,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
+      "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.138972 FCP.LS",
+      "detail": "0,38 € · fill simulato 2,70 € · SIM-7078161",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -3814,24 +3864,9 @@
       "title": "Autopilot (Gemini): vendita demo 0.141149 FCP.LS",
       "detail": "0,38 € · fill simulato 2,66 € · SIM-7582009",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.141149 FCP.LS",
-      "detail": "0,38 € · fill simulato 2,66 € · SIM-1622402",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-11-29T21:24:33.908Z"
+  "updatedAt": "2026-11-30T02:51:18.458Z"
 }
