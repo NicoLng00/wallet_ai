@@ -1,26 +1,9 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 49.0242769369862,
+    "cash": 49.01590758802579,
     "highWater": 50.164369507024865,
     "positions": {
-      "PEP": {
-        "quantity": 0.002801462723502432,
-        "averagePrice": 132.1082952,
-        "stopLoss": 128.92222298669083,
-        "takeProfit": 137.683921573291,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 132.1082952,
-          "confidence": 80,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-11-28T04:17:03.383Z"
-      },
       "QQQ": {
         "quantity": 0.000619918788199239,
         "averagePrice": 594.76920162,
@@ -105,62 +88,113 @@
           "aiEngine": "gemini"
         },
         "openedAt": "2026-12-03T13:28:21.967Z"
+      },
+      "PEP": {
+        "quantity": 0.0028621383967440154,
+        "averagePrice": 128.92565531999998,
+        "stopLoss": 125.8513679054492,
+        "takeProfit": 134.30565829546384,
+        "strategyKey": "bollinger_reversion@1D",
+        "decisionSnapshot": {
+          "strategyKey": "bollinger_reversion@1D",
+          "entryPrice": 128.92565531999998,
+          "confidence": 80,
+          "score": 90,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-04T08:21:19.254Z"
       }
     },
     "market": {
-      "AAPL": 323.5429107,
-      "NVDA": 139.87157832,
-      "SPY": 681.15946716,
-      "QQQ": 614.22909156,
-      "BTCUSD": 47936.346282,
-      "TSLA": 391.43206854,
+      "AAPL": 320.5351842,
+      "NVDA": 139.14655524,
+      "SPY": 683.0998917599999,
+      "QQQ": 621.1645651199999,
+      "BTCUSD": 46609.521552,
+      "TSLA": 392.53430832,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1407.75968106,
+      "ETHUSD": 1424.66961516,
       "WTI": 72.8,
-      "TLT": 73.5680988,
-      "EURUSD": 1.084709287063974,
+      "TLT": 73.81042284,
+      "EURUSD": 1.0820964970372198,
       "ES": 7730,
-      "MSFT": 439.32508524,
-      "GOOGL": 268.85544678,
-      "AMZN": 241.97266782000003,
-      "META": 595.8278478,
-      "JPM": 299.7116406,
-      "V": 399.28670766,
-      "MA": 619.69599414,
-      "UNH": 331.1947305,
-      "HD": 328.50276498,
-      "PG": 160.70665392,
-      "JNJ": 246.63751218,
-      "KO": 87.19386948,
-      "PEP": 130.32985122,
-      "DIS": 121.0923531,
-      "NFLX": 55.498741200000005,
-      "ADBE": 205.40987586,
-      "CRM": 177.34705722,
-      "ORCL": 98.81910414,
-      "INTC": 55.775313,
-      "AMD": 422.0024715,
-      "COST": 1005.1448927399999,
-      "WMT": 116.75017584,
-      "BAC": 44.712441,
-      "XOM": 150.32599236000001,
-      "CVX": 198.82746702,
-      "PFE": 26.37573066,
-      "ABBV": 263.8494972,
-      "MRK": 131.57442432,
-      "T": 21.249933300000002,
-      "VZ": 44.085544920000004,
-      "CSCO": 93.51814464,
-      "IBM": 232.92876996,
-      "NKE": 32.69078676,
-      "MCD": 256.8430116
+      "MSFT": 431.67129852,
+      "GOOGL": 269.57854571999997,
+      "AMZN": 239.14687895999995,
+      "META": 579.90207132,
+      "JPM": 296.56320012000003,
+      "V": 397.68172355999997,
+      "MA": 616.2389415600001,
+      "UNH": 335.43219204,
+      "HD": 327.94672284,
+      "PG": 161.8617198,
+      "JNJ": 244.32201815999997,
+      "KO": 87.65392019999999,
+      "PEP": 128.92565531999998,
+      "DIS": 120.09095339999999,
+      "NFLX": 55.244610959999996,
+      "ADBE": 201.28519092,
+      "CRM": 169.00526015999998,
+      "ORCL": 99.51977507999999,
+      "INTC": 58.275763919999996,
+      "AMD": 453.22205676,
+      "COST": 1012.1648143199999,
+      "WMT": 116.47759728,
+      "BAC": 43.88702868,
+      "XOM": 149.12718084,
+      "CVX": 196.22094756,
+      "PFE": 26.171418239999998,
+      "ABBV": 263.9320992,
+      "MRK": 131.919843,
+      "T": 21.15338148,
+      "VZ": 43.831580759999994,
+      "CSCO": 100.78583592,
+      "IBM": 253.83133644,
+      "NKE": 33.33344124,
+      "MCD": 259.681092
     },
     "model": {
-      "calibration": 60,
-      "outcomes": 106,
+      "calibration": 59,
+      "outcomes": 107,
       "wins": 50
     },
     "trades": [
+      {
+        "id": "SIM-2479254",
+        "symbol": "PEP",
+        "side": "buy",
+        "quantity": 0.0028621383967440154,
+        "price": 128.92565531999998,
+        "notional": 0.3690030684167563,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-04T08:21:19.254Z",
+        "stopLoss": 125.8513679054492,
+        "takeProfit": 134.30565829546384,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
+      {
+        "id": "SIM-2479244",
+        "symbol": "PEP",
+        "side": "sell",
+        "quantity": 0.002801462723502432,
+        "price": 128.92565531999998,
+        "notional": 0.36118041748210294,
+        "realizedPnl": -0.008916046986152282,
+        "origin": "Autopilot chiusura per limite di tempo",
+        "at": "2026-12-04T08:21:19.244Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-4501967",
         "symbol": "DIS",
@@ -3871,6 +3905,26 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude PEP per limite di detenzione (6g) · apre PEP forzato (nessun trade ancora oggi, score 90)",
+      "detail": "chiude PEP per limite di detenzione (6g); apre PEP forzato (nessun trade ancora oggi, score 90)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.002862 PEP",
+      "detail": "0,37 € · fill simulato 128,93 € · SIM-2479254",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.002801 PEP",
+      "detail": "0,36 € · fill simulato 128,93 € · SIM-2479244",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: apre DIS forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre DIS forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4149,29 +4203,9 @@
       "title": "Autopilot: monitora",
       "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: apre PEP forzato (nessun trade ancora oggi, score 90)",
-      "detail": "apre PEP forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.002910 PEP",
-      "detail": "0,37 € · fill simulato 128,00 € · SIM-6223360",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: chiude DIS per limite di detenzione (6g)",
-      "detail": "chiude DIS per limite di detenzione (6g)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-03T13:28:22.443Z"
+  "updatedAt": "2026-12-04T08:21:19.683Z"
 }
