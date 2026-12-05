@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.463546356794142,
-      "SSL.MI": 1.8469061247021343,
-      "BVB.DE": 3.1306358622881882,
-      "MANU": 19.17829844081138,
-      "AJAX.AS": 7.709189281566523,
-      "CCP.L": 2.3085124584211063,
-      "FENER.IS": 0.03238997166987758,
-      "GSRAY.IS": 0.011954062991260249,
-      "BJKAS.IS": 0.018488178215777824,
-      "TSPOR.IS": 0.012859674703915525,
-      "SCP.LS": 0.9255545931135093,
-      "SLBEN.LS": 6.266261034500501,
-      "FCP.LS": 2.5986203038114066
+      "JUVE.MI": 1.4663721702470622,
+      "SSL.MI": 1.8447971975361057,
+      "BVB.DE": 3.131164127232946,
+      "MANU": 19.19904082831111,
+      "AJAX.AS": 7.69298667597672,
+      "CCP.L": 2.305928590340809,
+      "FENER.IS": 0.03245228751527711,
+      "GSRAY.IS": 0.011965330204410594,
+      "BJKAS.IS": 0.018464757217879095,
+      "TSPOR.IS": 0.012875046289935325,
+      "SCP.LS": 0.9255402634102453,
+      "SLBEN.LS": 6.2524471451393016,
+      "FCP.LS": 2.5988833377588447
     },
     "model": {
       "calibration": 61,
@@ -3735,6 +3735,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4023,19 +4033,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS, JUVE.MI, SSL.MI.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude FCP.LS per segnale difensivo · chiude CCP.L per segnale difensivo · apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "detail": "chiude FCP.LS per segnale difensivo; chiude CCP.L per segnale difensivo; apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.135890 FCP.LS",
-      "detail": "0,38 € · fill simulato 2,76 € · SIM-7703301",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-05T09:49:55.451Z"
+  "updatedAt": "2026-12-05T18:44:23.257Z"
 }
