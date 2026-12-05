@@ -112,10 +112,10 @@
       "NVDA": 128.23309443,
       "SPY": 672.6024882400001,
       "QQQ": 604.54592123,
-      "BTCUSD": 41335.565235,
+      "BTCUSD": 39684.729274000005,
       "TSLA": 379.35970195,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1299.76310691,
+      "ETHUSD": 1201.37808741,
       "WTI": 72.8,
       "TLT": 74.37537953,
       "EURUSD": 1.0824818711348632,
@@ -3939,6 +3939,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude QQQ per limite di detenzione (6g)",
       "detail": "chiude QQQ per limite di detenzione (6g)",
       "tag": "AUTO"
@@ -4232,14 +4237,9 @@
       "title": "Feedback salvato nel calibratore",
       "detail": "P&L realizzato 0,02 €. Il modello adatta solo il peso di confidenza locale.",
       "tag": "LEARN"
-    },
-    {
-      "title": "Take Profit: vendita demo 0.000565 SPY",
-      "detail": "0,37 € · fill simulato 658,10 € · SIM-1910598",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-05T07:50:43.348Z"
+  "updatedAt": "2026-12-05T16:54:23.542Z"
 }
