@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.463185105651637,
-      "SSL.MI": 1.8444559000345493,
-      "BVB.DE": 3.1299842357256518,
-      "MANU": 19.173057235755323,
-      "AJAX.AS": 7.69795627989396,
-      "CCP.L": 2.3106683802154597,
-      "FENER.IS": 0.03244264968345096,
-      "GSRAY.IS": 0.011952307441748567,
-      "BJKAS.IS": 0.018493527097375926,
-      "TSPOR.IS": 0.012858619426924588,
-      "SCP.LS": 0.9236729942121538,
-      "SLBEN.LS": 6.263625704613291,
-      "FCP.LS": 2.601785126705236
+      "JUVE.MI": 1.46492711569813,
+      "SSL.MI": 1.8443373734127482,
+      "BVB.DE": 3.1334218449063016,
+      "MANU": 19.182379545102712,
+      "AJAX.AS": 7.689987815404716,
+      "CCP.L": 2.3083757447192257,
+      "FENER.IS": 0.03245697926941344,
+      "GSRAY.IS": 0.011950172030082352,
+      "BJKAS.IS": 0.018506509274076793,
+      "TSPOR.IS": 0.012884759483294879,
+      "SCP.LS": 0.9247125517479616,
+      "SLBEN.LS": 6.256708690403125,
+      "FCP.LS": 2.6003893586809292
     },
     "model": {
       "calibration": 61,
@@ -3769,6 +3769,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4057,19 +4067,9 @@
       "title": "Feedback salvato nel calibratore",
       "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
       "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.138882 FCP.LS",
-      "detail": "0,37 € · fill simulato 2,70 € · SIM-8085444",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-06T08:13:52.502Z"
+  "updatedAt": "2026-12-06T17:18:28.484Z"
 }
