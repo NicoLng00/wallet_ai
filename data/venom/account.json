@@ -23,19 +23,19 @@
       }
     },
     "market": {
-      "JUVE.MI": 1.4625308095769174,
-      "SSL.MI": 1.8443709428432158,
-      "BVB.DE": 3.1308713221190088,
-      "MANU": 19.185908530888582,
-      "AJAX.AS": 7.700510092231171,
-      "CCP.L": 2.3120930669214417,
-      "FENER.IS": 0.03242858474621141,
-      "GSRAY.IS": 0.011952924100489551,
-      "BJKAS.IS": 0.01849098340096347,
-      "TSPOR.IS": 0.012863867293719099,
-      "SCP.LS": 0.924855216132668,
-      "SLBEN.LS": 6.266910514179301,
-      "FCP.LS": 2.6029086040808926
+      "JUVE.MI": 1.5183025059401403,
+      "SSL.MI": 1.878295174897338,
+      "BVB.DE": 3.131509877709528,
+      "MANU": 19.528801000328375,
+      "AJAX.AS": 7.731310579108709,
+      "CCP.L": 2.281964213002029,
+      "FENER.IS": 0.030844556085439317,
+      "GSRAY.IS": 0.011956112465054215,
+      "BJKAS.IS": 0.018308017440999545,
+      "TSPOR.IS": 0.013234632281679858,
+      "SCP.LS": 0.9140446095090077,
+      "SLBEN.LS": 6.196544503391923,
+      "FCP.LS": 2.6038082106041918
     },
     "model": {
       "calibration": 61,
@@ -3804,6 +3804,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 84)",
       "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 84)",
       "tag": "AUTO"
@@ -4097,14 +4102,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.138802 FCP.LS",
       "detail": "0,38 € · fill simulato 2,70 € · SIM-4601641",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-07T04:39:33.532Z"
+  "updatedAt": "2026-12-07T16:21:41.265Z"
 }
