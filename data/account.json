@@ -1,26 +1,9 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 48.83971466554732,
+    "cash": 49.02376731754307,
     "highWater": 50.164369507024865,
     "positions": {
-      "TSLA": {
-        "quantity": 0.0009709882765726732,
-        "averagePrice": 379.91377845,
-        "stopLoss": 360.2994966594029,
-        "takeProfit": 414.2387715835449,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 379.91377845,
-          "confidence": 67,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-01T12:16:17.591Z"
-      },
       "NKE": {
         "quantity": 0.01134792483055089,
         "averagePrice": 32.50825136,
@@ -129,10 +112,10 @@
       "NVDA": 128.28348246000002,
       "SPY": 672.86678128,
       "QQQ": 604.78347206,
-      "BTCUSD": 43370.186214,
+      "BTCUSD": 43334.14374,
       "TSLA": 379.5087679,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1345.5487293600002,
+      "ETHUSD": 1350.8996505,
       "WTI": 72.8,
       "TLT": 74.40460466,
       "EURUSD": 1.0820566867857073,
@@ -174,10 +157,27 @@
     },
     "model": {
       "calibration": 60,
-      "outcomes": 109,
+      "outcomes": 110,
       "wins": 52
     },
     "trades": [
+      {
+        "id": "SIM-8011069",
+        "symbol": "TSLA",
+        "side": "sell",
+        "quantity": 0.0009709882765726732,
+        "price": 379.5087679,
+        "notional": 0.3684985644874396,
+        "realizedPnl": -0.00039326049593823675,
+        "origin": "Autopilot chiusura per limite di tempo",
+        "at": "2026-12-07T12:53:31.069Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-1612537",
         "symbol": "QQQ",
@@ -4007,6 +4007,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude TSLA per limite di detenzione (6g)",
+      "detail": "chiude TSLA per limite di detenzione (6g)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.000971 TSLA",
+      "detail": "0,37 € · fill simulato 379,51 € · SIM-8011069",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: apre QQQ forzato (nessun trade ancora oggi, score 82)",
       "detail": "apre QQQ forzato (nessun trade ancora oggi, score 82)",
       "tag": "AUTO"
@@ -4290,24 +4305,9 @@
       "title": "Autopilot: monitora",
       "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,02 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Take Profit: vendita demo 0.003453 DIS",
-      "detail": "0,40 € · fill simulato 114,70 € · SIM-8926033",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-07T02:46:53.870Z"
+  "updatedAt": "2026-12-07T12:53:31.465Z"
 }
