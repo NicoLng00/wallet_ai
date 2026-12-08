@@ -3710,6 +3710,20 @@
             {
               "returnPct": 0.17064889489846496,
               "at": "2026-12-06T08:13:52.304Z"
+            },
+            {
+              "returnPct": -0.3535340447557435,
+              "at": "2026-12-08T16:57:30.770Z"
+            }
+          ]
+        }
+      },
+      "FENER.IS": {
+        "engulfing@1D": {
+          "trades": [
+            {
+              "returnPct": -4.464754112316396,
+              "at": "2026-12-08T16:57:30.764Z"
             }
           ]
         }
@@ -4678,6 +4692,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-09-10T11:33:30.942Z"
+        },
+        {
+          "tradeId": "SIM-9050766",
+          "symbol": "FENER.IS",
+          "returnPct": -4.464754112316396,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "engulfing@1D",
+            "entryPrice": 0.03227826114406371,
+            "confidence": 50,
+            "score": 75,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-08T16:57:30.766Z"
         }
       ],
       "macd_cross@1D": [
@@ -4856,6 +4886,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-06T08:13:52.305Z"
+        },
+        {
+          "tradeId": "SIM-9050772",
+          "symbol": "CCP.L",
+          "returnPct": -0.3535340447557435,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "macd_cross@1D",
+            "entryPrice": 2.3120930669214417,
+            "confidence": 50,
+            "score": 84,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-08T16:57:30.772Z"
         }
       ]
     },
@@ -4889,23 +4935,23 @@
           "version": 1,
           "strategyKey": "engulfing@1D",
           "failureMode": "forced_loss",
-          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di engulfing@1D, 6 (75%) hanno chiuso in perdita (rendimento medio -0.48%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
+          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di engulfing@1D, 6 (75%) hanno chiuso in perdita (rendimento medio -1.22%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
           "dominantRegime": "normal",
           "sampleSize": 8,
           "occurrences": 6,
-          "avgReturn": -0.479,
+          "avgReturn": -1.219,
           "supportingTradeIds": [
-            "SIM-6151692",
             "SIM-9434878",
             "SIM-1366311",
             "SIM-0410297",
             "SIM-4266095",
-            "SIM-0010942"
+            "SIM-0010942",
+            "SIM-9050766"
           ],
           "createdAt": "2026-09-01T05:42:46.311Z",
           "supersedes": null,
           "active": true,
-          "updatedAt": "2026-09-10T11:33:30.942Z"
+          "updatedAt": "2026-12-08T16:57:30.766Z"
         }
       ],
       "macd_cross@1D": [
@@ -4914,21 +4960,21 @@
           "version": 1,
           "strategyKey": "macd_cross@1D",
           "failureMode": "forced_loss",
-          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di macd_cross@1D, 4 (50%) hanno chiuso in perdita (rendimento medio -0.36%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
+          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di macd_cross@1D, 4 (50%) hanno chiuso in perdita (rendimento medio -0.44%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
           "dominantRegime": "normal",
           "sampleSize": 8,
           "occurrences": 4,
-          "avgReturn": -0.364,
+          "avgReturn": -0.438,
           "supportingTradeIds": [
-            "SIM-4770197",
             "SIM-9854412",
             "SIM-1074313",
-            "SIM-7703296"
+            "SIM-7703296",
+            "SIM-9050772"
           ],
           "createdAt": "2026-11-08T07:59:30.198Z",
           "supersedes": null,
           "active": true,
-          "updatedAt": "2026-12-06T08:13:52.306Z"
+          "updatedAt": "2026-12-08T16:57:30.772Z"
         }
       ]
     }
@@ -24578,5 +24624,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-08T05:16:19.219Z"
+  "updatedAt": "2026-12-08T16:57:31.108Z"
 }
