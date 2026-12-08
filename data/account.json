@@ -1,26 +1,9 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 48.839928190102285,
+    "cash": 49.012539143382114,
     "highWater": 50.164369507024865,
     "positions": {
-      "NKE": {
-        "quantity": 0.01134792483055089,
-        "averagePrice": 32.50825136,
-        "stopLoss": 30.83896517705148,
-        "takeProfit": 35.429502180159915,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 32.50825136,
-          "confidence": 75,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-02T11:07:21.173Z"
-      },
       "DIS": {
         "quantity": 0.0030478066150316325,
         "averagePrice": 121.0923531,
@@ -129,10 +112,10 @@
       "NVDA": 120.43913752,
       "SPY": 663.66225744,
       "QQQ": 592.81787136,
-      "BTCUSD": 43202.375424,
+      "BTCUSD": 43789.524272,
       "TSLA": 338.77936352,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1318.5172821600001,
+      "ETHUSD": 1330.92287224,
       "WTI": 72.8,
       "TLT": 74.20346648,
       "EURUSD": 1.0866069177742814,
@@ -173,11 +156,28 @@
       "MCD": 261.42848472
     },
     "model": {
-      "calibration": 60,
-      "outcomes": 110,
+      "calibration": 59,
+      "outcomes": 111,
       "wins": 52
     },
     "trades": [
+      {
+        "id": "SIM-8562410",
+        "symbol": "NKE",
+        "side": "sell",
+        "quantity": 0.01134792483055089,
+        "price": 31.464920239999998,
+        "notional": 0.3570615496827993,
+        "realizedPnl": -0.011839643123134526,
+        "origin": "Autopilot chiusura per limite di tempo",
+        "at": "2026-12-08T14:02:42.410Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-8259992",
         "symbol": "TSLA",
@@ -4041,6 +4041,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude NKE per limite di detenzione (6g)",
+      "detail": "chiude NKE per limite di detenzione (6g)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.011348 NKE",
+      "detail": "0,36 € · fill simulato 31,46 € · SIM-8562410",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4324,24 +4339,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.003233 DIS",
       "detail": "0,37 € · fill simulato 114,46 € · SIM-2203536",
       "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: apre ES forzato (nessun trade ancora oggi, score 90)",
-      "detail": "apre ES forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-08T02:51:00.548Z"
+  "updatedAt": "2026-12-08T14:02:42.779Z"
 }
