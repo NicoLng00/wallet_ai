@@ -1,7 +1,7 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.031930400661,
+    "cash": 50.844430400661,
     "highWater": 51.25705388675779,
     "positions": {
       "CCP.L": {
@@ -20,22 +20,39 @@
           "aiEngine": "gemini"
         },
         "openedAt": "2026-12-07T04:39:33.324Z"
+      },
+      "FENER.IS": {
+        "quantity": 11.617726194304808,
+        "averagePrice": 0.03227826114406371,
+        "stopLoss": 0.03176180896575869,
+        "takeProfit": 0.03318205245609749,
+        "strategyKey": "engulfing@1D",
+        "decisionSnapshot": {
+          "strategyKey": "engulfing@1D",
+          "entryPrice": 0.03227826114406371,
+          "confidence": 50,
+          "score": 75,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-08T05:16:18.954Z"
       }
     },
     "market": {
-      "JUVE.MI": 1.5183025059401403,
-      "SSL.MI": 1.878295174897338,
-      "BVB.DE": 3.131509877709528,
-      "MANU": 19.528801000328375,
-      "AJAX.AS": 7.731310579108709,
-      "CCP.L": 2.281964213002029,
-      "FENER.IS": 0.030844556085439317,
-      "GSRAY.IS": 0.011956112465054215,
-      "BJKAS.IS": 0.018308017440999545,
-      "TSPOR.IS": 0.013234632281679858,
-      "SCP.LS": 0.9140446095090077,
-      "SLBEN.LS": 6.196544503391923,
-      "FCP.LS": 2.6038082106041918
+      "JUVE.MI": 1.4643819456465783,
+      "SSL.MI": 1.8457238222295393,
+      "BVB.DE": 3.1287743374834687,
+      "MANU": 19.58227116705544,
+      "AJAX.AS": 7.704024945479249,
+      "CCP.L": 2.3045658618211973,
+      "FENER.IS": 0.03227826114406371,
+      "GSRAY.IS": 0.011900977503263846,
+      "BJKAS.IS": 0.01841093440730209,
+      "TSPOR.IS": 0.012796614587857682,
+      "SCP.LS": 0.9242459668314984,
+      "SLBEN.LS": 6.26519051963695,
+      "FCP.LS": 2.6015565561504608
     },
     "model": {
       "calibration": 61,
@@ -43,6 +60,23 @@
       "wins": 57
     },
     "trades": [
+      {
+        "id": "SIM-6978954",
+        "symbol": "FENER.IS",
+        "side": "buy",
+        "quantity": 11.617726194304808,
+        "price": 0.03227826114406371,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-08T05:16:18.954Z",
+        "stopLoss": 0.03176180896575869,
+        "takeProfit": 0.03318205245609749,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "engulfing@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-8373324",
         "symbol": "CCP.L",
@@ -3804,6 +3838,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre FENER.IS forzato (nessun trade ancora oggi, score 75)",
+      "detail": "apre FENER.IS forzato (nessun trade ancora oggi, score 75)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 11.617726 FENER.IS",
+      "detail": "0,38 € · fill simulato 0,03 € · SIM-6978954",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4092,19 +4136,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.138802 FCP.LS",
-      "detail": "0,38 € · fill simulato 2,70 € · SIM-4601641",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-07T16:21:41.265Z"
+  "updatedAt": "2026-12-08T05:16:19.211Z"
 }
