@@ -3718,6 +3718,10 @@
             {
               "returnPct": 0.01107729823062764,
               "at": "2026-12-09T15:32:10.744Z"
+            },
+            {
+              "returnPct": 0.13307060231326417,
+              "at": "2026-12-10T22:25:20.874Z"
             }
           ]
         }
@@ -4922,6 +4926,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-09T15:32:10.745Z"
+        },
+        {
+          "tradeId": "SIM-1520876",
+          "symbol": "CCP.L",
+          "returnPct": 0.13307060231326417,
+          "outcomeTag": "forced_win",
+          "snapshot": {
+            "strategyKey": "macd_cross@1D",
+            "entryPrice": 2.304687478117537,
+            "confidence": 52,
+            "score": 81,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-10T22:25:20.876Z"
         }
       ]
     },
@@ -24644,5 +24664,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-10T05:58:04.908Z"
+  "updatedAt": "2026-12-10T22:25:21.100Z"
 }
