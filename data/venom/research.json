@@ -3274,6 +3274,10 @@
             {
               "returnPct": 1.208705968868317,
               "at": "2026-11-10T20:01:36.916Z"
+            },
+            {
+              "returnPct": 1.2951750743721848,
+              "at": "2026-12-12T20:09:13.062Z"
             }
           ]
         }
@@ -3743,22 +3747,6 @@
     },
     "tradeEpisodes": {
       "bollinger_reversion@1D": [
-        {
-          "tradeId": "SIM-5988310",
-          "symbol": "SCP.LS",
-          "returnPct": 0.011565305988340725,
-          "outcomeTag": "forced_win",
-          "snapshot": {
-            "strategyKey": "bollinger_reversion@1D",
-            "entryPrice": 0.9794884386322974,
-            "confidence": 80,
-            "score": 90,
-            "tier": "forced",
-            "volatilityRegime": "normal",
-            "aiEngine": "gemini"
-          },
-          "at": "2026-10-04T14:59:48.310Z"
-        },
         {
           "tradeId": "SIM-3229954",
           "symbol": "SCP.LS",
@@ -4542,6 +4530,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-04T18:56:42.226Z"
+        },
+        {
+          "tradeId": "SIM-6153063",
+          "symbol": "BVB.DE",
+          "returnPct": 1.2951750743721848,
+          "outcomeTag": "forced_win",
+          "snapshot": {
+            "strategyKey": "bollinger_reversion@1D",
+            "entryPrice": 3.101122028020752,
+            "confidence": 57,
+            "score": 77,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-12T20:09:13.063Z"
         }
       ],
       "engulfing@1D": [
@@ -4986,7 +4990,7 @@
           "createdAt": "2026-09-13T06:22:03.691Z",
           "supersedes": null,
           "active": true,
-          "updatedAt": "2026-12-04T18:56:42.226Z"
+          "updatedAt": "2026-12-12T20:09:13.063Z"
         }
       ],
       "engulfing@1D": [
@@ -24684,5 +24688,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-12T04:31:58.651Z"
+  "updatedAt": "2026-12-12T20:09:13.203Z"
 }
