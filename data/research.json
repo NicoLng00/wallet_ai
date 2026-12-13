@@ -13017,6 +13017,10 @@
             {
               "returnPct": 1.6437837708090282,
               "at": "2026-12-05T07:50:42.844Z"
+            },
+            {
+              "returnPct": -1.8721197789077029,
+              "at": "2026-12-13T07:00:36.267Z"
             }
           ]
         }
@@ -14797,6 +14801,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-05T07:50:42.848Z"
+        },
+        {
+          "tradeId": "SIM-5236270",
+          "symbol": "QQQ",
+          "returnPct": -1.8721197789077029,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "volume_breakout@1D",
+            "entryPrice": 604.78347206,
+            "confidence": 75,
+            "score": 82,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-13T07:00:36.270Z"
         }
       ]
     },
@@ -15008,7 +15028,27 @@
           "updatedAt": "2026-11-19T01:53:51.270Z"
         }
       ],
-      "volume_breakout@1D": []
+      "volume_breakout@1D": [
+        {
+          "id": "volume_breakout@1D::forced_loss::v1",
+          "version": 1,
+          "strategyKey": "volume_breakout@1D",
+          "failureMode": "forced_loss",
+          "statement": "Negli ultimi 4 trade forzati (fallback giornaliero) di volume_breakout@1D, 3 (75%) hanno chiuso in perdita (rendimento medio -1.68%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop.",
+          "dominantRegime": "mixed",
+          "sampleSize": 4,
+          "occurrences": 3,
+          "avgReturn": -1.679,
+          "supportingTradeIds": [
+            "SIM-6776106",
+            "SIM-0501546",
+            "SIM-5236270"
+          ],
+          "createdAt": "2026-12-13T07:00:36.270Z",
+          "supersedes": null,
+          "active": true
+        }
+      ]
     }
   },
   "historyCache": {
@@ -20900,7 +20940,7 @@
             "volume": 0
           }
         ],
-        "fetchedAt": "2026-12-12T17:25:00.263Z"
+        "fetchedAt": "2026-12-13T07:00:36.120Z"
       }
     },
     "QQQ": {
@@ -23769,7 +23809,7 @@
             "volume": 0
           }
         ],
-        "fetchedAt": "2026-12-12T17:25:00.374Z"
+        "fetchedAt": "2026-12-13T07:00:36.179Z"
       }
     },
     "BTCUSD": {
@@ -35420,13 +35460,12 @@
             "volume": 0
           }
         ],
-        "fetchedAt": "2026-12-12T17:25:00.496Z"
+        "fetchedAt": "2026-12-13T07:00:36.267Z"
       }
     },
     "ES": {
       "30m": {
         "closes": [
-          7222.25,
           7237.25,
           7238.5,
           7255,
@@ -35575,18 +35614,11 @@
           7069.5,
           7067.25,
           7084.25,
+          7068.75,
           7068.75
         ],
         "dates": null,
         "candles": [
-          {
-            "time": 1796745600000,
-            "open": 7219,
-            "high": 7227.25,
-            "low": 7212.75,
-            "close": 7222.25,
-            "volume": 88740
-          },
           {
             "time": 1796747400000,
             "open": 7222.25,
@@ -36778,9 +36810,17 @@
             "low": 7068.75,
             "close": 7068.75,
             "volume": 15807
+          },
+          {
+            "time": 1797026399000,
+            "open": 7068.75,
+            "high": 7068.75,
+            "low": 7068.75,
+            "close": 7068.75,
+            "volume": 0
           }
         ],
-        "fetchedAt": "2026-12-12T17:25:00.135Z"
+        "fetchedAt": "2026-12-13T07:00:36.049Z"
       },
       "1D": {
         "closes": [
@@ -89667,5 +89707,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-12T17:25:00.980Z"
+  "updatedAt": "2026-12-13T07:00:36.947Z"
 }
