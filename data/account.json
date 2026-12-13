@@ -95,10 +95,10 @@
       "NVDA": 118.15118874,
       "SPY": 653.42156282,
       "QQQ": 593.46120106,
-      "BTCUSD": 44797.950132,
+      "BTCUSD": 44285.618858,
       "TSLA": 323.49133986000004,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1376.38306312,
+      "ETHUSD": 1364.7560152199999,
       "WTI": 72.8,
       "TLT": 75.76573524,
       "EURUSD": 1.079379745223205,
@@ -4211,6 +4211,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude QQQ per limite di detenzione (6g) · apre SPY forzato (nessun trade ancora oggi, score 82)",
       "detail": "chiude QQQ per limite di detenzione (6g); apre SPY forzato (nessun trade ancora oggi, score 82)",
       "tag": "AUTO"
@@ -4504,14 +4509,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.011348 NKE",
       "detail": "0,37 € · fill simulato 32,51 € · SIM-9641173",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-13T07:00:36.934Z"
+  "updatedAt": "2026-12-13T22:52:26.584Z"
 }
