@@ -1,48 +1,82 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.01385642255779,
+    "cash": 51.01400039470773,
     "highWater": 51.25705388675779,
     "positions": {
       "BVB.DE": {
-        "quantity": 0.11938728274836337,
-        "averagePrice": 3.1410380684381622,
-        "stopLoss": 3.0838951976713864,
-        "takeProfit": 3.24103809228002,
+        "quantity": 0.11934146448910998,
+        "averagePrice": 3.14224399378155,
+        "stopLoss": 3.0851011230147742,
+        "takeProfit": 3.242244017623408,
         "strategyKey": "bollinger_reversion@1D",
         "decisionSnapshot": {
           "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 3.1410380684381622,
+          "entryPrice": 3.14224399378155,
           "confidence": 57,
           "score": 77,
           "tier": "forced",
           "volatilityRegime": "normal",
           "aiEngine": "gemini"
         },
-        "openedAt": "2026-12-13T08:46:52.165Z"
+        "openedAt": "2026-12-14T00:45:21.807Z"
       }
     },
     "market": {
-      "JUVE.MI": 1.5339754031340087,
-      "SSL.MI": 2.0604781671929424,
-      "BVB.DE": 3.1410380684381622,
-      "MANU": 22.242226495541257,
-      "AJAX.AS": 7.763277474769886,
-      "CCP.L": 2.304880525846137,
-      "FENER.IS": 0.030935269997414,
-      "GSRAY.IS": 0.011943819328817627,
-      "BJKAS.IS": 0.01752413061399071,
-      "TSPOR.IS": 0.013183801123244908,
-      "SCP.LS": 0.9152249806870907,
-      "SLBEN.LS": 6.396162708343928,
-      "FCP.LS": 2.5378170829061775
+      "JUVE.MI": 1.5325888020090648,
+      "SSL.MI": 2.0606392291890088,
+      "BVB.DE": 3.14224399378155,
+      "MANU": 22.238495846069842,
+      "AJAX.AS": 7.767749033227474,
+      "CCP.L": 2.3055472314786893,
+      "FENER.IS": 0.03092374230791218,
+      "GSRAY.IS": 0.011946924172683698,
+      "BJKAS.IS": 0.01754103979412072,
+      "TSPOR.IS": 0.013186253696091289,
+      "SCP.LS": 0.9146088019671241,
+      "SLBEN.LS": 6.405488076251398,
+      "FCP.LS": 2.5384257523531017
     },
     "model": {
       "calibration": 61,
-      "outcomes": 116,
-      "wins": 60
+      "outcomes": 117,
+      "wins": 61
     },
     "trades": [
+      {
+        "id": "SIM-9121807",
+        "symbol": "BVB.DE",
+        "side": "buy",
+        "quantity": 0.11934146448910998,
+        "price": 3.14224399378155,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-14T00:45:21.807Z",
+        "stopLoss": 3.0851011230147742,
+        "takeProfit": 3.242244017623408,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
+      {
+        "id": "SIM-9121797",
+        "symbol": "BVB.DE",
+        "side": "sell",
+        "quantity": 0.11938728274836337,
+        "price": 3.14224399378155,
+        "notional": 0.37514397214994444,
+        "realizedPnl": 0.00014397214994445824,
+        "origin": "Autopilot (Gemini)",
+        "at": "2026-12-14T00:45:21.797Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-1612165",
         "symbol": "BVB.DE",
@@ -4008,6 +4042,31 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude BVB.DE per segnale difensivo · apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
+      "detail": "chiude BVB.DE per segnale difensivo; apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.119341 BVB.DE",
+      "detail": "0,38 € · fill simulato 3,14 € · SIM-9121807",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot (Gemini): vendita demo 0.119387 BVB.DE",
+      "detail": "0,38 € · fill simulato 3,14 € · SIM-9121797",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
       "detail": "apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
       "tag": "AUTO"
@@ -4281,34 +4340,9 @@
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,01 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.164866 CCP.L",
-      "detail": "0,38 € · fill simulato 2,31 € · SIM-4195082",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.164866 CCP.L",
-      "detail": "0,38 € · fill simulato 2,27 € · SIM-5002513",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-13T08:46:52.402Z"
+  "updatedAt": "2026-12-14T00:45:22.138Z"
 }
