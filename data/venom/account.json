@@ -23,19 +23,19 @@
       }
     },
     "market": {
-      "JUVE.MI": 1.5325888020090648,
-      "SSL.MI": 2.0606392291890088,
-      "BVB.DE": 3.14224399378155,
-      "MANU": 22.238495846069842,
-      "AJAX.AS": 7.767749033227474,
-      "CCP.L": 2.3055472314786893,
-      "FENER.IS": 0.03092374230791218,
-      "GSRAY.IS": 0.011946924172683698,
-      "BJKAS.IS": 0.01754103979412072,
-      "TSPOR.IS": 0.013186253696091289,
-      "SCP.LS": 0.9146088019671241,
-      "SLBEN.LS": 6.405488076251398,
-      "FCP.LS": 2.5384257523531017
+      "JUVE.MI": 1.5137624321055676,
+      "SSL.MI": 2.2183580143360584,
+      "BVB.DE": 3.157660389170799,
+      "MANU": 21.65912390560499,
+      "AJAX.AS": 7.661153756601841,
+      "CCP.L": 2.3272359566937832,
+      "FENER.IS": 0.030957780393223628,
+      "GSRAY.IS": 0.011948064081849544,
+      "BJKAS.IS": 0.01789079161842838,
+      "TSPOR.IS": 0.01284355497868825,
+      "SCP.LS": 0.9155042821502261,
+      "SLBEN.LS": 6.395005319256976,
+      "FCP.LS": 2.6997204779624724
     },
     "model": {
       "calibration": 61,
@@ -4042,6 +4042,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude BVB.DE per segnale difensivo · apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
       "detail": "chiude BVB.DE per segnale difensivo; apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
       "tag": "AUTO"
@@ -4335,14 +4340,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude CCP.L per segnale difensivo",
-      "detail": "chiude CCP.L per segnale difensivo",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-14T00:45:22.138Z"
+  "updatedAt": "2026-12-14T14:57:28.066Z"
 }
