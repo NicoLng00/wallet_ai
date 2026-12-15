@@ -1,48 +1,82 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.01400039470773,
+    "cash": 51.01394598020432,
     "highWater": 51.25705388675779,
     "positions": {
       "BVB.DE": {
-        "quantity": 0.11934146448910998,
-        "averagePrice": 3.14224399378155,
-        "stopLoss": 3.0851011230147742,
-        "takeProfit": 3.242244017623408,
+        "quantity": 0.11935878408634536,
+        "averagePrice": 3.1417880373908735,
+        "stopLoss": 3.0828594455264238,
+        "takeProfit": 3.2449130731536604,
         "strategyKey": "bollinger_reversion@1D",
         "decisionSnapshot": {
           "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 3.14224399378155,
+          "entryPrice": 3.1417880373908735,
           "confidence": 57,
-          "score": 77,
+          "score": 76,
           "tier": "forced",
           "volatilityRegime": "normal",
           "aiEngine": "gemini"
         },
-        "openedAt": "2026-12-14T00:45:21.807Z"
+        "openedAt": "2026-12-15T11:58:21.799Z"
       }
     },
     "market": {
-      "JUVE.MI": 1.5137624321055676,
-      "SSL.MI": 2.2183580143360584,
-      "BVB.DE": 3.157660389170799,
-      "MANU": 21.65912390560499,
-      "AJAX.AS": 7.661153756601841,
-      "CCP.L": 2.3272359566937832,
-      "FENER.IS": 0.030957780393223628,
-      "GSRAY.IS": 0.011948064081849544,
-      "BJKAS.IS": 0.01789079161842838,
-      "TSPOR.IS": 0.01284355497868825,
-      "SCP.LS": 0.9155042821502261,
-      "SLBEN.LS": 6.395005319256976,
-      "FCP.LS": 2.6997204779624724
+      "JUVE.MI": 1.5051653480666565,
+      "SSL.MI": 2.193166116836748,
+      "BVB.DE": 3.1417880373908735,
+      "MANU": 21.69766764376025,
+      "AJAX.AS": 7.420995323756656,
+      "CCP.L": 2.2984122404144447,
+      "FENER.IS": 0.03085806658390586,
+      "GSRAY.IS": 0.011994576363316968,
+      "BJKAS.IS": 0.017642296862207665,
+      "TSPOR.IS": 0.012711673798202478,
+      "SCP.LS": 0.9494261642415651,
+      "SLBEN.LS": 6.303048540840452,
+      "FCP.LS": 2.6987453427514474
     },
     "model": {
       "calibration": 61,
-      "outcomes": 117,
+      "outcomes": 118,
       "wins": 61
     },
     "trades": [
+      {
+        "id": "SIM-5901799",
+        "symbol": "BVB.DE",
+        "side": "buy",
+        "quantity": 0.11935878408634536,
+        "price": 3.1417880373908735,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-15T11:58:21.799Z",
+        "stopLoss": 3.0828594455264238,
+        "takeProfit": 3.2449130731536604,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
+      {
+        "id": "SIM-5901792",
+        "symbol": "BVB.DE",
+        "side": "sell",
+        "quantity": 0.11934146448910998,
+        "price": 3.1417880373908735,
+        "notional": 0.37494558549659346,
+        "realizedPnl": -0.000054414503406505416,
+        "origin": "Autopilot (Gemini)",
+        "at": "2026-12-15T11:58:21.792Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-9121807",
         "symbol": "BVB.DE",
@@ -4042,6 +4076,31 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude BVB.DE per segnale difensivo · apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
+      "detail": "chiude BVB.DE per segnale difensivo; apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.119359 BVB.DE",
+      "detail": "0,38 € · fill simulato 3,14 € · SIM-5901799",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot (Gemini): vendita demo 0.119341 BVB.DE",
+      "detail": "0,37 € · fill simulato 3,14 € · SIM-5901792",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4315,34 +4374,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.162568 CCP.L",
-      "detail": "0,38 € · fill simulato 2,31 € · SIM-7394508",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-14T14:57:28.066Z"
+  "updatedAt": "2026-12-15T11:58:22.010Z"
 }
