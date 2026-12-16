@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.4310301890354238,
-      "SSL.MI": 2.102548475438263,
-      "BVB.DE": 3.1272533486378986,
-      "MANU": 21.26783309434109,
-      "AJAX.AS": 7.54129800777731,
-      "CCP.L": 2.2986985492151453,
-      "FENER.IS": 0.030595012986926278,
-      "GSRAY.IS": 0.011594587921274517,
-      "BJKAS.IS": 0.016698298706048047,
-      "TSPOR.IS": 0.012331382279975866,
-      "SCP.LS": 0.9501780179648857,
-      "SLBEN.LS": 6.364208277223874,
-      "FCP.LS": 2.5390180752563665
+      "JUVE.MI": 1.4858278132906368,
+      "SSL.MI": 2.1716347498816186,
+      "BVB.DE": 3.1487894641641323,
+      "MANU": 21.231621240672343,
+      "AJAX.AS": 7.62399132823161,
+      "CCP.L": 2.295684975286187,
+      "FENER.IS": 0.030795821962888176,
+      "GSRAY.IS": 0.011978274402651019,
+      "BJKAS.IS": 0.017406183699326054,
+      "TSPOR.IS": 0.012687386087150917,
+      "SCP.LS": 0.9503945769923366,
+      "SLBEN.LS": 6.3591746506633555,
+      "FCP.LS": 2.5364734629878716
     },
     "model": {
       "calibration": 61,
@@ -4109,6 +4109,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4397,19 +4407,9 @@
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 84)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.162191 CCP.L",
-      "detail": "0,38 € · fill simulato 2,31 € · SIM-8373324",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-16T17:02:06.519Z"
+  "updatedAt": "2026-12-16T23:25:05.203Z"
 }
