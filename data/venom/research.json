@@ -3744,6 +3744,14 @@
               "at": "2026-12-12T04:31:58.395Z"
             }
           ]
+        },
+        "hybrid_confluence@1D": {
+          "trades": [
+            {
+              "returnPct": -0.09552308734459604,
+              "at": "2026-12-16T17:02:06.154Z"
+            }
+          ]
         }
       },
       "FENER.IS": {
@@ -4978,6 +4986,24 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-12T04:31:58.397Z"
+        }
+      ],
+      "hybrid_confluence@1D": [
+        {
+          "tradeId": "SIM-0526156",
+          "symbol": "CCP.L",
+          "returnPct": -0.09552308734459604,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "hybrid_confluence@1D",
+            "entryPrice": 2.3008964365279185,
+            "confidence": 60,
+            "score": 75,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-16T17:02:06.156Z"
         }
       ]
     },
@@ -24700,5 +24726,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-16T05:52:43.755Z"
+  "updatedAt": "2026-12-16T17:02:06.526Z"
 }
