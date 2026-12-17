@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.20374756366989,
+    "cash": 51.01624756366989,
     "highWater": 51.25705388675779,
-    "positions": {},
+    "positions": {
+      "CCP.L": {
+        "quantity": 0.163218802094747,
+        "averagePrice": 2.2975294217777433,
+        "stopLoss": 2.2607689510292994,
+        "takeProfit": 2.36186024558752,
+        "strategyKey": "macd_cross@1D",
+        "decisionSnapshot": {
+          "strategyKey": "macd_cross@1D",
+          "entryPrice": 2.2975294217777433,
+          "confidence": 54,
+          "score": 80,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-17T03:25:38.979Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.4858278132906368,
-      "SSL.MI": 2.1716347498816186,
-      "BVB.DE": 3.1487894641641323,
-      "MANU": 21.231621240672343,
-      "AJAX.AS": 7.62399132823161,
-      "CCP.L": 2.295684975286187,
-      "FENER.IS": 0.030795821962888176,
-      "GSRAY.IS": 0.011978274402651019,
-      "BJKAS.IS": 0.017406183699326054,
-      "TSPOR.IS": 0.012687386087150917,
-      "SCP.LS": 0.9503945769923366,
-      "SLBEN.LS": 6.3591746506633555,
-      "FCP.LS": 2.5364734629878716
+      "JUVE.MI": 1.4850291469781407,
+      "SSL.MI": 2.1690585035017187,
+      "BVB.DE": 3.151352589408997,
+      "MANU": 21.375658818227976,
+      "AJAX.AS": 7.614771863651547,
+      "CCP.L": 2.2975294217777433,
+      "FENER.IS": 0.031049578474157367,
+      "GSRAY.IS": 0.012054615370907547,
+      "BJKAS.IS": 0.017519133452383925,
+      "TSPOR.IS": 0.012781373431417883,
+      "SCP.LS": 0.9506612907489133,
+      "SLBEN.LS": 6.229646846128279,
+      "FCP.LS": 2.520086646727914
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 62
     },
     "trades": [
+      {
+        "id": "SIM-7938979",
+        "symbol": "CCP.L",
+        "side": "buy",
+        "quantity": 0.163218802094747,
+        "price": 2.2975294217777433,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-17T03:25:38.979Z",
+        "stopLoss": 2.2607689510292994,
+        "takeProfit": 2.36186024558752,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "macd_cross@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-0526156",
         "symbol": "CCP.L",
@@ -4109,6 +4144,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 80)",
+      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 80)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.163219 CCP.L",
+      "detail": "0,38 € · fill simulato 2,30 € · SIM-7938979",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4392,24 +4442,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre FENER.IS forzato (nessun trade ancora oggi, score 75)",
-      "detail": "apre FENER.IS forzato (nessun trade ancora oggi, score 75)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 11.617726 FENER.IS",
-      "detail": "0,38 € · fill simulato 0,03 € · SIM-6978954",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-16T23:25:05.203Z"
+  "updatedAt": "2026-12-17T03:25:39.240Z"
 }
