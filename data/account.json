@@ -95,10 +95,10 @@
       "NVDA": 115.29971576,
       "SPY": 651.08612205,
       "QQQ": 597.57949698,
-      "BTCUSD": 41865.356721,
+      "BTCUSD": 41895.285265,
       "TSLA": 340.02567052,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1299.51608582,
+      "ETHUSD": 1311.72132017,
       "WTI": 72.8,
       "TLT": 76.35519787999999,
       "EURUSD": 1.069213390400816,
@@ -4347,6 +4347,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre WTI forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre WTI forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4640,14 +4645,9 @@
       "title": "Feedback salvato nel calibratore",
       "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
       "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.000639 META",
-      "detail": "0,37 € · fill simulato 578,05 € · SIM-8934401",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-17T02:51:00.568Z"
+  "updatedAt": "2026-12-17T09:26:02.672Z"
 }
