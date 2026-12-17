@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.5012723780595374,
-      "SSL.MI": 2.137141613272526,
-      "BVB.DE": 3.147125925415276,
-      "MANU": 21.380081199697106,
-      "AJAX.AS": 7.659537017717286,
-      "CCP.L": 2.2693731528600702,
-      "FENER.IS": 0.03104062361613568,
-      "GSRAY.IS": 0.01166907533206444,
-      "BJKAS.IS": 0.01714612318484859,
-      "TSPOR.IS": 0.012786198754137942,
-      "SCP.LS": 0.9499164850172509,
-      "SLBEN.LS": 6.238836089876271,
-      "FCP.LS": 2.5422618493809956
+      "JUVE.MI": 1.5013228804583973,
+      "SSL.MI": 2.170712721446252,
+      "BVB.DE": 3.1273026689530874,
+      "MANU": 21.268592070808072,
+      "AJAX.AS": 7.6599786603011975,
+      "CCP.L": 2.29794215979058,
+      "FENER.IS": 0.031018050770517117,
+      "GSRAY.IS": 0.012058832434513564,
+      "BJKAS.IS": 0.01678102824928712,
+      "TSPOR.IS": 0.012768263956401833,
+      "SCP.LS": 0.950550746981037,
+      "SLBEN.LS": 6.300288110103429,
+      "FCP.LS": 2.697292701942086
     },
     "model": {
       "calibration": 61,
@@ -4143,6 +4143,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4431,19 +4441,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude CCP.L per segnale difensivo",
-      "detail": "chiude CCP.L per segnale difensivo",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-17T10:19:41.621Z"
+  "updatedAt": "2026-12-17T20:51:20.875Z"
 }
