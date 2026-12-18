@@ -3290,6 +3290,10 @@
             {
               "returnPct": 0.7092786781646268,
               "at": "2026-12-16T05:52:43.527Z"
+            },
+            {
+              "returnPct": 0.9409818221767637,
+              "at": "2026-12-18T11:39:32.649Z"
             }
           ]
         }
@@ -3771,22 +3775,6 @@
     },
     "tradeEpisodes": {
       "bollinger_reversion@1D": [
-        {
-          "tradeId": "SIM-0491998",
-          "symbol": "SCP.LS",
-          "returnPct": -0.08970709898728876,
-          "outcomeTag": "forced_loss",
-          "snapshot": {
-            "strategyKey": "bollinger_reversion@1D",
-            "entryPrice": 0.9805782024919082,
-            "confidence": 80,
-            "score": 90,
-            "tier": "forced",
-            "volatilityRegime": "normal",
-            "aiEngine": "gemini"
-          },
-          "at": "2026-10-08T06:21:31.998Z"
-        },
         {
           "tradeId": "SIM-6992634",
           "symbol": "SCP.LS",
@@ -4570,6 +4558,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-16T05:52:43.528Z"
+        },
+        {
+          "tradeId": "SIM-3972651",
+          "symbol": "BVB.DE",
+          "returnPct": 0.9409818221767637,
+          "outcomeTag": "forced_win",
+          "snapshot": {
+            "strategyKey": "bollinger_reversion@1D",
+            "entryPrice": 3.1279990641684186,
+            "confidence": 57,
+            "score": 78,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-18T11:39:32.651Z"
         }
       ],
       "engulfing@1D": [
@@ -24746,5 +24750,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-18T00:25:26.050Z"
+  "updatedAt": "2026-12-18T11:39:33.097Z"
 }
