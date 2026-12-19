@@ -78,10 +78,10 @@
       "NVDA": 132.07854696,
       "SPY": 680.30459052,
       "QQQ": 634.0181772,
-      "BTCUSD": 44290.551408,
+      "BTCUSD": 43978.171896,
       "TSLA": 367.86896243999996,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1462.20734388,
+      "ETHUSD": 1448.6272525200002,
       "WTI": 72.8,
       "TLT": 75.13943112,
       "EURUSD": 1.0692122471847643,
@@ -4430,6 +4430,11 @@
       "tag": "HOLD"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre SPY forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre SPY forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4708,14 +4713,9 @@
       "title": "Autopilot chiusura per limite di tempo: vendita demo 0.003048 DIS",
       "detail": "0,37 € · fill simulato 122,39 € · SIM-1975487",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-19T15:46:17.380Z"
+  "updatedAt": "2026-12-19T19:37:23.919Z"
 }
