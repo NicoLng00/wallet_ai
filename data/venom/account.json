@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.202680613018856,
+    "cash": 51.015180613018856,
     "highWater": 51.25705388675779,
-    "positions": {},
+    "positions": {
+      "FCP.LS": {
+        "quantity": 0.13882093089078273,
+        "averagePrice": 2.7013217502123723,
+        "stopLoss": 2.6027502964366938,
+        "takeProfit": 2.8738217943198094,
+        "strategyKey": "bollinger_reversion@1D",
+        "decisionSnapshot": {
+          "strategyKey": "bollinger_reversion@1D",
+          "entryPrice": 2.7013217502123723,
+          "confidence": 78,
+          "score": 90,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-19T00:23:52.724Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.53428624514348,
-      "SSL.MI": 2.1794286412483554,
-      "BVB.DE": 3.144142396859583,
-      "MANU": 21.10844484652958,
-      "AJAX.AS": 7.53639452859502,
-      "CCP.L": 2.2660311768735197,
-      "FENER.IS": 0.03140291769844053,
-      "GSRAY.IS": 0.011965831623652902,
-      "BJKAS.IS": 0.017059231428065227,
-      "TSPOR.IS": 0.012723113592178703,
-      "SCP.LS": 0.9152176728991066,
-      "SLBEN.LS": 6.300175100038618,
-      "FCP.LS": 2.642505444863259
+      "JUVE.MI": 1.4970588017591293,
+      "SSL.MI": 2.1703913638874455,
+      "BVB.DE": 3.133618875918006,
+      "MANU": 21.000813989107552,
+      "AJAX.AS": 7.655488495834903,
+      "CCP.L": 2.302410954798096,
+      "FENER.IS": 0.0309369904206465,
+      "GSRAY.IS": 0.012005245812485844,
+      "BJKAS.IS": 0.016761936042474706,
+      "TSPOR.IS": 0.01275241872751299,
+      "SCP.LS": 0.9493445053610736,
+      "SLBEN.LS": 6.300770661478566,
+      "FCP.LS": 2.7013217502123723
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 63
     },
     "trades": [
+      {
+        "id": "SIM-9832724",
+        "symbol": "FCP.LS",
+        "side": "buy",
+        "quantity": 0.13882093089078273,
+        "price": 2.7013217502123723,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-19T00:23:52.724Z",
+        "stopLoss": 2.6027502964366938,
+        "takeProfit": 2.8738217943198094,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-3972651",
         "symbol": "BVB.DE",
@@ -4177,6 +4212,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
+      "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.138821 FCP.LS",
+      "detail": "0,38 € · fill simulato 2,70 € · SIM-9832724",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4460,24 +4510,9 @@
       "title": "Feedback salvato nel calibratore",
       "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
       "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.162712 CCP.L",
-      "detail": "0,38 € · fill simulato 2,31 € · SIM-1520876",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 81)",
-      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 81)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-18T16:56:57.481Z"
+  "updatedAt": "2026-12-19T00:23:52.996Z"
 }
