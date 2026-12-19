@@ -1,48 +1,47 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.015180613018856,
+    "cash": 51.194737748073486,
     "highWater": 51.25705388675779,
-    "positions": {
-      "FCP.LS": {
-        "quantity": 0.13882093089078273,
-        "averagePrice": 2.7013217502123723,
-        "stopLoss": 2.6027502964366938,
-        "takeProfit": 2.8738217943198094,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 2.7013217502123723,
-          "confidence": 78,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-19T00:23:52.724Z"
-      }
-    },
+    "positions": {},
     "market": {
-      "JUVE.MI": 1.4970588017591293,
-      "SSL.MI": 2.1703913638874455,
-      "BVB.DE": 3.133618875918006,
-      "MANU": 21.000813989107552,
-      "AJAX.AS": 7.655488495834903,
-      "CCP.L": 2.302410954798096,
-      "FENER.IS": 0.0309369904206465,
-      "GSRAY.IS": 0.012005245812485844,
-      "BJKAS.IS": 0.016761936042474706,
-      "TSPOR.IS": 0.01275241872751299,
-      "SCP.LS": 0.9493445053610736,
-      "SLBEN.LS": 6.300770661478566,
-      "FCP.LS": 2.7013217502123723
+      "JUVE.MI": 1.5349241400668219,
+      "SSL.MI": 2.177423579153365,
+      "BVB.DE": 3.142282608844767,
+      "MANU": 21.00802880100216,
+      "AJAX.AS": 7.538437519748687,
+      "CCP.L": 2.2739062878522014,
+      "FENER.IS": 0.031518210429296874,
+      "GSRAY.IS": 0.012001273062085082,
+      "BJKAS.IS": 0.017105263715690395,
+      "TSPOR.IS": 0.012751014979549844,
+      "SCP.LS": 0.9148701438797058,
+      "SLBEN.LS": 6.297049505592215,
+      "FCP.LS": 2.6441051266498796
     },
     "model": {
       "calibration": 61,
-      "outcomes": 122,
+      "outcomes": 123,
       "wins": 63
     },
     "trades": [
+      {
+        "id": "SIM-5369359",
+        "symbol": "FCP.LS",
+        "side": "sell",
+        "quantity": 0.13882093089078273,
+        "price": 2.6441051266498796,
+        "notional": 0.3670571350546273,
+        "realizedPnl": -0.007942864945372729,
+        "origin": "Autopilot (Gemini)",
+        "at": "2026-12-19T15:49:29.359Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-9832724",
         "symbol": "FCP.LS",
@@ -4212,6 +4211,26 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude FCP.LS per segnale difensivo",
+      "detail": "chiude FCP.LS per segnale difensivo",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot (Gemini): vendita demo 0.138821 FCP.LS",
+      "detail": "0,37 € · fill simulato 2,64 € · SIM-5369359",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre FCP.LS forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4490,29 +4509,9 @@
       "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 81)",
       "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 81)",
       "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.160358 CCP.L",
-      "detail": "0,38 € · fill simulato 2,34 € · SIM-9294582",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, BVB.DE, MANU, AJAX.AS, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, FCP.LS, SSL.MI, SLBEN.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude CCP.L per segnale difensivo",
-      "detail": "chiude CCP.L per segnale difensivo",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-19T00:23:52.996Z"
+  "updatedAt": "2026-12-19T15:49:29.545Z"
 }
