@@ -95,10 +95,10 @@
       "NVDA": 132.1261381,
       "SPY": 680.54972095,
       "QQQ": 634.2466295,
-      "BTCUSD": 43657.20051,
+      "BTCUSD": 43766.666295,
       "TSLA": 368.00151465,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1460.4045566000002,
+      "ETHUSD": 1449.626387,
       "WTI": 72.8,
       "TLT": 75.1665057,
       "EURUSD": 1.068827122557062,
@@ -4459,6 +4459,11 @@
       "tag": "HOLD"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4742,14 +4747,9 @@
       "title": "Stop Loss: vendita demo 0.002945 PEP",
       "detail": "0,36 € · fill simulato 122,23 € · SIM-6602198",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-20T13:10:56.635Z"
+  "updatedAt": "2026-12-20T17:47:58.985Z"
 }
