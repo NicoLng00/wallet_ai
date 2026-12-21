@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.5383782731111224,
-      "SSL.MI": 2.1808321933819714,
-      "BVB.DE": 3.1372774510843358,
-      "MANU": 21.021906754112713,
-      "AJAX.AS": 7.54302944111038,
-      "CCP.L": 2.2710101590346374,
-      "FENER.IS": 0.0315243852228922,
-      "GSRAY.IS": 0.012036323612719902,
-      "BJKAS.IS": 0.01712069077443302,
-      "TSPOR.IS": 0.012742099009271531,
-      "SCP.LS": 0.9156632734788905,
-      "SLBEN.LS": 6.293712649653996,
-      "FCP.LS": 2.636740482762184
+      "JUVE.MI": 1.5474941134324043,
+      "SSL.MI": 2.2713741631569926,
+      "BVB.DE": 3.147816540084627,
+      "MANU": 20.794430234644647,
+      "AJAX.AS": 7.495938528571932,
+      "CCP.L": 2.2995762375365243,
+      "FENER.IS": 0.03168610331510432,
+      "GSRAY.IS": 0.012022821772418452,
+      "BJKAS.IS": 0.01714301039990002,
+      "TSPOR.IS": 0.012934985724107709,
+      "SCP.LS": 0.9491146116109094,
+      "SLBEN.LS": 6.3993624526995925,
+      "FCP.LS": 2.521088721648703
     },
     "model": {
       "calibration": 61,
@@ -4279,6 +4279,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4572,14 +4577,9 @@
       "title": "Autopilot (Gemini): vendita demo 0.119387 BVB.DE",
       "detail": "0,38 € · fill simulato 3,14 € · SIM-9121797",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-21T06:28:48.740Z"
+  "updatedAt": "2026-12-21T16:17:42.285Z"
 }
