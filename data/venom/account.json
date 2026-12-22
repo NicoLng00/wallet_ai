@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.6385915247138396,
-      "SSL.MI": 2.3274581005787627,
-      "BVB.DE": 3.2197233193020947,
-      "MANU": 20.628513070339856,
-      "AJAX.AS": 7.474538038946757,
-      "CCP.L": 2.2697584810440135,
-      "FENER.IS": 0.03109112799124239,
-      "GSRAY.IS": 0.011795842528907698,
-      "BJKAS.IS": 0.01688227008734971,
-      "TSPOR.IS": 0.012173530549711145,
-      "SCP.LS": 0.9144303316355222,
-      "SLBEN.LS": 6.293505975003519,
-      "FCP.LS": 2.5227175261758075
+      "JUVE.MI": 1.6389238751060053,
+      "SSL.MI": 2.332789648040431,
+      "BVB.DE": 3.2195401307661338,
+      "MANU": 21.036915281276368,
+      "AJAX.AS": 7.481429595837889,
+      "CCP.L": 2.2692409132754583,
+      "FENER.IS": 0.031564017738158236,
+      "GSRAY.IS": 0.011992822454839068,
+      "BJKAS.IS": 0.017080383733177162,
+      "TSPOR.IS": 0.012874120591217857,
+      "SCP.LS": 0.9144789531036603,
+      "SLBEN.LS": 6.3023696430324545,
+      "FCP.LS": 2.5189108006078955
     },
     "model": {
       "calibration": 61,
@@ -4313,6 +4313,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4601,19 +4611,9 @@
       "title": "Autopilot (Gemini): vendita demo 0.119359 BVB.DE",
       "detail": "0,38 € · fill simulato 3,16 € · SIM-0363528",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude BVB.DE per segnale difensivo · apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
-      "detail": "chiude BVB.DE per segnale difensivo; apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-22T18:05:24.131Z"
+  "updatedAt": "2026-12-22T22:58:38.305Z"
 }
