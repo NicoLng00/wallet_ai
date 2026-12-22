@@ -23,19 +23,19 @@
       }
     },
     "market": {
-      "JUVE.MI": 1.5348492454070264,
-      "SSL.MI": 2.179436550659214,
-      "BVB.DE": 3.1446401856447497,
-      "MANU": 20.627732017334534,
-      "AJAX.AS": 7.531665913894273,
-      "CCP.L": 2.2696276353770095,
-      "FENER.IS": 0.03141678507086852,
-      "GSRAY.IS": 0.011971235891783397,
-      "BJKAS.IS": 0.01708027329102267,
-      "TSPOR.IS": 0.012729348985363168,
-      "SCP.LS": 0.9147611169969696,
-      "SLBEN.LS": 6.299529350233929,
-      "FCP.LS": 2.6420004406192374
+      "JUVE.MI": 1.6457149055521039,
+      "SSL.MI": 2.338421264613004,
+      "BVB.DE": 3.1988285712070925,
+      "MANU": 20.63469876740115,
+      "AJAX.AS": 7.473892940667591,
+      "CCP.L": 2.291331048716785,
+      "FENER.IS": 0.031067800220356167,
+      "GSRAY.IS": 0.011798196509945088,
+      "BJKAS.IS": 0.017067562194628842,
+      "TSPOR.IS": 0.012547069996306524,
+      "SCP.LS": 0.9502882017005271,
+      "SLBEN.LS": 6.272325771227302,
+      "FCP.LS": 2.51959868566235
     },
     "model": {
       "calibration": 61,
@@ -4314,6 +4314,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 79)",
       "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 79)",
       "tag": "AUTO"
@@ -4607,14 +4612,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-22T03:59:52.371Z"
+  "updatedAt": "2026-12-22T11:21:15.104Z"
 }
