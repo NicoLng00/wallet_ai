@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.19476230897545,
+    "cash": 51.01674630453887,
     "highWater": 51.25705388675779,
-    "positions": {},
+    "positions": {
+      "CCP.L": {
+        "quantity": 0.15686802686204657,
+        "averagePrice": 2.2696276353770095,
+        "stopLoss": 2.233313593210977,
+        "takeProfit": 2.333177209167566,
+        "strategyKey": "macd_cross@1D",
+        "decisionSnapshot": {
+          "strategyKey": "macd_cross@1D",
+          "entryPrice": 2.2696276353770095,
+          "confidence": 54,
+          "score": 79,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-22T03:59:52.112Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.5343012072307618,
-      "SSL.MI": 2.1804913277401603,
-      "BVB.DE": 3.1437631635438654,
-      "MANU": 20.650891745690064,
-      "AJAX.AS": 7.539984040464701,
-      "CCP.L": 2.2757542982507726,
-      "FENER.IS": 0.03150431269449169,
-      "GSRAY.IS": 0.012008114724580122,
-      "BJKAS.IS": 0.017134302707157847,
-      "TSPOR.IS": 0.012757848373179524,
-      "SCP.LS": 0.9497034083704259,
-      "SLBEN.LS": 6.383954772629818,
-      "FCP.LS": 2.521569496481148
+      "JUVE.MI": 1.5348492454070264,
+      "SSL.MI": 2.179436550659214,
+      "BVB.DE": 3.1446401856447497,
+      "MANU": 20.627732017334534,
+      "AJAX.AS": 7.531665913894273,
+      "CCP.L": 2.2696276353770095,
+      "FENER.IS": 0.03141678507086852,
+      "GSRAY.IS": 0.011971235891783397,
+      "BJKAS.IS": 0.01708027329102267,
+      "TSPOR.IS": 0.012729348985363168,
+      "SCP.LS": 0.9147611169969696,
+      "SLBEN.LS": 6.299529350233929,
+      "FCP.LS": 2.6420004406192374
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 64
     },
     "trades": [
+      {
+        "id": "SIM-1992112",
+        "symbol": "CCP.L",
+        "side": "buy",
+        "quantity": 0.15686802686204657,
+        "price": 2.2696276353770095,
+        "notional": 0.35603200887316394,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-22T03:59:52.112Z",
+        "stopLoss": 2.233313593210977,
+        "takeProfit": 2.333177209167566,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "macd_cross@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-4528358",
         "symbol": "CCP.L",
@@ -4279,6 +4314,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 79)",
+      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 79)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.156868 CCP.L",
+      "detail": "0,36 € · fill simulato 2,27 € · SIM-1992112",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4562,24 +4612,9 @@
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: chiude BVB.DE per segnale difensivo · apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
-      "detail": "chiude BVB.DE per segnale difensivo; apre BVB.DE forzato (nessun trade ancora oggi, score 77)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.119341 BVB.DE",
-      "detail": "0,38 € · fill simulato 3,14 € · SIM-9121807",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-21T23:09:48.276Z"
+  "updatedAt": "2026-12-22T03:59:52.371Z"
 }
