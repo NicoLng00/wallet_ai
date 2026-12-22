@@ -112,10 +112,10 @@
       "NVDA": 132.19435008,
       "SPY": 683.6646153600001,
       "QQQ": 633.67114968,
-      "BTCUSD": 42693.989760000004,
+      "BTCUSD": 42612.676776,
       "TSLA": 365.94581328000004,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1406.5744284,
+      "ETHUSD": 1379.8439532,
       "WTI": 72.8,
       "TLT": 74.75186736,
       "EURUSD": 1.0699398265841529,
@@ -4517,6 +4517,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude PEP per limite di detenzione (6g) · apre NKE forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude PEP per limite di detenzione (6g); apre NKE forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4810,14 +4815,9 @@
       "title": "Feedback salvato nel calibratore",
       "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
       "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.000608 QQQ",
-      "detail": "0,36 € · fill simulato 593,46 € · SIM-5236270",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-22T03:44:21.114Z"
+  "updatedAt": "2026-12-22T10:51:43.539Z"
 }
