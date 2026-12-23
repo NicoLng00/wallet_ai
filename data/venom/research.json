@@ -3766,6 +3766,10 @@
             {
               "returnPct": 0.00576507198645419,
               "at": "2026-12-22T18:05:23.866Z"
+            },
+            {
+              "returnPct": -1.3126030927936858,
+              "at": "2026-12-23T17:36:39.902Z"
             }
           ]
         },
@@ -5074,6 +5078,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-22T18:05:23.868Z"
+        },
+        {
+          "tradeId": "SIM-7399904",
+          "symbol": "CCP.L",
+          "returnPct": -1.3126030927936858,
+          "outcomeTag": "forced_loss",
+          "snapshot": {
+            "strategyKey": "macd_cross@1D",
+            "entryPrice": 2.241606451599196,
+            "confidence": 52,
+            "score": 83,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2026-12-23T17:36:39.904Z"
         }
       ],
       "hybrid_confluence@1D": [
@@ -5150,21 +5170,21 @@
           "version": 1,
           "strategyKey": "macd_cross@1D",
           "failureMode": "forced_loss",
-          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di macd_cross@1D, 4 (50%) hanno chiuso in perdita (rendimento medio -0.76%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
+          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di macd_cross@1D, 4 (50%) hanno chiuso in perdita (rendimento medio -1.00%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
           "dominantRegime": "normal",
           "sampleSize": 8,
           "occurrences": 4,
-          "avgReturn": -0.759,
+          "avgReturn": -0.999,
           "supportingTradeIds": [
-            "SIM-9050772",
             "SIM-9918397",
             "SIM-2781190",
-            "SIM-4528358"
+            "SIM-4528358",
+            "SIM-7399904"
           ],
           "createdAt": "2026-11-08T07:59:30.198Z",
           "supersedes": null,
           "active": true,
-          "updatedAt": "2026-12-22T18:05:23.868Z"
+          "updatedAt": "2026-12-23T17:36:39.904Z"
         }
       ]
     }
@@ -24814,5 +24834,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-23T13:41:08.566Z"
+  "updatedAt": "2026-12-23T17:36:40.139Z"
 }
