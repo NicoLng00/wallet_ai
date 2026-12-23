@@ -112,10 +112,10 @@
       "NVDA": 126.07427424000001,
       "SPY": 680.8739616,
       "QQQ": 625.26972192,
-      "BTCUSD": 44184.393984,
+      "BTCUSD": 44082.547871999996,
       "TSLA": 366.42175488000004,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1423.6498032,
+      "ETHUSD": 1418.0435952,
       "WTI": 72.8,
       "TLT": 74.63731584,
       "EURUSD": 1.0702421315798487,
@@ -4551,6 +4551,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude WTI per limite di detenzione (6g) · apre WTI forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude WTI per limite di detenzione (6g); apre WTI forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4844,14 +4849,9 @@
       "title": "Autopilot: chiude TSLA per limite di detenzione (6g) · apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude TSLA per limite di detenzione (6g); apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.001090 TSLA",
-      "detail": "0,35 € · fill simulato 323,65 € · SIM-4402817",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-23T03:10:35.093Z"
+  "updatedAt": "2026-12-23T10:06:46.763Z"
 }
