@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.19478283447706,
+    "cash": 51.0173464997304,
     "highWater": 51.25705388675779,
-    "positions": {},
+    "positions": {
+      "CCP.L": {
+        "quantity": 0.15831176308407854,
+        "averagePrice": 2.241606451599196,
+        "stopLoss": 2.2057407483736085,
+        "takeProfit": 2.3043714322439732,
+        "strategyKey": "macd_cross@1D",
+        "decisionSnapshot": {
+          "strategyKey": "macd_cross@1D",
+          "entryPrice": 2.241606451599196,
+          "confidence": 52,
+          "score": 83,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-23T10:32:47.864Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.6389238751060053,
-      "SSL.MI": 2.332789648040431,
-      "BVB.DE": 3.2195401307661338,
-      "MANU": 21.036915281276368,
-      "AJAX.AS": 7.481429595837889,
-      "CCP.L": 2.2692409132754583,
-      "FENER.IS": 0.031564017738158236,
-      "GSRAY.IS": 0.011992822454839068,
-      "BJKAS.IS": 0.017080383733177162,
-      "TSPOR.IS": 0.012874120591217857,
-      "SCP.LS": 0.9144789531036603,
-      "SLBEN.LS": 6.3023696430324545,
-      "FCP.LS": 2.5189108006078955
+      "JUVE.MI": 1.6342964423451292,
+      "SSL.MI": 2.4702841342502775,
+      "BVB.DE": 3.2026914478489523,
+      "MANU": 20.619485364059884,
+      "AJAX.AS": 7.403017278078105,
+      "CCP.L": 2.241606451599196,
+      "FENER.IS": 0.030999366183866495,
+      "GSRAY.IS": 0.011611595730732784,
+      "BJKAS.IS": 0.017076164813981037,
+      "TSPOR.IS": 0.012164376143630744,
+      "SCP.LS": 0.9146811308685392,
+      "SLBEN.LS": 6.305109722474008,
+      "FCP.LS": 2.521027756454628
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 65
     },
     "trades": [
+      {
+        "id": "SIM-1967864",
+        "symbol": "CCP.L",
+        "side": "buy",
+        "quantity": 0.15831176308407854,
+        "price": 2.241606451599196,
+        "notional": 0.35487266949331386,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-23T10:32:47.864Z",
+        "stopLoss": 2.2057407483736085,
+        "takeProfit": 2.3043714322439732,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "macd_cross@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-2723868",
         "symbol": "CCP.L",
@@ -4313,6 +4348,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 83)",
+      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 83)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.158312 CCP.L",
+      "detail": "0,35 € · fill simulato 2,24 € · SIM-1967864",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4601,19 +4646,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.162980 CCP.L",
       "detail": "0,38 € · fill simulato 2,30 € · SIM-0363533",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.119359 BVB.DE",
-      "detail": "0,38 € · fill simulato 3,16 € · SIM-0363528",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-22T22:58:38.305Z"
+  "updatedAt": "2026-12-23T10:32:48.086Z"
 }
