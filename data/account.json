@@ -1,7 +1,7 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 49.080636930011096,
+    "cash": 49.282157922838486,
     "highWater": 50.164369507024865,
     "positions": {
       "QQQ": {
@@ -55,23 +55,6 @@
         },
         "openedAt": "2026-12-20T01:27:53.538Z"
       },
-      "DIS": {
-        "quantity": 0.003053896667227684,
-        "averagePrice": 120.86367983999999,
-        "stopLoss": 118.2843924472475,
-        "takeProfit": 125.3774327773169,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 120.86367984,
-          "confidence": 80,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-21T00:36:58.730Z"
-      },
       "NKE": {
         "quantity": 0.008916631110589726,
         "averagePrice": 30.272730480000003,
@@ -108,59 +91,76 @@
       }
     },
     "market": {
-      "AAPL": 319.12404672,
-      "NVDA": 126.07427424000001,
-      "SPY": 680.8739616,
-      "QQQ": 625.26972192,
-      "BTCUSD": 44082.547871999996,
-      "TSLA": 366.42175488000004,
+      "AAPL": 319.26420192,
+      "NVDA": 126.99929855999999,
+      "SPY": 682.24748256,
+      "QQQ": 627.96070176,
+      "BTCUSD": 43769.534591999996,
+      "TSLA": 365.58082368,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1418.0435952,
+      "ETHUSD": 1406.19580896,
       "WTI": 72.8,
-      "TLT": 74.63731584,
+      "TLT": 74.55322272000001,
       "EURUSD": 1.0702421315798487,
       "ES": 7730,
-      "MSFT": 428.79081888,
-      "GOOGL": 270.89197056,
-      "AMZN": 254.92362143999998,
-      "META": 683.99475072,
-      "JPM": 287.31816,
-      "V": 409.92592896,
-      "MA": 625.91443584,
-      "UNH": 321.52537248,
-      "HD": 308.75256192,
-      "PG": 162.52396991999998,
-      "JNJ": 237.72190655999998,
-      "KO": 87.15784704,
-      "PEP": 130.07336928,
-      "DIS": 123.4767312,
-      "NFLX": 59.0520576,
-      "ADBE": 192.37702751999998,
-      "CRM": 144.53738592,
-      "ORCL": 110.31148608,
-      "INTC": 53.137508159999996,
-      "AMD": 444.42279551999997,
-      "COST": 978.9373536,
-      "WMT": 114.87120191999999,
-      "BAC": 43.47614304,
-      "XOM": 148.25617056,
-      "CVX": 194.61951072,
-      "PFE": 24.54584736,
-      "ABBV": 269.25682656000004,
-      "MRK": 127.25157791999999,
-      "T": 22.3781136,
-      "VZ": 47.10149087999999,
-      "CSCO": 122.04714816,
-      "IBM": 262.33315968,
-      "NKE": 30.479084159999996,
-      "MCD": 265.27641888
+      "MSFT": 427.40795424,
+      "GOOGL": 269.18207712,
+      "AMZN": 253.47535103999996,
+      "META": 681.4252387199999,
+      "JPM": 288.00024864,
+      "V": 412.1497248,
+      "MA": 629.09128704,
+      "UNH": 325.01056511999997,
+      "HD": 309.03287232,
+      "PG": 163.95355296,
+      "JNJ": 238.89921024,
+      "KO": 87.62503104,
+      "PEP": 130.7180832,
+      "DIS": 126.4199904,
+      "NFLX": 60.388203839999996,
+      "ADBE": 190.7512272,
+      "CRM": 143.61236159999999,
+      "ORCL": 109.23696288,
+      "INTC": 52.502137919999996,
+      "AMD": 442.7502768,
+      "COST": 979.5540364799999,
+      "WMT": 115.17954336,
+      "BAC": 43.67236032,
+      "XOM": 149.03169599999998,
+      "CVX": 195.35766144000002,
+      "PFE": 24.62994048,
+      "ABBV": 271.58340288,
+      "MRK": 128.67181728,
+      "T": 22.63973664,
+      "VZ": 47.58736224,
+      "CSCO": 123.4767312,
+      "IBM": 260.94095136,
+      "NKE": 30.581864639999996,
+      "MCD": 266.43503519999996
     },
     "model": {
       "calibration": 59,
-      "outcomes": 126,
-      "wins": 58
+      "outcomes": 127,
+      "wins": 59
     },
     "trades": [
+      {
+        "id": "SIM-6472700",
+        "symbol": "DIS",
+        "side": "sell",
+        "quantity": 0.003053896667227684,
+        "price": 126.4199904,
+        "notional": 0.3860735873535158,
+        "realizedPnl": 0.016968398301266032,
+        "origin": "Take Profit",
+        "at": "2026-12-23T17:21:12.700Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-5434279",
         "symbol": "WTI",
@@ -4556,6 +4556,21 @@
       "tag": "HOLD"
     },
     {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,02 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Take Profit: vendita demo 0.003054 DIS",
+      "detail": "0,39 € · fill simulato 126,42 € · SIM-6472700",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude WTI per limite di detenzione (6g) · apre WTI forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude WTI per limite di detenzione (6g); apre WTI forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4834,24 +4849,9 @@
       "title": "Autopilot chiusura per limite di tempo: vendita demo 0.008567 NKE",
       "detail": "0,27 € · fill simulato 32,10 € · SIM-1547939",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,01 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Take Profit: vendita demo 0.002935 PEP",
-      "detail": "0,38 € · fill simulato 129,08 € · SIM-1547928",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: chiude TSLA per limite di detenzione (6g) · apre TSLA forzato (nessun trade ancora oggi, score 90)",
-      "detail": "chiude TSLA per limite di detenzione (6g); apre TSLA forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-23T10:06:46.763Z"
+  "updatedAt": "2026-12-23T17:21:13.095Z"
 }
