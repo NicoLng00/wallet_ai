@@ -1,26 +1,9 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 49.09734983062784,
+    "cash": 49.25607903901626,
     "highWater": 50.164369507024865,
     "positions": {
-      "QQQ": {
-        "quantity": 0.0004917408287495597,
-        "averagePrice": 622.9218043,
-        "stopLoss": 608.451096815346,
-        "takeProfit": 648.2455423981445,
-        "strategyKey": "volume_breakout@1D",
-        "decisionSnapshot": {
-          "strategyKey": "volume_breakout@1D",
-          "entryPrice": 622.9218043,
-          "confidence": 75,
-          "score": 82,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-18T04:39:00.781Z"
-      },
       "SPY": {
         "quantity": 0.0005466509163722996,
         "averagePrice": 680.30459052,
@@ -112,10 +95,10 @@
       "NVDA": 131.86800176,
       "SPY": 687.8001222400001,
       "QQQ": 634.25128096,
-      "BTCUSD": 44154.849904,
+      "BTCUSD": 45039.838623999996,
       "TSLA": 368.99815392,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1433.4007775999999,
+      "ETHUSD": 1468.9220708799999,
       "WTI": 72.8,
       "TLT": 74.81666544,
       "EURUSD": 1.0678102202251798,
@@ -156,11 +139,28 @@
       "MCD": 266.75152063999997
     },
     "model": {
-      "calibration": 59,
-      "outcomes": 127,
-      "wins": 59
+      "calibration": 60,
+      "outcomes": 128,
+      "wins": 60
     },
     "trades": [
+      {
+        "id": "SIM-4369011",
+        "symbol": "QQQ",
+        "side": "sell",
+        "quantity": 0.0004917408287495597,
+        "price": 634.25128096,
+        "notional": 0.31188725053474026,
+        "realizedPnl": 0.005571166242087228,
+        "origin": "Autopilot chiusura per limite di tempo",
+        "at": "2026-12-24T09:26:09.011Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "volume_breakout@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-0037535",
         "symbol": "ORCL",
@@ -4585,6 +4585,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude QQQ per limite di detenzione (6g)",
+      "detail": "chiude QQQ per limite di detenzione (6g)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.000492 QQQ",
+      "detail": "0,31 € · fill simulato 634,25 € · SIM-4369011",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: apre ORCL forzato (nessun trade ancora oggi, score 90)",
       "detail": "apre ORCL forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4868,24 +4883,9 @@
       "title": "Stop Loss: vendita demo 0.003037 DIS",
       "detail": "0,35 € · fill simulato 116,38 € · SIM-2874684",
       "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: apre PEP forzato (nessun trade ancora oggi, score 83)",
-      "detail": "apre PEP forzato (nessun trade ancora oggi, score 83)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.002901 PEP",
-      "detail": "0,37 € · fill simulato 127,71 € · SIM-2342895",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: chiude NKE per limite di detenzione (6g) · apre NKE forzato (nessun trade ancora oggi, score 90)",
-      "detail": "chiude NKE per limite di detenzione (6g); apre NKE forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-24T02:40:38.442Z"
+  "updatedAt": "2026-12-24T09:26:09.767Z"
 }
