@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.6115733129229002,
-      "SSL.MI": 2.3679865614451696,
-      "BVB.DE": 3.1621133617620285,
-      "MANU": 21.29272885525502,
-      "AJAX.AS": 7.505458992263534,
-      "CCP.L": 2.2095213180609727,
-      "FENER.IS": 0.03125100721979886,
-      "GSRAY.IS": 0.011807307965261832,
-      "BJKAS.IS": 0.016679548454794257,
-      "TSPOR.IS": 0.011983976780526893,
-      "SCP.LS": 0.9160137785053781,
-      "SLBEN.LS": 6.401832793788012,
-      "FCP.LS": 2.599812475786447
+      "JUVE.MI": 1.609062304729906,
+      "SSL.MI": 2.3700797623157217,
+      "BVB.DE": 3.1679292985811798,
+      "MANU": 21.08845500593326,
+      "AJAX.AS": 7.498680063608887,
+      "CCP.L": 2.2121757685615084,
+      "FENER.IS": 0.031037681435571948,
+      "GSRAY.IS": 0.01160833368572052,
+      "BJKAS.IS": 0.016713191932371786,
+      "TSPOR.IS": 0.01198793828378373,
+      "SCP.LS": 0.9144868346149349,
+      "SLBEN.LS": 6.405432772366242,
+      "FCP.LS": 2.6022465921737985
     },
     "model": {
       "calibration": 61,
@@ -4391,6 +4391,16 @@
       "tag": "JOB"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
@@ -4669,19 +4679,9 @@
       "title": "Autopilot: chiude CCP.L per segnale difensivo",
       "detail": "chiude CCP.L per segnale difensivo",
       "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.163219 CCP.L",
-      "detail": "0,37 € · fill simulato 2,27 € · SIM-2781190",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-24T17:22:51.226Z"
+  "updatedAt": "2026-12-24T22:05:25.440Z"
 }
