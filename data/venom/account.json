@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.6094491172172385,
-      "SSL.MI": 2.372826932809664,
-      "BVB.DE": 3.168250335330178,
-      "MANU": 21.030011167764147,
-      "AJAX.AS": 7.503557053860815,
-      "CCP.L": 2.2096113012001357,
-      "FENER.IS": 0.031104533229140318,
-      "GSRAY.IS": 0.011579149457811407,
-      "BJKAS.IS": 0.016859814890905735,
-      "TSPOR.IS": 0.012128370450900872,
-      "SCP.LS": 0.9146652944234973,
-      "SLBEN.LS": 6.403347798183922,
-      "FCP.LS": 2.59788949095657
+      "JUVE.MI": 1.6105495225400441,
+      "SSL.MI": 2.3698292752917314,
+      "BVB.DE": 3.1695005163594807,
+      "MANU": 21.042659929689602,
+      "AJAX.AS": 7.489277748832402,
+      "CCP.L": 2.2107363633200205,
+      "FENER.IS": 0.031147198740150202,
+      "GSRAY.IS": 0.011757036984169543,
+      "BJKAS.IS": 0.016668931668955916,
+      "TSPOR.IS": 0.011963311846164499,
+      "SCP.LS": 0.914218408078176,
+      "SLBEN.LS": 6.39599960191012,
+      "FCP.LS": 2.6013440860106845
     },
     "model": {
       "calibration": 61,
@@ -4420,6 +4420,11 @@
       "tag": "HOLD"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
@@ -4708,14 +4713,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude BVB.DE per segnale difensivo",
-      "detail": "chiude BVB.DE per segnale difensivo",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-25T16:52:27.135Z"
+  "updatedAt": "2026-12-25T21:55:46.940Z"
 }
