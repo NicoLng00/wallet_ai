@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.6120949197619412,
-      "SSL.MI": 2.370096572359177,
-      "BVB.DE": 3.161506650134216,
-      "MANU": 21.052823879854518,
-      "AJAX.AS": 7.506636370935785,
-      "CCP.L": 2.209133190626632,
-      "FENER.IS": 0.03132786302090465,
-      "GSRAY.IS": 0.01178223292663485,
-      "BJKAS.IS": 0.017001842539896107,
-      "TSPOR.IS": 0.012116604910587515,
-      "SCP.LS": 0.9156741970940078,
-      "SLBEN.LS": 6.3969408448777765,
-      "FCP.LS": 2.598444488839082
+      "JUVE.MI": 1.6094491172172385,
+      "SSL.MI": 2.372826932809664,
+      "BVB.DE": 3.168250335330178,
+      "MANU": 21.030011167764147,
+      "AJAX.AS": 7.503557053860815,
+      "CCP.L": 2.2096113012001357,
+      "FENER.IS": 0.031104533229140318,
+      "GSRAY.IS": 0.011579149457811407,
+      "BJKAS.IS": 0.016859814890905735,
+      "TSPOR.IS": 0.012128370450900872,
+      "SCP.LS": 0.9146652944234973,
+      "SLBEN.LS": 6.403347798183922,
+      "FCP.LS": 2.59788949095657
     },
     "model": {
       "calibration": 61,
@@ -4415,6 +4415,16 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude BVB.DE per segnale difensivo",
       "detail": "chiude BVB.DE per segnale difensivo",
       "tag": "AUTO"
@@ -4703,19 +4713,9 @@
       "title": "Autopilot: chiude BVB.DE per segnale difensivo",
       "detail": "chiude BVB.DE per segnale difensivo",
       "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
-    },
-    {
-      "title": "Autopilot (Gemini): vendita demo 0.119885 BVB.DE",
-      "detail": "0,38 € · fill simulato 3,16 € · SIM-3972651",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-25T09:32:07.404Z"
+  "updatedAt": "2026-12-25T16:52:27.135Z"
 }
