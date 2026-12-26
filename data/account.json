@@ -95,10 +95,10 @@
       "NVDA": 132.55375068,
       "SPY": 691.81599708,
       "QQQ": 636.31034064,
-      "BTCUSD": 45809.22294,
+      "BTCUSD": 46134.462348,
       "TSLA": 367.78221792,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1458.31556052,
+      "ETHUSD": 1473.12890712,
       "WTI": 72.8,
       "TLT": 74.45926332,
       "EURUSD": 1.0699810399359724,
@@ -4658,6 +4658,11 @@
       "tag": "HOLD"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude TSLA per limite di detenzione (6g) · apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude TSLA per limite di detenzione (6g); apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -4946,14 +4951,9 @@
       "title": "Take Profit: vendita demo 0.001090 TSLA",
       "detail": "0,40 € · fill simulato 364,20 € · SIM-1965393",
       "tag": "PAPER"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato 0,01 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-26T07:50:07.488Z"
+  "updatedAt": "2026-12-26T14:46:35.852Z"
 }
