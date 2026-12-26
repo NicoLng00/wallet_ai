@@ -1,23 +1,41 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 51.18431293034519,
+    "cash": 50.99681293034519,
     "highWater": 51.25705388675779,
-    "positions": {},
+    "positions": {
+      "BVB.DE": {
+        "quantity": 0.11835229866059731,
+        "averagePrice": 3.1685062668313657,
+        "stopLoss": 3.1110061939434,
+        "takeProfit": 3.2691313943853055,
+        "strategyKey": "bollinger_reversion@1D",
+        "decisionSnapshot": {
+          "strategyKey": "bollinger_reversion@1D",
+          "entryPrice": 3.1685062668313657,
+          "confidence": 57,
+          "score": 76,
+          "tier": "forced",
+          "volatilityRegime": "normal",
+          "aiEngine": "gemini"
+        },
+        "openedAt": "2026-12-26T02:12:53.944Z"
+      }
+    },
     "market": {
-      "JUVE.MI": 1.6105495225400441,
-      "SSL.MI": 2.3698292752917314,
-      "BVB.DE": 3.1695005163594807,
-      "MANU": 21.042659929689602,
-      "AJAX.AS": 7.489277748832402,
-      "CCP.L": 2.2107363633200205,
-      "FENER.IS": 0.031147198740150202,
-      "GSRAY.IS": 0.011757036984169543,
-      "BJKAS.IS": 0.016668931668955916,
-      "TSPOR.IS": 0.011963311846164499,
-      "SCP.LS": 0.914218408078176,
-      "SLBEN.LS": 6.39599960191012,
-      "FCP.LS": 2.6013440860106845
+      "JUVE.MI": 1.61064636397851,
+      "SSL.MI": 2.3672364379969704,
+      "BVB.DE": 3.1685062668313657,
+      "MANU": 21.08134598491601,
+      "AJAX.AS": 7.495901674747413,
+      "CCP.L": 2.2096041141522087,
+      "FENER.IS": 0.03113716963256641,
+      "GSRAY.IS": 0.011754409786757547,
+      "BJKAS.IS": 0.016644485373939137,
+      "TSPOR.IS": 0.011961603281792863,
+      "SCP.LS": 0.915246195920939,
+      "SLBEN.LS": 6.396611545042126,
+      "FCP.LS": 2.601084661433837
     },
     "model": {
       "calibration": 61,
@@ -25,6 +43,23 @@
       "wins": 65
     },
     "trades": [
+      {
+        "id": "SIM-1173944",
+        "symbol": "BVB.DE",
+        "side": "buy",
+        "quantity": 0.11835229866059731,
+        "price": 3.1685062668313657,
+        "notional": 0.375,
+        "realizedPnl": 0,
+        "origin": "Autopilot (Gemini) sonda forzata (giornaliera)",
+        "at": "2026-12-26T02:12:53.944Z",
+        "stopLoss": 3.1110061939434,
+        "takeProfit": 3.2691313943853055,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": null
+      },
       {
         "id": "SIM-1127092",
         "symbol": "BVB.DE",
@@ -4415,6 +4450,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
+      "detail": "apre BVB.DE forzato (nessun trade ancora oggi, score 76)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.118352 BVB.DE",
+      "detail": "0,38 € · fill simulato 3,17 € · SIM-1173944",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4698,24 +4748,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.138821 FCP.LS",
       "detail": "0,38 € · fill simulato 2,70 € · SIM-9832724",
       "tag": "PAPER"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-25T21:55:46.940Z"
+  "updatedAt": "2026-12-26T02:12:54.322Z"
 }
