@@ -5,19 +5,19 @@
     "highWater": 51.25705388675779,
     "positions": {},
     "market": {
-      "JUVE.MI": 1.6082910717861532,
-      "SSL.MI": 2.370199597976834,
-      "BVB.DE": 3.1681959338112664,
-      "MANU": 21.04083915331556,
-      "AJAX.AS": 7.499631803007564,
-      "CCP.L": 2.2116263833453584,
-      "FENER.IS": 0.031101635165422355,
-      "GSRAY.IS": 0.011563120039667633,
-      "BJKAS.IS": 0.016838237142140555,
-      "TSPOR.IS": 0.012123346248230187,
-      "SCP.LS": 0.9145346222025239,
-      "SLBEN.LS": 6.404219206454709,
-      "FCP.LS": 2.6025233674293204
+      "JUVE.MI": 1.6127254758197787,
+      "SSL.MI": 2.3699431123657226,
+      "BVB.DE": 3.1652922495657423,
+      "MANU": 21.065938868675236,
+      "AJAX.AS": 7.494621093653864,
+      "CCP.L": 2.2086098740911897,
+      "FENER.IS": 0.031146558255342703,
+      "GSRAY.IS": 0.011582242550588383,
+      "BJKAS.IS": 0.016812913361761796,
+      "TSPOR.IS": 0.012131445128370177,
+      "SCP.LS": 0.9150003665341251,
+      "SLBEN.LS": 6.389039224686717,
+      "FCP.LS": 2.5998247028166954
     },
     "model": {
       "calibration": 61,
@@ -4493,6 +4493,16 @@
       "tag": "JOB"
     },
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: chiude BVB.DE per segnale difensivo",
       "detail": "chiude BVB.DE per segnale difensivo",
       "tag": "AUTO"
@@ -4771,19 +4781,9 @@
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: chiude CCP.L per segnale difensivo",
-      "detail": "chiude CCP.L per segnale difensivo",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Feedback salvato nel calibratore",
-      "detail": "P&L realizzato -0,00 €. Il modello adatta solo il peso di confidenza locale.",
-      "tag": "LEARN"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-27T16:39:25.503Z"
+  "updatedAt": "2026-12-27T21:03:26.638Z"
 }
