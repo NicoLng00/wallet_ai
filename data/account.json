@@ -1,26 +1,9 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 48.893576947248675,
+    "cash": 49.036072110970565,
     "highWater": 50.164369507024865,
     "positions": {
-      "NKE": {
-        "quantity": 0.008916631110589726,
-        "averagePrice": 30.272730480000003,
-        "stopLoss": 29.137016902729492,
-        "takeProfit": 32.26022924022339,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 30.27273048,
-          "confidence": 85,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-22T03:44:20.117Z"
-      },
       "WTI": {
         "quantity": 0.005075417113283098,
         "averagePrice": 72.8,
@@ -129,10 +112,10 @@
       "NVDA": 132.57289773000002,
       "SPY": 691.91592813,
       "QQQ": 636.40225404,
-      "BTCUSD": 45885.010059,
+      "BTCUSD": 44698.83642,
       "TSLA": 367.83534311999995,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1470.81792312,
+      "ETHUSD": 1425.98822436,
       "WTI": 72.8,
       "TLT": 74.47001877,
       "EURUSD": 1.069826506235484,
@@ -174,10 +157,27 @@
     },
     "model": {
       "calibration": 60,
-      "outcomes": 130,
-      "wins": 61
+      "outcomes": 131,
+      "wins": 62
     },
     "trades": [
+      {
+        "id": "SIM-4321268",
+        "symbol": "NKE",
+        "side": "sell",
+        "quantity": 0.008916631110589726,
+        "price": 31.117194989999998,
+        "notional": 0.27746054892212074,
+        "realizedPnl": 0.007529778521654861,
+        "origin": "Autopilot chiusura per limite di tempo",
+        "at": "2026-12-28T07:52:01.268Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-9144096",
         "symbol": "IBM",
@@ -4721,6 +4721,21 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude NKE per limite di detenzione (6g)",
+      "detail": "chiude NKE per limite di detenzione (6g)",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot chiusura per limite di tempo: vendita demo 0.008917 NKE",
+      "detail": "0,28 € · fill simulato 31,12 € · SIM-4321268",
+      "tag": "PAPER"
+    },
+    {
       "title": "Autopilot: apre IBM forzato (nessun trade ancora oggi, score 87)",
       "detail": "apre IBM forzato (nessun trade ancora oggi, score 87)",
       "tag": "AUTO"
@@ -5004,24 +5019,9 @@
       "title": "Autopilot: monitora",
       "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-28T00:52:25.198Z"
+  "updatedAt": "2026-12-28T07:52:02.442Z"
 }
