@@ -1,48 +1,47 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 50.99655666988691,
+    "cash": 51.18570509434587,
     "highWater": 51.25705388675779,
-    "positions": {
-      "BVB.DE": {
-        "quantity": 0.11782389814949244,
-        "averagePrice": 3.182715950580824,
-        "stopLoss": 3.1252158776928582,
-        "takeProfit": 3.2833410781347636,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 3.182715950580824,
-          "confidence": 57,
-          "score": 74,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-29T02:19:52.547Z"
-      }
-    },
+    "positions": {},
     "market": {
-      "JUVE.MI": 1.6657371488958495,
-      "SSL.MI": 2.5301627139203346,
-      "BVB.DE": 3.1938602524363735,
-      "MANU": 20.418883851219817,
-      "AJAX.AS": 7.364541258733444,
-      "CCP.L": 2.2640611051980293,
-      "FENER.IS": 0.034993622844017996,
-      "GSRAY.IS": 0.01215164916571772,
-      "BJKAS.IS": 0.019752840226494397,
-      "TSPOR.IS": 0.012510247065356157,
-      "SCP.LS": 0.916173648604808,
-      "SLBEN.LS": 6.383826546488242,
-      "FCP.LS": 2.4976853158098473
+      "JUVE.MI": 1.719986920512665,
+      "SSL.MI": 2.5197070837379374,
+      "BVB.DE": 3.1967065287644965,
+      "MANU": 20.777993697948464,
+      "AJAX.AS": 7.313791720112849,
+      "CCP.L": 2.2125294981662753,
+      "FENER.IS": 0.034836347018633786,
+      "GSRAY.IS": 0.012141826271767794,
+      "BJKAS.IS": 0.019948312462473337,
+      "TSPOR.IS": 0.012350382441491286,
+      "SCP.LS": 0.9499744268172498,
+      "SLBEN.LS": 6.392930677981914,
+      "FCP.LS": 2.4997975597622872
     },
     "model": {
       "calibration": 61,
-      "outcomes": 132,
-      "wins": 66
+      "outcomes": 133,
+      "wins": 67
     },
     "trades": [
+      {
+        "id": "SIM-6861171",
+        "symbol": "BVB.DE",
+        "side": "sell",
+        "quantity": 0.11782389814949244,
+        "price": 3.1967065287644965,
+        "notional": 0.37664842445896557,
+        "realizedPnl": 0.001648424458965559,
+        "origin": "Autopilot (Gemini)",
+        "at": "2026-12-29T17:54:21.171Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_win"
+      },
       {
         "id": "SIM-0792547",
         "symbol": "BVB.DE",
@@ -4552,6 +4551,26 @@
   },
   "activity": [
     {
+      "title": "Autopilot: chiude BVB.DE per segnale difensivo",
+      "detail": "chiude BVB.DE per segnale difensivo",
+      "tag": "AUTO"
+    },
+    {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato 0,00 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Autopilot (Gemini): vendita demo 0.117824 BVB.DE",
+      "detail": "0,38 € · fill simulato 3,20 € · SIM-6861171",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Contesto Gemini venom troncato per budget",
+      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
+      "tag": "JOB"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -4830,29 +4849,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: apre CCP.L forzato (nessun trade ancora oggi, score 83)",
-      "detail": "apre CCP.L forzato (nessun trade ancora oggi, score 83)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.158312 CCP.L",
-      "detail": "0,35 € · fill simulato 2,24 € · SIM-1967864",
-      "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Contesto Gemini venom troncato per budget",
-      "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
-      "tag": "JOB"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-29T09:47:12.867Z"
+  "updatedAt": "2026-12-29T17:54:21.349Z"
 }
