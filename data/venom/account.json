@@ -23,19 +23,19 @@
       }
     },
     "market": {
-      "JUVE.MI": 1.6089356124079954,
-      "SSL.MI": 2.368056633146394,
-      "BVB.DE": 3.182715950580824,
-      "MANU": 21.092925918240883,
-      "AJAX.AS": 7.416471809836343,
-      "CCP.L": 2.216731646712416,
-      "FENER.IS": 0.031195138318801212,
-      "GSRAY.IS": 0.011593208814289095,
-      "BJKAS.IS": 0.016868916905771254,
-      "TSPOR.IS": 0.012158529101274808,
-      "SCP.LS": 0.9145211733984132,
-      "SLBEN.LS": 6.399256572211918,
-      "FCP.LS": 2.6033753527767254
+      "JUVE.MI": 1.6657371488958495,
+      "SSL.MI": 2.5301627139203346,
+      "BVB.DE": 3.1938602524363735,
+      "MANU": 20.418883851219817,
+      "AJAX.AS": 7.364541258733444,
+      "CCP.L": 2.2640611051980293,
+      "FENER.IS": 0.034993622844017996,
+      "GSRAY.IS": 0.01215164916571772,
+      "BJKAS.IS": 0.019752840226494397,
+      "TSPOR.IS": 0.012510247065356157,
+      "SCP.LS": 0.916173648604808,
+      "SLBEN.LS": 6.383826546488242,
+      "FCP.LS": 2.4976853158098473
     },
     "model": {
       "calibration": 61,
@@ -4552,6 +4552,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "13 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: apre BVB.DE forzato (nessun trade ancora oggi, score 74)",
       "detail": "apre BVB.DE forzato (nessun trade ancora oggi, score 74)",
       "tag": "AUTO"
@@ -4845,14 +4850,9 @@
       "title": "Contesto Gemini venom troncato per budget",
       "detail": "Notizie ridotte per: JUVE.MI, SSL.MI, BVB.DE, MANU, AJAX.AS, CCP.L, FENER.IS, GSRAY.IS, BJKAS.IS, TSPOR.IS, SCP.LS, SLBEN.LS, FCP.LS.",
       "tag": "JOB"
-    },
-    {
-      "title": "Autopilot: chiude CCP.L per segnale difensivo",
-      "detail": "chiude CCP.L per segnale difensivo",
-      "tag": "AUTO"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": false,
-  "updatedAt": "2026-12-29T02:19:52.963Z"
+  "updatedAt": "2026-12-29T09:47:12.867Z"
 }
