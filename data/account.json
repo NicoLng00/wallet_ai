@@ -1,7 +1,7 @@
 {
   "demoAccount": {
     "version": 2,
-    "cash": 49.05832356873033,
+    "cash": 49.20337690775956,
     "highWater": 50.164369507024865,
     "positions": {
       "SPY": {
@@ -72,23 +72,6 @@
         },
         "openedAt": "2026-12-28T00:52:24.096Z"
       },
-      "NKE": {
-        "quantity": 0.009859919502800773,
-        "averagePrice": 31.54856253,
-        "stopLoss": 30.565663000406666,
-        "takeProfit": 33.26863670678833,
-        "strategyKey": "bollinger_reversion@1D",
-        "decisionSnapshot": {
-          "strategyKey": "bollinger_reversion@1D",
-          "entryPrice": 31.548562529999998,
-          "confidence": 85,
-          "score": 90,
-          "tier": "forced",
-          "volatilityRegime": "normal",
-          "aiEngine": "gemini"
-        },
-        "openedAt": "2026-12-29T02:14:45.630Z"
-      },
       "WTI": {
         "quantity": 0.0050731096938447405,
         "averagePrice": 72.8,
@@ -108,59 +91,76 @@
       }
     },
     "market": {
-      "AAPL": 317.92625455999996,
-      "NVDA": 128.392934,
-      "SPY": 685.33190672,
-      "QQQ": 628.3977383999999,
-      "BTCUSD": 45436.545871999995,
-      "TSLA": 361.31226904,
+      "AAPL": 319.20314224,
+      "NVDA": 128.31782295999997,
+      "SPY": 685.02207368,
+      "QQQ": 628.7075714399999,
+      "BTCUSD": 46815.772344,
+      "TSLA": 363.85665552,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1463.5667810399998,
+      "ETHUSD": 1493.65814144,
       "WTI": 72.8,
-      "TLT": 74.41626288,
+      "TLT": 74.33176295999999,
       "EURUSD": 1.0650897657654588,
       "ES": 7730,
-      "MSFT": 432.18892415999994,
-      "GOOGL": 263.97775008,
-      "AMZN": 254.69214775999995,
-      "META": 660.92081872,
-      "JPM": 289.81594784,
-      "V": 417.57043799999997,
-      "MA": 637.10123016,
-      "UNH": 329.25863272,
-      "HD": 306.24648784,
-      "PG": 163.48856744,
-      "JNJ": 242.78704791999996,
-      "KO": 88.47141624,
-      "PEP": 131.32226456,
-      "DIS": 126.6559912,
-      "NFLX": 58.924610879999996,
-      "ADBE": 190.52854184,
-      "CRM": 144.8704184,
-      "ORCL": 106.29151047999999,
-      "INTC": 53.019005359999994,
-      "AMD": 444.69491231999996,
-      "COST": 986.51778824,
-      "WMT": 115.6710016,
-      "BAC": 43.93056952,
-      "XOM": 152.10924487999998,
-      "CVX": 200.57464344,
-      "PFE": 25.01197632,
-      "ABBV": 275.63873903999996,
-      "MRK": 129.50082184,
-      "T": 22.739867359999998,
-      "VZ": 48.14617664,
-      "CSCO": 129.74493271999998,
-      "IBM": 267.23569144,
-      "NKE": 30.7016376,
-      "MCD": 271.71418719999997
+      "MSFT": 433.92586696,
+      "GOOGL": 264.8133604,
+      "AMZN": 255.22731391999997,
+      "META": 662.09442872,
+      "JPM": 289.38405936,
+      "V": 416.03066168,
+      "MA": 635.1765097599999,
+      "UNH": 328.141356,
+      "HD": 304.65976711999997,
+      "PG": 163.2256788,
+      "JNJ": 242.16738184,
+      "KO": 88.35874967999999,
+      "PEP": 130.29887664,
+      "DIS": 126.61843568,
+      "NFLX": 58.47394464,
+      "ADBE": 189.45820951999997,
+      "CRM": 143.60291959999998,
+      "ORCL": 106.48867695999999,
+      "INTC": 53.112894159999996,
+      "AMD": 444.14096839999996,
+      "COST": 989.4283410399999,
+      "WMT": 115.76489039999998,
+      "BAC": 43.8460696,
+      "XOM": 151.92146728,
+      "CVX": 200.09581056,
+      "PFE": 24.9274764,
+      "ABBV": 274.14590712,
+      "MRK": 128.81543359999998,
+      "T": 22.73047848,
+      "VZ": 48.09923223999999,
+      "CSCO": 128.98443343999998,
+      "IBM": 268.13702391999993,
+      "NKE": 30.485693359999996,
+      "MCD": 271.07574336
     },
     "model": {
       "calibration": 59,
-      "outcomes": 133,
+      "outcomes": 134,
       "wins": 62
     },
     "trades": [
+      {
+        "id": "SIM-5001661",
+        "symbol": "NKE",
+        "side": "sell",
+        "quantity": 0.009859919502800773,
+        "price": 30.485693359999996,
+        "notional": 0.300586482516668,
+        "realizedPnl": -0.01047980445820873,
+        "origin": "Stop Loss",
+        "at": "2026-12-30T23:56:41.661Z",
+        "stopLoss": null,
+        "takeProfit": null,
+        "accountMode": "demo",
+        "tier": "forced",
+        "strategyKey": "bollinger_reversion@1D",
+        "outcomeTag": "forced_loss"
+      },
       {
         "id": "SIM-0781505",
         "symbol": "WTI",
@@ -4794,6 +4794,21 @@
       "tag": "HOLD"
     },
     {
+      "title": "Feedback salvato nel calibratore",
+      "detail": "P&L realizzato -0,01 €. Il modello adatta solo il peso di confidenza locale.",
+      "tag": "LEARN"
+    },
+    {
+      "title": "Stop Loss: vendita demo 0.009860 NKE",
+      "detail": "0,30 € · fill simulato 30,49 € · SIM-5001661",
+      "tag": "PAPER"
+    },
+    {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: monitora",
       "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
@@ -5072,24 +5087,9 @@
       "title": "Autopilot: monitora",
       "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
       "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
-    },
-    {
-      "title": "Autopilot: chiude PEP per limite di detenzione (6g) · apre NKE forzato (nessun trade ancora oggi, score 90)",
-      "detail": "chiude PEP per limite di detenzione (6g); apre NKE forzato (nessun trade ancora oggi, score 90)",
-      "tag": "AUTO"
-    },
-    {
-      "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.008917 NKE",
-      "detail": "0,27 € · fill simulato 30,27 € · SIM-1060117",
-      "tag": "PAPER"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2026-12-30T18:28:29.358Z"
+  "updatedAt": "2026-12-30T23:56:43.491Z"
 }
