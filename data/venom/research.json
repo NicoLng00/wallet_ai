@@ -27,16 +27,16 @@
               "maxDrawdown": 11.384366470996186
             },
             "inSampleBaseline": {
-              "winRate": 29.949951006794002,
-              "avgReturn": 0.23148340709242426,
-              "count": 27.27777777777778
+              "winRate": 28.740354870072462,
+              "avgReturn": 0.20572156421154442,
+              "count": 27.866666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 28.47594719808342,
-              "avgReturn": -0.020474100974381564,
-              "count": 12.38888888888889
+              "winRate": 29.509143452770896,
+              "avgReturn": -0.036986729478549495,
+              "count": 12.444444444444445
             },
-            "checkedAt": "2026-12-30T14:13:29.582Z"
+            "checkedAt": "2026-12-31T14:26:48.562Z"
           },
           "macd_cross@1D": {
             "validated": true,
@@ -62,16 +62,16 @@
               "maxDrawdown": 13.014709260126974
             },
             "inSampleBaseline": {
-              "winRate": 29.53441850975865,
-              "avgReturn": 0.29543542924777405,
-              "count": 43.666666666666664
+              "winRate": 27.638241724673144,
+              "avgReturn": 0.149802407317645,
+              "count": 42.68888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 29.26613216476234,
-              "avgReturn": -0.046924432895249106,
+              "winRate": 29.799197865832365,
+              "avgReturn": -0.02799587491191915,
               "count": 19.41111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.641Z"
+            "checkedAt": "2026-12-31T14:26:48.650Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -80,8 +80,8 @@
             "label": "Bollinger mean-reversion (20,2σ)",
             "timeframe": "1D",
             "count": 41,
-            "winRate": 28.57142857142857,
-            "avgReturn": 0.08066461995939601,
+            "winRate": 21.428571428571427,
+            "avgReturn": 0.0034445427393187916,
             "inSample": {
               "count": 27,
               "winRate": 37.03703703703704,
@@ -91,22 +91,22 @@
             },
             "outOfSample": {
               "count": 14,
-              "winRate": 28.57142857142857,
-              "avgReturn": 0.08066461995939601,
-              "totalReturn": 1.1293046794315442,
+              "winRate": 21.428571428571427,
+              "avgReturn": 0.0034445427393187916,
+              "totalReturn": 0.04822359835046308,
               "maxDrawdown": 1.823529411764706
             },
             "inSampleBaseline": {
-              "winRate": 27.624570115128492,
-              "avgReturn": 0.15167321580573148,
-              "count": 23.5
+              "winRate": 30.08190226675506,
+              "avgReturn": 0.3286937373289482,
+              "count": 24.144444444444446
             },
             "outOfSampleBaseline": {
-              "winRate": 31.018781146232122,
-              "avgReturn": 0.03308546908225145,
-              "count": 10.522222222222222
+              "winRate": 30.160728976905467,
+              "avgReturn": -0.015301282119070295,
+              "count": 10.566666666666666
             },
-            "checkedAt": "2026-12-30T14:13:29.661Z"
+            "checkedAt": "2026-12-31T14:26:48.672Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -132,16 +132,16 @@
               "maxDrawdown": 8.198622446870445
             },
             "inSampleBaseline": {
-              "winRate": 28.501600271804758,
-              "avgReturn": 0.24716950234711024,
-              "count": 35.86666666666667
+              "winRate": 28.38223742739147,
+              "avgReturn": 0.22565393061485983,
+              "count": 35.82222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 29.391368469643922,
-              "avgReturn": -0.006922790883930593,
-              "count": 16.544444444444444
+              "winRate": 31.66055989846542,
+              "avgReturn": 0.07255124228700459,
+              "count": 16.366666666666667
             },
-            "checkedAt": "2026-12-30T14:13:29.674Z"
+            "checkedAt": "2026-12-31T14:26:48.688Z"
           },
           "hybrid_confluence@1D": {
             "validated": true,
@@ -167,16 +167,16 @@
               "maxDrawdown": 2.8594482828180947
             },
             "inSampleBaseline": {
-              "winRate": 28.170407751290103,
-              "avgReturn": 0.31857804627600406,
-              "count": 10.511111111111111
+              "winRate": 30.923169747731144,
+              "avgReturn": 0.40626553647037045,
+              "count": 10.5
             },
             "outOfSampleBaseline": {
-              "winRate": 28.35008818342152,
-              "avgReturn": -0.11224062988453344,
-              "count": 4.5
+              "winRate": 28.796737213403876,
+              "avgReturn": -0.10005361895643403,
+              "count": 4.811111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.714Z"
+            "checkedAt": "2026-12-31T14:26:48.749Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -202,16 +202,16 @@
               "maxDrawdown": 4.172932330827067
             },
             "inSampleBaseline": {
-              "winRate": 28.177209963586822,
-              "avgReturn": 0.2952008563260351,
-              "count": 24.27777777777778
+              "winRate": 27.57957925386975,
+              "avgReturn": 0.15754200585923084,
+              "count": 24.511111111111113
             },
             "outOfSampleBaseline": {
-              "winRate": 31.255177647334513,
-              "avgReturn": 0.09328647486173271,
-              "count": 11.455555555555556
+              "winRate": 31.202439984431738,
+              "avgReturn": 0.048861244271496414,
+              "count": 11.255555555555556
             },
-            "checkedAt": "2026-12-30T14:13:29.724Z"
+            "checkedAt": "2026-12-31T14:26:48.761Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -237,16 +237,16 @@
               "maxDrawdown": 1.953125
             },
             "inSampleBaseline": {
-              "winRate": 29.237752987752987,
-              "avgReturn": 0.2341357519476699,
-              "count": 8.511111111111111
+              "winRate": 29.508577841911176,
+              "avgReturn": 0.31988369467784145,
+              "count": 7.966666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 34.417107583774246,
-              "avgReturn": 0.37281894188867204,
-              "count": 3.488888888888889
+              "winRate": 30.059523809523807,
+              "avgReturn": 0.0687344308354298,
+              "count": 3.6444444444444444
             },
-            "checkedAt": "2026-12-30T14:13:29.727Z"
+            "checkedAt": "2026-12-31T14:26:48.769Z"
           }
         }
       },
@@ -259,33 +259,33 @@
             "label": "SMA50/RSI14 (trend)",
             "timeframe": "1D",
             "count": 143,
-            "winRate": 39.6551724137931,
-            "avgReturn": 0.23202078292471426,
+            "winRate": 38.59649122807017,
+            "avgReturn": 0.18342874171023021,
             "inSample": {
-              "count": 85,
-              "winRate": 47.05882352941176,
-              "avgReturn": -0.05013722916605297,
-              "totalReturn": -4.261664479114502,
+              "count": 86,
+              "winRate": 47.674418604651166,
+              "avgReturn": -0.01464996915074656,
+              "totalReturn": -1.259897346964204,
               "maxDrawdown": 45.80086203705566
             },
             "outOfSample": {
-              "count": 58,
-              "winRate": 39.6551724137931,
-              "avgReturn": 0.23202078292471426,
-              "totalReturn": 13.457205409633428,
+              "count": 57,
+              "winRate": 38.59649122807017,
+              "avgReturn": 0.18342874171023021,
+              "totalReturn": 10.455438277483122,
               "maxDrawdown": 19.07637624952853
             },
             "inSampleBaseline": {
-              "winRate": 44.18037803927648,
-              "avgReturn": 0.16120078982743402,
-              "count": 67.62222222222222
+              "winRate": 42.78809591381541,
+              "avgReturn": 0.07604177146009414,
+              "count": 69
             },
             "outOfSampleBaseline": {
-              "winRate": 45.15840301411084,
-              "avgReturn": 0.231421399626521,
-              "count": 30.055555555555557
+              "winRate": 47.22276928962416,
+              "avgReturn": 0.3368852519420903,
+              "count": 30.91111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.771Z"
+            "checkedAt": "2026-12-31T14:26:48.860Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -311,16 +311,16 @@
               "maxDrawdown": 18.669684105275607
             },
             "inSampleBaseline": {
-              "winRate": 43.181828660732215,
-              "avgReturn": 0.06848791475151737,
-              "count": 84.33333333333333
+              "winRate": 42.626206375897965,
+              "avgReturn": 0.02322118328918476,
+              "count": 84.0111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 46.35930638277959,
-              "avgReturn": 0.32436625197177105,
-              "count": 38.34444444444444
+              "winRate": 46.590226764122335,
+              "avgReturn": 0.3540791221151609,
+              "count": 38.36666666666667
             },
-            "checkedAt": "2026-12-30T14:13:29.800Z"
+            "checkedAt": "2026-12-31T14:26:48.915Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -346,16 +346,16 @@
               "maxDrawdown": 8.858864871482986
             },
             "inSampleBaseline": {
-              "winRate": 44.02195228336617,
-              "avgReturn": 0.13185254260814977,
-              "count": 21.555555555555557
+              "winRate": 43.56634166530974,
+              "avgReturn": 0.1305518194258583,
+              "count": 22.07777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 46.288597205263876,
-              "avgReturn": 0.36759175528488663,
-              "count": 10.533333333333333
+              "winRate": 48.0738936988937,
+              "avgReturn": 0.4958712452140631,
+              "count": 9.877777777777778
             },
-            "checkedAt": "2026-12-30T14:13:29.804Z"
+            "checkedAt": "2026-12-31T14:26:48.921Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -381,16 +381,16 @@
               "maxDrawdown": 26.32549306642462
             },
             "inSampleBaseline": {
-              "winRate": 43.02890150849758,
-              "avgReturn": 0.13286623989147658,
-              "count": 48.31111111111111
+              "winRate": 42.704036201165486,
+              "avgReturn": 0.0693327848993565,
+              "count": 48.91111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 46.52748791293735,
-              "avgReturn": 0.2865435500575003,
-              "count": 21.255555555555556
+              "winRate": 44.79815443633055,
+              "avgReturn": 0.25875651659203225,
+              "count": 21.11111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.809Z"
+            "checkedAt": "2026-12-31T14:26:48.926Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -416,16 +416,16 @@
               "maxDrawdown": 8.231258865432462
             },
             "inSampleBaseline": {
-              "winRate": 42.631159534007004,
-              "avgReturn": 0.12264823992529743,
-              "count": 41.544444444444444
+              "winRate": 42.62005366445113,
+              "avgReturn": 0.10216087799429552,
+              "count": 40.766666666666666
             },
             "outOfSampleBaseline": {
-              "winRate": 46.55492265649197,
-              "avgReturn": 0.3516708436456047,
-              "count": 18.122222222222224
+              "winRate": 47.818139770960926,
+              "avgReturn": 0.42080428285885413,
+              "count": 18.58888888888889
             },
-            "checkedAt": "2026-12-30T14:13:29.838Z"
+            "checkedAt": "2026-12-31T14:26:48.962Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -451,16 +451,16 @@
               "maxDrawdown": 37.45032473149379
             },
             "inSampleBaseline": {
-              "winRate": 43.73080171804838,
-              "avgReturn": 0.1353313258425588,
-              "count": 36.233333333333334
+              "winRate": 41.923152730211115,
+              "avgReturn": 0.045373507149503035,
+              "count": 36.05555555555556
             },
             "outOfSampleBaseline": {
-              "winRate": 43.79522290869602,
-              "avgReturn": 0.12030383850448821,
-              "count": 16.488888888888887
+              "winRate": 47.035328516292765,
+              "avgReturn": 0.42265581336892166,
+              "count": 15.588888888888889
             },
-            "checkedAt": "2026-12-30T14:13:29.843Z"
+            "checkedAt": "2026-12-31T14:26:48.967Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -486,16 +486,16 @@
               "maxDrawdown": 3.728037127729249
             },
             "inSampleBaseline": {
-              "winRate": 43.75465516451498,
-              "avgReturn": 0.16262141149144976,
-              "count": 38.4
+              "winRate": 43.49151328514526,
+              "avgReturn": 0.07691836806803463,
+              "count": 37.86666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 47.71591933668368,
-              "avgReturn": 0.4387919821666554,
-              "count": 17.044444444444444
+              "winRate": 47.27310541868356,
+              "avgReturn": 0.4281037815857541,
+              "count": 17.72222222222222
             },
-            "checkedAt": "2026-12-30T14:13:29.846Z"
+            "checkedAt": "2026-12-31T14:26:48.970Z"
           }
         }
       },
@@ -525,16 +525,16 @@
               "maxDrawdown": 18.914861541595542
             },
             "inSampleBaseline": {
-              "winRate": 39.56940673761084,
-              "avgReturn": -0.09465866451484509,
-              "count": 62.355555555555554
+              "winRate": 39.83911935883474,
+              "avgReturn": -0.008299186810197359,
+              "count": 61.355555555555554
             },
             "outOfSampleBaseline": {
-              "winRate": 51.39178884198241,
-              "avgReturn": 0.8955683027523543,
-              "count": 29.633333333333333
+              "winRate": 51.76029291021412,
+              "avgReturn": 0.8422290408787056,
+              "count": 29.055555555555557
             },
-            "checkedAt": "2026-12-30T14:13:29.869Z"
+            "checkedAt": "2026-12-31T14:26:48.985Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -542,9 +542,9 @@
             "strategyId": "macd_cross",
             "label": "MACD crossover (12/26/9)",
             "timeframe": "1D",
-            "count": 140,
-            "winRate": 38.59649122807017,
-            "avgReturn": 0.668142902484927,
+            "count": 141,
+            "winRate": 39.6551724137931,
+            "avgReturn": 0.7387250889540726,
             "inSample": {
               "count": 83,
               "winRate": 25.301204819277107,
@@ -553,23 +553,23 @@
               "maxDrawdown": 57.03708568776435
             },
             "outOfSample": {
-              "count": 57,
-              "winRate": 38.59649122807017,
-              "avgReturn": 0.668142902484927,
-              "totalReturn": 38.08414544164084,
+              "count": 58,
+              "winRate": 39.6551724137931,
+              "avgReturn": 0.7387250889540726,
+              "totalReturn": 42.84605515933621,
               "maxDrawdown": 17.151118228173686
             },
             "inSampleBaseline": {
-              "winRate": 39.74066057333004,
-              "avgReturn": -0.10261864697564353,
-              "count": 61.7
+              "winRate": 39.46551475637376,
+              "avgReturn": -0.08440593040689987,
+              "count": 62.03333333333333
             },
             "outOfSampleBaseline": {
-              "winRate": 51.53277723812773,
-              "avgReturn": 0.8347028632296989,
-              "count": 29.38888888888889
+              "winRate": 51.008794816673074,
+              "avgReturn": 0.722105807377215,
+              "count": 29.91111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.895Z"
+            "checkedAt": "2026-12-31T14:26:49.013Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -595,16 +595,16 @@
               "maxDrawdown": 7.012917983761969
             },
             "inSampleBaseline": {
-              "winRate": 40.25957384691631,
-              "avgReturn": -0.10425997548796326,
-              "count": 23.066666666666666
+              "winRate": 40.29819738189967,
+              "avgReturn": -0.0024034529830001725,
+              "count": 23.877777777777776
             },
             "outOfSampleBaseline": {
-              "winRate": 53.132538757538754,
-              "avgReturn": 0.8673865525146757,
-              "count": 10.855555555555556
+              "winRate": 52.673180520316755,
+              "avgReturn": 0.785325836389126,
+              "count": 11.277777777777779
             },
-            "checkedAt": "2026-12-30T14:13:29.899Z"
+            "checkedAt": "2026-12-31T14:26:49.017Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -612,9 +612,9 @@
             "strategyId": "donchian_breakout",
             "label": "Donchian breakout (20)",
             "timeframe": "1D",
-            "count": 62,
-            "winRate": 39.285714285714285,
-            "avgReturn": 0.7952061646339098,
+            "count": 63,
+            "winRate": 41.37931034482759,
+            "avgReturn": 0.96088885537643,
             "inSample": {
               "count": 34,
               "winRate": 29.411764705882355,
@@ -623,23 +623,23 @@
               "maxDrawdown": 14.663076222471897
             },
             "outOfSample": {
-              "count": 28,
-              "winRate": 39.285714285714285,
-              "avgReturn": 0.7952061646339098,
-              "totalReturn": 22.265772609749476,
+              "count": 29,
+              "winRate": 41.37931034482759,
+              "avgReturn": 0.96088885537643,
+              "totalReturn": 27.865776805916468,
               "maxDrawdown": 12.484268456749232
             },
             "inSampleBaseline": {
-              "winRate": 39.85433973315859,
-              "avgReturn": 0.011541006618030461,
-              "count": 28.77777777777778
+              "winRate": 40.17410841454427,
+              "avgReturn": -0.05393347579778848,
+              "count": 29.122222222222224
             },
             "outOfSampleBaseline": {
-              "winRate": 51.17295394842284,
-              "avgReturn": 0.9203541171141336,
-              "count": 13.688888888888888
+              "winRate": 52.23239925613505,
+              "avgReturn": 0.9565947600553667,
+              "count": 14.233333333333333
             },
-            "checkedAt": "2026-12-30T14:13:29.902Z"
+            "checkedAt": "2026-12-31T14:26:49.020Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -665,16 +665,16 @@
               "maxDrawdown": 10.892420819770628
             },
             "inSampleBaseline": {
-              "winRate": 38.003119219717135,
-              "avgReturn": -0.14847039465657874,
-              "count": 43.03333333333333
+              "winRate": 39.66622111899203,
+              "avgReturn": -0.08295058617145191,
+              "count": 42.28888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 52.244322387943114,
-              "avgReturn": 0.8379540703053294,
-              "count": 20.333333333333332
+              "winRate": 50.63665771472218,
+              "avgReturn": 0.8710274090162144,
+              "count": 21.1
             },
-            "checkedAt": "2026-12-30T14:13:29.931Z"
+            "checkedAt": "2026-12-31T14:26:49.046Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -684,7 +684,7 @@
             "timeframe": "1D",
             "count": 55,
             "winRate": 44.827586206896555,
-            "avgReturn": 1.07032753296837,
+            "avgReturn": 1.1934804520557916,
             "inSample": {
               "count": 26,
               "winRate": 30.76923076923077,
@@ -695,21 +695,21 @@
             "outOfSample": {
               "count": 29,
               "winRate": 44.827586206896555,
-              "avgReturn": 1.07032753296837,
-              "totalReturn": 31.03949845608273,
+              "avgReturn": 1.1934804520557916,
+              "totalReturn": 34.61093310961795,
               "maxDrawdown": 12.484268456749232
             },
             "inSampleBaseline": {
-              "winRate": 39.90985690022544,
-              "avgReturn": -0.10410266329708943,
-              "count": 23.844444444444445
+              "winRate": 39.617059280442284,
+              "avgReturn": -0.007040935101708145,
+              "count": 23.655555555555555
             },
             "outOfSampleBaseline": {
-              "winRate": 52.74974798259112,
-              "avgReturn": 0.9745351277282007,
-              "count": 10.733333333333333
+              "winRate": 48.5688408359977,
+              "avgReturn": 0.6910360540913038,
+              "count": 10.78888888888889
             },
-            "checkedAt": "2026-12-30T14:13:29.936Z"
+            "checkedAt": "2026-12-31T14:26:49.050Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -735,16 +735,16 @@
               "maxDrawdown": 5.008457045481123
             },
             "inSampleBaseline": {
-              "winRate": 39.367593634424395,
-              "avgReturn": -0.07231331207510319,
-              "count": 33.05555555555556
+              "winRate": 40.46249260122594,
+              "avgReturn": -0.007103533106365687,
+              "count": 32.7
             },
             "outOfSampleBaseline": {
-              "winRate": 52.60600011265198,
-              "avgReturn": 0.8980842212968274,
-              "count": 14.855555555555556
+              "winRate": 51.190436985328596,
+              "avgReturn": 0.8088166743519041,
+              "count": 16.677777777777777
             },
-            "checkedAt": "2026-12-30T14:13:29.939Z"
+            "checkedAt": "2026-12-31T14:26:49.053Z"
           }
         }
       },
@@ -774,16 +774,16 @@
               "maxDrawdown": 29.045318702676084
             },
             "inSampleBaseline": {
-              "winRate": 46.50076633494685,
-              "avgReturn": 0.16212319344691647,
-              "count": 73.1
+              "winRate": 46.43059389563134,
+              "avgReturn": 0.15226229704534994,
+              "count": 72.58888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 33.51885862368889,
-              "avgReturn": -0.541450691460928,
-              "count": 31.711111111111112
+              "winRate": 35.185527654234896,
+              "avgReturn": -0.39128796036276225,
+              "count": 32.22222222222222
             },
-            "checkedAt": "2026-12-30T14:13:30.128Z"
+            "checkedAt": "2026-12-31T14:26:49.157Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -809,16 +809,16 @@
               "maxDrawdown": 69.4728869513899
             },
             "inSampleBaseline": {
-              "winRate": 45.657738300204166,
-              "avgReturn": 0.1458981157195339,
-              "count": 85.96666666666667
+              "winRate": 46.05234011458526,
+              "avgReturn": 0.19018406087183576,
+              "count": 86.13333333333334
             },
             "outOfSampleBaseline": {
-              "winRate": 34.46234742054646,
-              "avgReturn": -0.4320009061900788,
-              "count": 37.63333333333333
+              "winRate": 34.16303755458744,
+              "avgReturn": -0.5233822745352815,
+              "count": 37.2
             },
-            "checkedAt": "2026-12-30T14:13:30.157Z"
+            "checkedAt": "2026-12-31T14:26:49.189Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -844,16 +844,16 @@
               "maxDrawdown": 11.607415221078965
             },
             "inSampleBaseline": {
-              "winRate": 47.8347619014063,
-              "avgReturn": 0.30739326287320545,
-              "count": 24.833333333333332
+              "winRate": 46.31889401770523,
+              "avgReturn": 0.16689539619408128,
+              "count": 24.444444444444443
             },
             "outOfSampleBaseline": {
-              "winRate": 30.455195465773375,
-              "avgReturn": -0.7170319319187145,
-              "count": 10.544444444444444
+              "winRate": 33.95933705002333,
+              "avgReturn": -0.3594663556102104,
+              "count": 10.6
             },
-            "checkedAt": "2026-12-30T14:13:30.161Z"
+            "checkedAt": "2026-12-31T14:26:49.192Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -863,7 +863,7 @@
             "timeframe": "1D",
             "count": 61,
             "winRate": 25,
-            "avgReturn": -0.48417198765699965,
+            "avgReturn": -0.5229317554835126,
             "inSample": {
               "count": 49,
               "winRate": 44.89795918367347,
@@ -874,21 +874,21 @@
             "outOfSample": {
               "count": 12,
               "winRate": 25,
-              "avgReturn": -0.48417198765699965,
-              "totalReturn": -5.810063851883996,
+              "avgReturn": -0.5229317554835126,
+              "totalReturn": -6.275181065802151,
               "maxDrawdown": 8.606730180014953
             },
             "inSampleBaseline": {
-              "winRate": 46.30111314783914,
-              "avgReturn": 0.19284952877231462,
-              "count": 42.93333333333333
+              "winRate": 46.89750906439018,
+              "avgReturn": 0.21830554024643112,
+              "count": 42.46666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 34.636129176706646,
-              "avgReturn": -0.42095357052814497,
-              "count": 19.211111111111112
+              "winRate": 34.46704875718241,
+              "avgReturn": -0.45421399689731906,
+              "count": 19.144444444444446
             },
-            "checkedAt": "2026-12-30T14:13:30.165Z"
+            "checkedAt": "2026-12-31T14:26:49.198Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -914,16 +914,16 @@
               "maxDrawdown": 18.26804396868129
             },
             "inSampleBaseline": {
-              "winRate": 44.33531263279007,
-              "avgReturn": 0.10588247612332824,
-              "count": 37.74444444444445
+              "winRate": 45.20995571964747,
+              "avgReturn": 0.14074245675550787,
+              "count": 37.21111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 34.60402030794189,
-              "avgReturn": -0.49443747024670215,
-              "count": 16.944444444444443
+              "winRate": 35.03161352008214,
+              "avgReturn": -0.5188697338037324,
+              "count": 17.166666666666668
             },
-            "checkedAt": "2026-12-30T14:13:30.195Z"
+            "checkedAt": "2026-12-31T14:26:49.224Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -933,7 +933,7 @@
             "timeframe": "1D",
             "count": 48,
             "winRate": 18.181818181818183,
-            "avgReturn": -1.1019260526431935,
+            "avgReturn": -1.1442094357266621,
             "inSample": {
               "count": 37,
               "winRate": 59.45945945945946,
@@ -944,21 +944,21 @@
             "outOfSample": {
               "count": 11,
               "winRate": 18.181818181818183,
-              "avgReturn": -1.1019260526431935,
-              "totalReturn": -12.121186579075129,
-              "maxDrawdown": 12.121186579075129
+              "avgReturn": -1.1442094357266621,
+              "totalReturn": -12.586303792993284,
+              "maxDrawdown": 12.586303792993284
             },
             "inSampleBaseline": {
-              "winRate": 46.00709772241515,
-              "avgReturn": 0.10023536674595473,
-              "count": 33.68888888888889
+              "winRate": 45.26424665596415,
+              "avgReturn": 0.19094683972721352,
+              "count": 32.833333333333336
             },
             "outOfSampleBaseline": {
-              "winRate": 36.39029544188381,
-              "avgReturn": -0.34390280237320464,
-              "count": 15.033333333333333
+              "winRate": 35.26605931430491,
+              "avgReturn": -0.48494430078315454,
+              "count": 15.644444444444444
             },
-            "checkedAt": "2026-12-30T14:13:30.199Z"
+            "checkedAt": "2026-12-31T14:26:49.228Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -984,16 +984,16 @@
               "maxDrawdown": 3.5925087432871265
             },
             "inSampleBaseline": {
-              "winRate": 44.70403539780905,
-              "avgReturn": 0.06331290017822871,
-              "count": 27.988888888888887
+              "winRate": 46.565465098512774,
+              "avgReturn": 0.1328936615362041,
+              "count": 27.322222222222223
             },
             "outOfSampleBaseline": {
-              "winRate": 30.822094514818964,
-              "avgReturn": -0.819206432404225,
-              "count": 12.4
+              "winRate": 34.17393582318763,
+              "avgReturn": -0.46176300685739197,
+              "count": 12.722222222222221
             },
-            "checkedAt": "2026-12-30T14:13:30.202Z"
+            "checkedAt": "2026-12-31T14:26:49.231Z"
           }
         }
       },
@@ -1023,16 +1023,16 @@
               "maxDrawdown": 18.467126629441456
             },
             "inSampleBaseline": {
-              "winRate": 34.35371705206644,
-              "avgReturn": -0.3356702104948456,
-              "count": 46.74444444444445
+              "winRate": 35.4835674278974,
+              "avgReturn": -0.29662740768430396,
+              "count": 45.51111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 34.49604738765199,
-              "avgReturn": -0.3227469412096141,
-              "count": 20.566666666666666
+              "winRate": 33.6009023315669,
+              "avgReturn": -0.38266912592294566,
+              "count": 20.788888888888888
             },
-            "checkedAt": "2026-12-30T14:13:30.046Z"
+            "checkedAt": "2026-12-31T14:26:49.072Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -1058,16 +1058,16 @@
               "maxDrawdown": 17.24484294904084
             },
             "inSampleBaseline": {
-              "winRate": 34.35737041831359,
-              "avgReturn": -0.3112777603572583,
-              "count": 54.077777777777776
+              "winRate": 35.69329645515708,
+              "avgReturn": -0.30091011041558785,
+              "count": 54.37777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 33.18252106733764,
-              "avgReturn": -0.41218498017581834,
-              "count": 23.833333333333332
+              "winRate": 34.42532922596373,
+              "avgReturn": -0.35287395346713407,
+              "count": 25.055555555555557
             },
-            "checkedAt": "2026-12-30T14:13:30.071Z"
+            "checkedAt": "2026-12-31T14:26:49.097Z"
           },
           "bollinger_reversion@1D": {
             "validated": true,
@@ -1077,7 +1077,7 @@
             "timeframe": "1D",
             "count": 60,
             "winRate": 68.75,
-            "avgReturn": 0.8711498461282786,
+            "avgReturn": 0.8206108112878058,
             "inSample": {
               "count": 44,
               "winRate": 75,
@@ -1088,21 +1088,21 @@
             "outOfSample": {
               "count": 16,
               "winRate": 68.75,
-              "avgReturn": 0.8711498461282786,
-              "totalReturn": 13.938397538052458,
+              "avgReturn": 0.8206108112878058,
+              "totalReturn": 13.129772980604892,
               "maxDrawdown": 2.073736161834571
             },
             "inSampleBaseline": {
-              "winRate": 34.201183563102326,
-              "avgReturn": -0.3509766223721353,
-              "count": 35.333333333333336
+              "winRate": 34.563837932688,
+              "avgReturn": -0.31197408617635675,
+              "count": 35.41111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 32.090924392168404,
-              "avgReturn": -0.36023153065266167,
-              "count": 16.3
+              "winRate": 33.668530777405905,
+              "avgReturn": -0.39295158707224237,
+              "count": 16.155555555555555
             },
-            "checkedAt": "2026-12-30T14:13:30.078Z"
+            "checkedAt": "2026-12-31T14:26:49.101Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -1128,16 +1128,16 @@
               "maxDrawdown": 9.026449365454797
             },
             "inSampleBaseline": {
-              "winRate": 36.00557461993842,
-              "avgReturn": -0.2502449071937913,
-              "count": 23.27777777777778
+              "winRate": 35.08581047776984,
+              "avgReturn": -0.28611435949102776,
+              "count": 23.666666666666668
             },
             "outOfSampleBaseline": {
-              "winRate": 31.448724840881706,
-              "avgReturn": -0.37898773634956057,
-              "count": 9.866666666666667
+              "winRate": 32.90350698684031,
+              "avgReturn": -0.4524108063480425,
+              "count": 10.277777777777779
             },
-            "checkedAt": "2026-12-30T14:13:30.081Z"
+            "checkedAt": "2026-12-31T14:26:49.104Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -1163,16 +1163,16 @@
               "maxDrawdown": 10.336079754023048
             },
             "inSampleBaseline": {
-              "winRate": 35.618175415711825,
-              "avgReturn": -0.29067591230642753,
-              "count": 42
+              "winRate": 34.99112809352856,
+              "avgReturn": -0.2884940627380669,
+              "count": 41.82222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 33.74797984064598,
-              "avgReturn": -0.39941238270324936,
-              "count": 18.755555555555556
+              "winRate": 35.66597155371291,
+              "avgReturn": -0.2979958171677738,
+              "count": 19.488888888888887
             },
-            "checkedAt": "2026-12-30T14:13:30.102Z"
+            "checkedAt": "2026-12-31T14:26:49.134Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -1198,16 +1198,16 @@
               "maxDrawdown": 7.199465282174994
             },
             "inSampleBaseline": {
-              "winRate": 35.599362648920696,
-              "avgReturn": -0.32175380469051845,
-              "count": 16.566666666666666
+              "winRate": 35.212808693419575,
+              "avgReturn": -0.2933746658602242,
+              "count": 16.27777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 34.562329645662984,
-              "avgReturn": -0.3412230491045264,
-              "count": 7.4222222222222225
+              "winRate": 33.55519480519481,
+              "avgReturn": -0.3446608371101567,
+              "count": 7.977777777777778
             },
-            "checkedAt": "2026-12-30T14:13:30.106Z"
+            "checkedAt": "2026-12-31T14:26:49.138Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -1233,16 +1233,16 @@
               "maxDrawdown": 16.587393661069694
             },
             "inSampleBaseline": {
-              "winRate": 34.16322235146004,
-              "avgReturn": -0.3140085177136475,
-              "count": 39.922222222222224
+              "winRate": 34.75371781333247,
+              "avgReturn": -0.34957247119031404,
+              "count": 39.18888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 33.02322964904291,
-              "avgReturn": -0.4078734420505385,
-              "count": 18.133333333333333
+              "winRate": 32.63830474223417,
+              "avgReturn": -0.4037122149806339,
+              "count": 17.944444444444443
             },
-            "checkedAt": "2026-12-30T14:13:30.109Z"
+            "checkedAt": "2026-12-31T14:26:49.140Z"
           }
         }
       },
@@ -1272,16 +1272,16 @@
               "maxDrawdown": 22.538434386996787
             },
             "inSampleBaseline": {
-              "winRate": 47.585600092409244,
-              "avgReturn": 0.07675527485998647,
-              "count": 52.41111111111111
+              "winRate": 47.039529127926066,
+              "avgReturn": 0.05362705148829861,
+              "count": 52.18888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 40.182974947990175,
-              "avgReturn": -0.2149607704856528,
-              "count": 21.622222222222224
+              "winRate": 38.22226343989913,
+              "avgReturn": -0.2931471312232884,
+              "count": 21.3
             },
-            "checkedAt": "2026-12-30T14:13:29.958Z"
+            "checkedAt": "2026-12-31T14:26:49.250Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -1307,16 +1307,16 @@
               "maxDrawdown": 17.918710413057145
             },
             "inSampleBaseline": {
-              "winRate": 46.95047816210409,
-              "avgReturn": 0.031975744438000796,
-              "count": 74.72222222222223
+              "winRate": 47.915493208581,
+              "avgReturn": 0.05237603118752682,
+              "count": 74.94444444444444
             },
             "outOfSampleBaseline": {
-              "winRate": 38.550087907866114,
-              "avgReturn": -0.26198463051865833,
-              "count": 30.266666666666666
+              "winRate": 39.23554699041038,
+              "avgReturn": -0.2376487582014265,
+              "count": 29.81111111111111
             },
-            "checkedAt": "2026-12-30T14:13:29.989Z"
+            "checkedAt": "2026-12-31T14:26:49.277Z"
           },
           "bollinger_reversion@1D": {
             "validated": true,
@@ -1342,16 +1342,16 @@
               "maxDrawdown": 2.205883693530035
             },
             "inSampleBaseline": {
-              "winRate": 48.57793257726634,
-              "avgReturn": 0.16056553286107694,
-              "count": 23.133333333333333
+              "winRate": 47.1051437728911,
+              "avgReturn": 0.0646477537164712,
+              "count": 20.966666666666665
             },
             "outOfSampleBaseline": {
-              "winRate": 37.58584806624024,
-              "avgReturn": -0.33738518289784236,
-              "count": 9.633333333333333
+              "winRate": 39.35229585229586,
+              "avgReturn": -0.22649347147675478,
+              "count": 9.588888888888889
             },
-            "checkedAt": "2026-12-30T14:13:29.993Z"
+            "checkedAt": "2026-12-31T14:26:49.280Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -1377,16 +1377,16 @@
               "maxDrawdown": 4.348046569534921
             },
             "inSampleBaseline": {
-              "winRate": 48.241822774471416,
-              "avgReturn": 0.08405040903767219,
-              "count": 44.62222222222222
+              "winRate": 47.3801140726979,
+              "avgReturn": 0.04626311227511237,
+              "count": 46.01111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 40.478215019714916,
-              "avgReturn": -0.22884872483153582,
-              "count": 19.533333333333335
+              "winRate": 39.35986239231424,
+              "avgReturn": -0.21099594623086249,
+              "count": 18.9
             },
-            "checkedAt": "2026-12-30T14:13:29.997Z"
+            "checkedAt": "2026-12-31T14:26:49.283Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -1412,16 +1412,16 @@
               "maxDrawdown": 14.971392334831718
             },
             "inSampleBaseline": {
-              "winRate": 47.58131309575245,
-              "avgReturn": 0.0666995810084835,
-              "count": 35.022222222222226
+              "winRate": 48.42502631137624,
+              "avgReturn": 0.14281761105126028,
+              "count": 35.41111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 41.243683026448764,
-              "avgReturn": -0.22528065239084222,
-              "count": 15.044444444444444
+              "winRate": 39.94061405699355,
+              "avgReturn": -0.24302085194362,
+              "count": 15.7
             },
-            "checkedAt": "2026-12-30T14:13:30.027Z"
+            "checkedAt": "2026-12-31T14:26:49.309Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -1447,16 +1447,16 @@
               "maxDrawdown": 5.248903917031717
             },
             "inSampleBaseline": {
-              "winRate": 45.678739820257285,
-              "avgReturn": -0.05115722798887439,
-              "count": 38.75555555555555
+              "winRate": 45.239458742193015,
+              "avgReturn": -0.06781245155496408,
+              "count": 39.5
             },
             "outOfSampleBaseline": {
-              "winRate": 39.09167889135474,
-              "avgReturn": -0.26202577625897167,
-              "count": 16.41111111111111
+              "winRate": 39.656441920934675,
+              "avgReturn": -0.30273834562715146,
+              "count": 16.177777777777777
             },
-            "checkedAt": "2026-12-30T14:13:30.030Z"
+            "checkedAt": "2026-12-31T14:26:49.313Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -1482,16 +1482,16 @@
               "maxDrawdown": 2.2365774030969607
             },
             "inSampleBaseline": {
-              "winRate": 47.07900629252487,
-              "avgReturn": 0.04018847273883068,
-              "count": 23.07777777777778
+              "winRate": 46.355240602846806,
+              "avgReturn": 0.011579887300592043,
+              "count": 22.655555555555555
             },
             "outOfSampleBaseline": {
-              "winRate": 39.6017501017501,
-              "avgReturn": -0.2393751411411138,
-              "count": 9.7
+              "winRate": 41.5007384590718,
+              "avgReturn": -0.14206290684779005,
+              "count": 9.733333333333333
             },
-            "checkedAt": "2026-12-30T14:13:30.032Z"
+            "checkedAt": "2026-12-31T14:26:49.315Z"
           }
         }
       },
@@ -1521,16 +1521,16 @@
               "maxDrawdown": 25.152773127480064
             },
             "inSampleBaseline": {
-              "winRate": 50.31343292737726,
-              "avgReturn": 0.2538889786860546,
-              "count": 88.95555555555555
+              "winRate": 49.9857048038212,
+              "avgReturn": 0.26490428934271043,
+              "count": 88.78888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 36.20721073125744,
-              "avgReturn": -1.1423243199238724,
-              "count": 39.81111111111111
+              "winRate": 36.79772107538061,
+              "avgReturn": -1.13080682763573,
+              "count": 39.75555555555555
             },
-            "checkedAt": "2026-12-30T14:13:30.218Z"
+            "checkedAt": "2026-12-31T14:26:49.340Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -1544,8 +1544,8 @@
             "inSample": {
               "count": 157,
               "winRate": 50.318471337579616,
-              "avgReturn": 0.000926489020351257,
-              "totalReturn": 0.14545877619514735,
+              "avgReturn": 0.003252076465223379,
+              "totalReturn": 0.5105760050400705,
               "maxDrawdown": 91.23836352092627
             },
             "outOfSample": {
@@ -1556,16 +1556,16 @@
               "maxDrawdown": 65.40062180157658
             },
             "inSampleBaseline": {
-              "winRate": 50.73391816875282,
-              "avgReturn": 0.33976547743596136,
-              "count": 116.03333333333333
+              "winRate": 49.93643702769449,
+              "avgReturn": 0.294441814990112,
+              "count": 116.33333333333333
             },
             "outOfSampleBaseline": {
-              "winRate": 36.574381351563304,
-              "avgReturn": -1.0560778792619687,
-              "count": 51.32222222222222
+              "winRate": 37.47587845588743,
+              "avgReturn": -1.0243773971239938,
+              "count": 51.4
             },
-            "checkedAt": "2026-12-30T14:13:30.245Z"
+            "checkedAt": "2026-12-31T14:26:49.366Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -1591,16 +1591,16 @@
               "maxDrawdown": 19.848652860812496
             },
             "inSampleBaseline": {
-              "winRate": 49.56256249674721,
-              "avgReturn": 0.513843300952176,
-              "count": 15.511111111111111
+              "winRate": 49.335599394680926,
+              "avgReturn": 0.3640863028940037,
+              "count": 15.922222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 36.53882228882228,
-              "avgReturn": -1.401617556235649,
-              "count": 7.144444444444445
+              "winRate": 35.293323959990616,
+              "avgReturn": -1.1447630332001586,
+              "count": 6.833333333333333
             },
-            "checkedAt": "2026-12-30T14:13:30.248Z"
+            "checkedAt": "2026-12-31T14:26:49.370Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -1626,16 +1626,16 @@
               "maxDrawdown": 38.14216705958167
             },
             "inSampleBaseline": {
-              "winRate": 50.8495506124993,
-              "avgReturn": 0.32188910014740796,
-              "count": 56.27777777777778
+              "winRate": 50.52883100731381,
+              "avgReturn": 0.3424653180173131,
+              "count": 56.72222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 35.38320782251368,
-              "avgReturn": -0.8969346637521745,
-              "count": 24.988888888888887
+              "winRate": 36.1255963186132,
+              "avgReturn": -1.2371892863227065,
+              "count": 25.18888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.252Z"
+            "checkedAt": "2026-12-31T14:26:49.373Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -1661,16 +1661,16 @@
               "maxDrawdown": 15.390180820679246
             },
             "inSampleBaseline": {
-              "winRate": 50.789753441009125,
-              "avgReturn": 0.39944964434131003,
-              "count": 41.077777777777776
+              "winRate": 51.052696544213106,
+              "avgReturn": 0.4768270572233664,
+              "count": 39.477777777777774
             },
             "outOfSampleBaseline": {
-              "winRate": 36.620997048639865,
-              "avgReturn": -0.8237654318255127,
-              "count": 17.9
+              "winRate": 35.1719913623643,
+              "avgReturn": -1.1235501946341784,
+              "count": 18.2
             },
-            "checkedAt": "2026-12-30T14:13:30.276Z"
+            "checkedAt": "2026-12-31T14:26:49.405Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -1696,16 +1696,16 @@
               "maxDrawdown": 26.98243916690569
             },
             "inSampleBaseline": {
-              "winRate": 50.29499159267616,
-              "avgReturn": 0.3197300753909527,
-              "count": 57.922222222222224
+              "winRate": 50.302206436055954,
+              "avgReturn": 0.18525722211599108,
+              "count": 55.8
             },
             "outOfSampleBaseline": {
-              "winRate": 34.919936486585236,
-              "avgReturn": -1.4157760265043542,
-              "count": 25.433333333333334
+              "winRate": 34.39460014536478,
+              "avgReturn": -1.2445019948140927,
+              "count": 24.355555555555554
             },
-            "checkedAt": "2026-12-30T14:13:30.279Z"
+            "checkedAt": "2026-12-31T14:26:49.410Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -1731,16 +1731,16 @@
               "maxDrawdown": 8.023133867147966
             },
             "inSampleBaseline": {
-              "winRate": 50.283433291133356,
-              "avgReturn": 0.4517605341735997,
-              "count": 22.533333333333335
+              "winRate": 50.25610334604463,
+              "avgReturn": 0.3603726431353003,
+              "count": 23.333333333333332
             },
             "outOfSampleBaseline": {
-              "winRate": 37.018003601336936,
-              "avgReturn": -0.7103553542249667,
+              "winRate": 38.558282714113474,
+              "avgReturn": -0.8229387173320885,
               "count": 10.433333333333334
             },
-            "checkedAt": "2026-12-30T14:13:30.281Z"
+            "checkedAt": "2026-12-31T14:26:49.412Z"
           }
         }
       },
@@ -1752,9 +1752,9 @@
             "strategyId": "sma_rsi",
             "label": "SMA50/RSI14 (trend)",
             "timeframe": "1D",
-            "count": 141,
-            "winRate": 47.91666666666667,
-            "avgReturn": 0.6796814908051036,
+            "count": 142,
+            "winRate": 48.97959183673469,
+            "avgReturn": 0.8610189875954887,
             "inSample": {
               "count": 93,
               "winRate": 48.38709677419355,
@@ -1763,23 +1763,23 @@
               "maxDrawdown": 41.75247993799789
             },
             "outOfSample": {
-              "count": 48,
-              "winRate": 47.91666666666667,
-              "avgReturn": 0.6796814908051036,
-              "totalReturn": 32.624711558644975,
+              "count": 49,
+              "winRate": 48.97959183673469,
+              "avgReturn": 0.8610189875954887,
+              "totalReturn": 42.189930392178944,
               "maxDrawdown": 23.793587812756314
             },
             "inSampleBaseline": {
-              "winRate": 46.691351720959645,
-              "avgReturn": 0.261492512096715,
-              "count": 75.46666666666667
+              "winRate": 45.908041528721554,
+              "avgReturn": 0.21467820303810828,
+              "count": 75.58888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 37.756562324413494,
-              "avgReturn": -0.15432080853087282,
-              "count": 33.9
+              "winRate": 38.728583590136516,
+              "avgReturn": -0.01940616496549223,
+              "count": 33.955555555555556
             },
-            "checkedAt": "2026-12-30T14:13:30.432Z"
+            "checkedAt": "2026-12-31T14:26:49.435Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -1789,7 +1789,7 @@
             "timeframe": "1D",
             "count": 244,
             "winRate": 35.294117647058826,
-            "avgReturn": -0.476439484988017,
+            "avgReturn": -0.5165463977414109,
             "inSample": {
               "count": 176,
               "winRate": 48.86363636363637,
@@ -1800,21 +1800,21 @@
             "outOfSample": {
               "count": 68,
               "winRate": 35.294117647058826,
-              "avgReturn": -0.476439484988017,
-              "totalReturn": -32.39788497918516,
+              "avgReturn": -0.5165463977414109,
+              "totalReturn": -35.12515504641594,
               "maxDrawdown": 60.21253556750567
             },
             "inSampleBaseline": {
-              "winRate": 46.84758835552004,
-              "avgReturn": 0.27012109920853555,
-              "count": 125.88888888888889
+              "winRate": 46.63087263997566,
+              "avgReturn": 0.3706773929307868,
+              "count": 124.9888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 38.75172123126156,
-              "avgReturn": -0.07167204551367105,
-              "count": 54.37777777777778
+              "winRate": 38.84898810882983,
+              "avgReturn": -0.15367938757091693,
+              "count": 54.611111111111114
             },
-            "checkedAt": "2026-12-30T14:13:30.447Z"
+            "checkedAt": "2026-12-31T14:26:49.465Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -1840,16 +1840,16 @@
               "maxDrawdown": 5.976445108283622
             },
             "inSampleBaseline": {
-              "winRate": 46.876145200335586,
-              "avgReturn": 0.18087347342131188,
-              "count": 19.68888888888889
+              "winRate": 45.18346248678517,
+              "avgReturn": 0.025448792004895568,
+              "count": 20.866666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 37.03793428793429,
-              "avgReturn": -0.3243603446419569,
-              "count": 9.255555555555556
+              "winRate": 39.84685068018401,
+              "avgReturn": 0.013736223911229306,
+              "count": 8.488888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.449Z"
+            "checkedAt": "2026-12-31T14:26:49.469Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -1857,9 +1857,9 @@
             "strategyId": "donchian_breakout",
             "label": "Donchian breakout (20)",
             "timeframe": "1D",
-            "count": 98,
-            "winRate": 37.5,
-            "avgReturn": -0.5983475531501388,
+            "count": 99,
+            "winRate": 41.17647058823529,
+            "avgReturn": -0.0004907068746031359,
             "inSample": {
               "count": 82,
               "winRate": 50,
@@ -1868,23 +1868,23 @@
               "maxDrawdown": 13.342571447050087
             },
             "outOfSample": {
-              "count": 16,
-              "winRate": 37.5,
-              "avgReturn": -0.5983475531501388,
-              "totalReturn": -9.57356085040222,
+              "count": 17,
+              "winRate": 41.17647058823529,
+              "avgReturn": -0.0004907068746031359,
+              "totalReturn": -0.00834201686825331,
               "maxDrawdown": 32.055786045946405
             },
             "inSampleBaseline": {
-              "winRate": 46.17216476445416,
-              "avgReturn": 0.1415818462635494,
-              "count": 69.14444444444445
+              "winRate": 45.71055944423033,
+              "avgReturn": 0.2413269128531037,
+              "count": 69
             },
             "outOfSampleBaseline": {
-              "winRate": 39.4991817975074,
-              "avgReturn": -0.021331824306636472,
-              "count": 30.566666666666666
+              "winRate": 37.78376418323718,
+              "avgReturn": -0.05549926732177225,
+              "count": 30.533333333333335
             },
-            "checkedAt": "2026-12-30T14:13:30.451Z"
+            "checkedAt": "2026-12-31T14:26:49.473Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -1910,16 +1910,16 @@
               "maxDrawdown": 51.747338188975874
             },
             "inSampleBaseline": {
-              "winRate": 46.85233610950764,
-              "avgReturn": 0.29304422916596307,
-              "count": 32.388888888888886
+              "winRate": 45.79083615206436,
+              "avgReturn": 0.0876809322941185,
+              "count": 33.111111111111114
             },
             "outOfSampleBaseline": {
-              "winRate": 38.17751605406405,
-              "avgReturn": -0.1652655579817502,
-              "count": 14.28888888888889
+              "winRate": 37.88451505789529,
+              "avgReturn": -0.10142466760079974,
+              "count": 14.71111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.466Z"
+            "checkedAt": "2026-12-31T14:26:49.499Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -1927,9 +1927,9 @@
             "strategyId": "volume_breakout",
             "label": "Breakout confermato da volume (20)",
             "timeframe": "1D",
-            "count": 83,
-            "winRate": 33.33333333333333,
-            "avgReturn": -1.289926541813252,
+            "count": 84,
+            "winRate": 37.5,
+            "avgReturn": -0.6114799558540508,
             "inSample": {
               "count": 68,
               "winRate": 47.05882352941176,
@@ -1938,23 +1938,23 @@
               "maxDrawdown": 15.49941546458161
             },
             "outOfSample": {
-              "count": 15,
-              "winRate": 33.33333333333333,
-              "avgReturn": -1.289926541813252,
-              "totalReturn": -19.34889812719878,
+              "count": 16,
+              "winRate": 37.5,
+              "avgReturn": -0.6114799558540508,
+              "totalReturn": -9.783679293664813,
               "maxDrawdown": 32.055786045946405
             },
             "inSampleBaseline": {
-              "winRate": 47.58941880333063,
-              "avgReturn": 0.3070753716247104,
-              "count": 58.644444444444446
+              "winRate": 46.77092419475166,
+              "avgReturn": 0.33184336188581637,
+              "count": 59.01111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 38.26688981079518,
-              "avgReturn": -0.12896764907445327,
-              "count": 25.68888888888889
+              "winRate": 38.52665502144895,
+              "avgReturn": -0.05976879724478597,
+              "count": 25.622222222222224
             },
-            "checkedAt": "2026-12-30T14:13:30.469Z"
+            "checkedAt": "2026-12-31T14:26:49.504Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -1980,16 +1980,16 @@
               "maxDrawdown": 5.721855598370265
             },
             "inSampleBaseline": {
-              "winRate": 47.103009470561595,
-              "avgReturn": 0.25347586861017474,
-              "count": 33.67777777777778
+              "winRate": 46.426061745802535,
+              "avgReturn": 0.08955875756406818,
+              "count": 34.166666666666664
             },
             "outOfSampleBaseline": {
-              "winRate": 36.602291443734885,
-              "avgReturn": -0.2397085336136901,
-              "count": 15.511111111111111
+              "winRate": 41.08073420718311,
+              "avgReturn": 0.08508813041556837,
+              "count": 15.366666666666667
             },
-            "checkedAt": "2026-12-30T14:13:30.471Z"
+            "checkedAt": "2026-12-31T14:26:49.507Z"
           }
         }
       },
@@ -2019,16 +2019,16 @@
               "maxDrawdown": 33.200722559676564
             },
             "inSampleBaseline": {
-              "winRate": 43.56215241501022,
-              "avgReturn": 0.16198867388810398,
-              "count": 99.31111111111112
+              "winRate": 43.29312535212607,
+              "avgReturn": 0.1661726628033991,
+              "count": 99.27777777777777
             },
             "outOfSampleBaseline": {
-              "winRate": 32.35837756405328,
-              "avgReturn": -0.5831017118100668,
-              "count": 42.86666666666667
+              "winRate": 32.298488260558074,
+              "avgReturn": -0.47345529988022883,
+              "count": 42.81111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.315Z"
+            "checkedAt": "2026-12-31T14:26:49.529Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -2038,7 +2038,7 @@
             "timeframe": "1D",
             "count": 207,
             "winRate": 33.33333333333333,
-            "avgReturn": -0.39140681399942345,
+            "avgReturn": -0.3440247234324344,
             "inSample": {
               "count": 144,
               "winRate": 40.27777777777778,
@@ -2049,21 +2049,21 @@
             "outOfSample": {
               "count": 63,
               "winRate": 33.33333333333333,
-              "avgReturn": -0.39140681399942345,
-              "totalReturn": -24.658629281963677,
+              "avgReturn": -0.3440247234324344,
+              "totalReturn": -21.67355757624337,
               "maxDrawdown": 51.29963631547136
             },
             "inSampleBaseline": {
-              "winRate": 44.28368141942912,
-              "avgReturn": 0.2089484599059291,
-              "count": 109
+              "winRate": 42.725830257281594,
+              "avgReturn": 0.10892955458412666,
+              "count": 108.67777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 32.926668219225114,
-              "avgReturn": -0.5139138613916352,
-              "count": 46.01111111111111
+              "winRate": 32.88509562100168,
+              "avgReturn": -0.4786933654802017,
+              "count": 45.46666666666667
             },
-            "checkedAt": "2026-12-30T14:13:30.344Z"
+            "checkedAt": "2026-12-31T14:26:49.556Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -2089,16 +2089,16 @@
               "maxDrawdown": 11.160438499356989
             },
             "inSampleBaseline": {
-              "winRate": 44.87422549755761,
-              "avgReturn": 0.28655046707302945,
-              "count": 24.58888888888889
+              "winRate": 41.56286464173295,
+              "avgReturn": -0.04878215673850003,
+              "count": 25.41111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 30.830478063579196,
-              "avgReturn": -0.575228810159153,
-              "count": 10.633333333333333
+              "winRate": 30.246455614102675,
+              "avgReturn": -0.5775171316053702,
+              "count": 10.722222222222221
             },
-            "checkedAt": "2026-12-30T14:13:30.349Z"
+            "checkedAt": "2026-12-31T14:26:49.559Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -2124,16 +2124,16 @@
               "maxDrawdown": 9.90087698877532
             },
             "inSampleBaseline": {
-              "winRate": 45.400652618989426,
-              "avgReturn": 0.17641141260238388,
-              "count": 44.28888888888889
+              "winRate": 43.58279383400862,
+              "avgReturn": 0.15640735026238994,
+              "count": 45.77777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 34.29160145572374,
-              "avgReturn": -0.465035767738768,
-              "count": 20.7
+              "winRate": 31.53124675508569,
+              "avgReturn": -0.5529511315945294,
+              "count": 20.8
             },
-            "checkedAt": "2026-12-30T14:13:30.352Z"
+            "checkedAt": "2026-12-31T14:26:49.562Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -2159,16 +2159,16 @@
               "maxDrawdown": 8.639688514552219
             },
             "inSampleBaseline": {
-              "winRate": 44.949816661433765,
-              "avgReturn": 0.3268761355064368,
-              "count": 44.044444444444444
+              "winRate": 42.63968797540052,
+              "avgReturn": 0.037539388148595976,
+              "count": 44.03333333333333
             },
             "outOfSampleBaseline": {
-              "winRate": 32.417954596528055,
-              "avgReturn": -0.4965408811817881,
-              "count": 19.977777777777778
+              "winRate": 33.21146039478625,
+              "avgReturn": -0.44094906978881454,
+              "count": 18.788888888888888
             },
-            "checkedAt": "2026-12-30T14:13:30.379Z"
+            "checkedAt": "2026-12-31T14:26:49.587Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -2194,16 +2194,16 @@
               "maxDrawdown": 10.643332729702617
             },
             "inSampleBaseline": {
-              "winRate": 44.229792002018506,
-              "avgReturn": 0.1541369946338823,
-              "count": 40.98888888888889
+              "winRate": 43.62738783824273,
+              "avgReturn": 0.14956121203727768,
+              "count": 41.32222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 31.904857921244165,
-              "avgReturn": -0.5167480339446284,
-              "count": 18.155555555555555
+              "winRate": 32.77786685793328,
+              "avgReturn": -0.466487902064398,
+              "count": 18.266666666666666
             },
-            "checkedAt": "2026-12-30T14:13:30.387Z"
+            "checkedAt": "2026-12-31T14:26:49.592Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -2229,16 +2229,16 @@
               "maxDrawdown": 8.472979125635046
             },
             "inSampleBaseline": {
-              "winRate": 43.06936142172473,
-              "avgReturn": 0.1576084838166077,
-              "count": 16.07777777777778
+              "winRate": 43.188150217689845,
+              "avgReturn": 0.11846114595225071,
+              "count": 16.488888888888887
             },
             "outOfSampleBaseline": {
-              "winRate": 33.857102773769455,
-              "avgReturn": -0.4177993426295063,
-              "count": 7.322222222222222
+              "winRate": 33.968099801433134,
+              "avgReturn": -0.4219914476641161,
+              "count": 7.033333333333333
             },
-            "checkedAt": "2026-12-30T14:13:30.390Z"
+            "checkedAt": "2026-12-31T14:26:49.594Z"
           }
         }
       },
@@ -2250,9 +2250,9 @@
             "strategyId": "sma_rsi",
             "label": "SMA50/RSI14 (trend)",
             "timeframe": "1D",
-            "count": 166,
-            "winRate": 24.489795918367346,
-            "avgReturn": -0.47793958862014657,
+            "count": 167,
+            "winRate": 24,
+            "avgReturn": -0.4871307786869537,
             "inSample": {
               "count": 117,
               "winRate": 35.8974358974359,
@@ -2261,23 +2261,23 @@
               "maxDrawdown": 78.12417621277459
             },
             "outOfSample": {
-              "count": 49,
-              "winRate": 24.489795918367346,
-              "avgReturn": -0.47793958862014657,
-              "totalReturn": -23.419039842387182,
-              "maxDrawdown": 28.993515905578768
+              "count": 50,
+              "winRate": 24,
+              "avgReturn": -0.4871307786869537,
+              "totalReturn": -24.356538934347686,
+              "maxDrawdown": 29.931014997539272
             },
             "inSampleBaseline": {
-              "winRate": 40.73483720286138,
-              "avgReturn": 0.09246820606938735,
-              "count": 84.64444444444445
+              "winRate": 39.93188705985751,
+              "avgReturn": 0.03407422066462466,
+              "count": 84.24444444444444
             },
             "outOfSampleBaseline": {
-              "winRate": 39.01268997255975,
-              "avgReturn": -0.0793864576147987,
-              "count": 36.62222222222222
+              "winRate": 39.66751567389972,
+              "avgReturn": -0.08953942262594693,
+              "count": 37.111111111111114
             },
-            "checkedAt": "2026-12-30T14:13:30.565Z"
+            "checkedAt": "2026-12-31T14:26:49.854Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -2303,16 +2303,16 @@
               "maxDrawdown": 20.240102380060684
             },
             "inSampleBaseline": {
-              "winRate": 41.679782052144546,
-              "avgReturn": 0.0995567755435182,
-              "count": 88.34444444444445
+              "winRate": 41.13034844890733,
+              "avgReturn": 0.1225708932580731,
+              "count": 89
             },
             "outOfSampleBaseline": {
-              "winRate": 39.08227517296753,
-              "avgReturn": -0.05866371204448785,
-              "count": 38.55555555555556
+              "winRate": 39.68819631453687,
+              "avgReturn": -0.04802043164384304,
+              "count": 39.87777777777778
             },
-            "checkedAt": "2026-12-30T14:13:30.590Z"
+            "checkedAt": "2026-12-31T14:26:49.882Z"
           },
           "bollinger_reversion@1D": {
             "validated": true,
@@ -2338,16 +2338,16 @@
               "maxDrawdown": 6.006000415836379
             },
             "inSampleBaseline": {
-              "winRate": 40.52709638359058,
-              "avgReturn": 0.06807762153188095,
-              "count": 23.022222222222222
+              "winRate": 40.93592076836251,
+              "avgReturn": 0.07891927123344908,
+              "count": 22.622222222222224
             },
             "outOfSampleBaseline": {
-              "winRate": 39.034035409035425,
-              "avgReturn": 0.0052856628911965705,
-              "count": 10.277777777777779
+              "winRate": 38.191415338474144,
+              "avgReturn": -0.16484506043821034,
+              "count": 10.122222222222222
             },
-            "checkedAt": "2026-12-30T14:13:30.593Z"
+            "checkedAt": "2026-12-31T14:26:49.885Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -2373,16 +2373,16 @@
               "maxDrawdown": 10.198957841773783
             },
             "inSampleBaseline": {
-              "winRate": 39.30874606436187,
-              "avgReturn": 0.0318073636569168,
-              "count": 32.82222222222222
+              "winRate": 39.57551370019786,
+              "avgReturn": 0.03132589245574232,
+              "count": 33.62222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 39.27520458184075,
-              "avgReturn": -0.057338692285869866,
-              "count": 14.144444444444444
+              "winRate": 39.70817184664944,
+              "avgReturn": -0.08965034927524458,
+              "count": 14.722222222222221
             },
-            "checkedAt": "2026-12-30T14:13:30.595Z"
+            "checkedAt": "2026-12-31T14:26:49.887Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -2390,9 +2390,9 @@
             "strategyId": "hybrid_confluence",
             "label": "Ibrido custom: trend + momentum + filtro esaurimento",
             "timeframe": "1D",
-            "count": 93,
-            "winRate": 45.83333333333333,
-            "avgReturn": 0.9374460513764048,
+            "count": 94,
+            "winRate": 44,
+            "avgReturn": 0.8624482456429284,
             "inSample": {
               "count": 69,
               "winRate": 28.985507246376812,
@@ -2401,23 +2401,23 @@
               "maxDrawdown": 58.633683327213944
             },
             "outOfSample": {
-              "count": 24,
-              "winRate": 45.83333333333333,
-              "avgReturn": 0.9374460513764048,
-              "totalReturn": 22.498705233033714,
-              "maxDrawdown": 8.301178687849312
+              "count": 25,
+              "winRate": 44,
+              "avgReturn": 0.8624482456429284,
+              "totalReturn": 21.56120614107321,
+              "maxDrawdown": 9.238677779809816
             },
             "inSampleBaseline": {
-              "winRate": 41.0819122089465,
-              "avgReturn": 0.1781284507216526,
-              "count": 55.77777777777778
+              "winRate": 39.92251739634285,
+              "avgReturn": 0.024297600324873967,
+              "count": 55.65555555555556
             },
             "outOfSampleBaseline": {
-              "winRate": 39.19483312527193,
-              "avgReturn": -0.12500212113895232,
-              "count": 24.511111111111113
+              "winRate": 40.12936082688049,
+              "avgReturn": -0.09618499212910547,
+              "count": 24.42222222222222
             },
-            "checkedAt": "2026-12-30T14:13:30.614Z"
+            "checkedAt": "2026-12-31T14:26:49.908Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -2443,16 +2443,16 @@
               "maxDrawdown": 7.698887474037175
             },
             "inSampleBaseline": {
-              "winRate": 39.90321301503889,
-              "avgReturn": 0.04320969288695248,
-              "count": 28.91111111111111
+              "winRate": 39.18802631437455,
+              "avgReturn": -0.013681820572173283,
+              "count": 28.366666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 37.99008887282881,
-              "avgReturn": -0.13423265865474548,
-              "count": 12.777777777777779
+              "winRate": 38.58711698327283,
+              "avgReturn": -0.10286437982793338,
+              "count": 13.666666666666666
             },
-            "checkedAt": "2026-12-30T14:13:30.617Z"
+            "checkedAt": "2026-12-31T14:26:49.911Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -2462,7 +2462,7 @@
             "timeframe": "1D",
             "count": 62,
             "winRate": 26.31578947368421,
-            "avgReturn": -0.4674242982188716,
+            "avgReturn": -0.516766355690477,
             "inSample": {
               "count": 43,
               "winRate": 37.2093023255814,
@@ -2473,21 +2473,21 @@
             "outOfSample": {
               "count": 19,
               "winRate": 26.31578947368421,
-              "avgReturn": -0.4674242982188716,
-              "totalReturn": -8.88106166615856,
-              "maxDrawdown": 8.88106166615856
+              "avgReturn": -0.516766355690477,
+              "totalReturn": -9.818560758119064,
+              "maxDrawdown": 9.818560758119064
             },
             "inSampleBaseline": {
-              "winRate": 40.48743258526072,
-              "avgReturn": 0.10830094968741141,
-              "count": 38.12222222222222
+              "winRate": 40.584111491623425,
+              "avgReturn": 0.1457700309534607,
+              "count": 38.355555555555554
             },
             "outOfSampleBaseline": {
-              "winRate": 40.65586508115225,
-              "avgReturn": -0.01794966349054272,
-              "count": 16.6
+              "winRate": 39.77273796624763,
+              "avgReturn": -0.10281266841436297,
+              "count": 16.4
             },
-            "checkedAt": "2026-12-30T14:13:30.618Z"
+            "checkedAt": "2026-12-31T14:26:49.912Z"
           }
         }
       },
@@ -2517,16 +2517,16 @@
               "maxDrawdown": 89.6627151041346
             },
             "inSampleBaseline": {
-              "winRate": 44.470543088249286,
-              "avgReturn": 0.47228675204768394,
-              "count": 99.13333333333334
+              "winRate": 43.85049897255284,
+              "avgReturn": 0.4267214477253718,
+              "count": 98.54444444444445
             },
             "outOfSampleBaseline": {
-              "winRate": 42.57650663878242,
-              "avgReturn": 0.11475506778760257,
-              "count": 45.91111111111111
+              "winRate": 42.49685997134005,
+              "avgReturn": 0.06154350123655086,
+              "count": 46.17777777777778
             },
-            "checkedAt": "2026-12-30T14:13:30.491Z"
+            "checkedAt": "2026-12-31T14:26:49.782Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -2552,16 +2552,16 @@
               "maxDrawdown": 142.58749516623135
             },
             "inSampleBaseline": {
-              "winRate": 43.207160866356716,
-              "avgReturn": 0.262554663101674,
-              "count": 94.91111111111111
+              "winRate": 45.03988472889375,
+              "avgReturn": 0.5137538547122189,
+              "count": 94.73333333333333
             },
             "outOfSampleBaseline": {
-              "winRate": 42.7187262913459,
-              "avgReturn": 0.12137382735956587,
-              "count": 43.46666666666667
+              "winRate": 42.58322676790683,
+              "avgReturn": 0.1437486182557892,
+              "count": 44.111111111111114
             },
-            "checkedAt": "2026-12-30T14:13:30.516Z"
+            "checkedAt": "2026-12-31T14:26:49.808Z"
           },
           "bollinger_reversion@1D": {
             "validated": true,
@@ -2569,14 +2569,14 @@
             "strategyId": "bollinger_reversion",
             "label": "Bollinger mean-reversion (20,2σ)",
             "timeframe": "1D",
-            "count": 18,
+            "count": 17,
             "winRate": 77.77777777777779,
             "avgReturn": 4.306723721433574,
             "inSample": {
-              "count": 9,
-              "winRate": 77.77777777777779,
-              "avgReturn": 5.351944085847347,
-              "totalReturn": 48.16749677262612,
+              "count": 8,
+              "winRate": 75,
+              "avgReturn": 5.743158748509117,
+              "totalReturn": 45.94526998807294,
               "maxDrawdown": 1.754384313814068
             },
             "outOfSample": {
@@ -2587,16 +2587,16 @@
               "maxDrawdown": 0
             },
             "inSampleBaseline": {
-              "winRate": 43.29487433409002,
-              "avgReturn": 0.5283471193687916,
-              "count": 8.666666666666666
+              "winRate": 40.777623610956944,
+              "avgReturn": 0.2236323804857047,
+              "count": 8.544444444444444
             },
             "outOfSampleBaseline": {
-              "winRate": 41.80820105820105,
-              "avgReturn": 0.09626324974314907,
-              "count": 4.111111111111111
+              "winRate": 38.19708994708996,
+              "avgReturn": -0.13609603240463786,
+              "count": 3.6777777777777776
             },
-            "checkedAt": "2026-12-30T14:13:30.518Z"
+            "checkedAt": "2026-12-31T14:26:49.810Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -2622,16 +2622,16 @@
               "maxDrawdown": 23.06329552352115
             },
             "inSampleBaseline": {
-              "winRate": 45.46469876828817,
-              "avgReturn": 0.584181468224423,
-              "count": 27.477777777777778
+              "winRate": 45.75646468754318,
+              "avgReturn": 0.5812018051253955,
+              "count": 27.255555555555556
             },
             "outOfSampleBaseline": {
-              "winRate": 44.226427849307775,
-              "avgReturn": 0.3797895812536156,
-              "count": 12.355555555555556
+              "winRate": 40.6225845973008,
+              "avgReturn": -0.20803234450559607,
+              "count": 12.777777777777779
             },
-            "checkedAt": "2026-12-30T14:13:30.520Z"
+            "checkedAt": "2026-12-31T14:26:49.811Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -2657,16 +2657,16 @@
               "maxDrawdown": 58.73742787637248
             },
             "inSampleBaseline": {
-              "winRate": 44.01492807814667,
-              "avgReturn": 0.43520891567052056,
-              "count": 67.63333333333334
+              "winRate": 44.46476763550084,
+              "avgReturn": 0.3791209434444334,
+              "count": 66.88888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 42.23762576187227,
-              "avgReturn": 0.22252359193958948,
-              "count": 30.38888888888889
+              "winRate": 41.091275082847325,
+              "avgReturn": -0.06355861883043026,
+              "count": 30.266666666666666
             },
-            "checkedAt": "2026-12-30T14:13:30.537Z"
+            "checkedAt": "2026-12-31T14:26:49.829Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -2692,16 +2692,16 @@
               "maxDrawdown": 4.065046402457533
             },
             "inSampleBaseline": {
-              "winRate": 44.17121290302406,
-              "avgReturn": 0.38950399208738323,
-              "count": 15.433333333333334
+              "winRate": 43.280085084197346,
+              "avgReturn": 0.46065530295518997,
+              "count": 15.366666666666667
             },
             "outOfSampleBaseline": {
-              "winRate": 40.19881353214686,
-              "avgReturn": -0.16115064643318325,
-              "count": 6.555555555555555
+              "winRate": 44.82985387887349,
+              "avgReturn": 0.2152913843704646,
+              "count": 7.011111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.541Z"
+            "checkedAt": "2026-12-31T14:26:49.832Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -2727,16 +2727,16 @@
               "maxDrawdown": 0
             },
             "inSampleBaseline": {
-              "winRate": 41.63584255250921,
-              "avgReturn": 0.12455350715669822,
-              "count": 7.477777777777778
+              "winRate": 46.17883967883968,
+              "avgReturn": 0.2478444399057555,
+              "count": 8.21111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 43.74867724867724,
-              "avgReturn": 0.2191012295448883,
-              "count": 3.6444444444444444
+              "winRate": 38.51146384479717,
+              "avgReturn": -0.18083107128687553,
+              "count": 3.488888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.543Z"
+            "checkedAt": "2026-12-31T14:26:49.833Z"
           }
         }
       },
@@ -2766,16 +2766,16 @@
               "maxDrawdown": 24.982722229374524
             },
             "inSampleBaseline": {
-              "winRate": 40.865127967748634,
-              "avgReturn": 0.1884248492555983,
-              "count": 73.41111111111111
+              "winRate": 41.00782455443119,
+              "avgReturn": 0.17672050915405982,
+              "count": 73.85555555555555
             },
             "outOfSampleBaseline": {
-              "winRate": 38.593005732963526,
-              "avgReturn": -0.046605167161758526,
-              "count": 32.46666666666667
+              "winRate": 37.89411732939711,
+              "avgReturn": -0.11061310201445526,
+              "count": 32.81111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.718Z"
+            "checkedAt": "2026-12-31T14:26:49.711Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -2783,9 +2783,9 @@
             "strategyId": "macd_cross",
             "label": "MACD crossover (12/26/9)",
             "timeframe": "1D",
-            "count": 204,
-            "winRate": 30,
-            "avgReturn": -0.7220869751929591,
+            "count": 205,
+            "winRate": 31.372549019607842,
+            "avgReturn": -0.6238947053563667,
             "inSample": {
               "count": 154,
               "winRate": 32.467532467532465,
@@ -2794,23 +2794,23 @@
               "maxDrawdown": 119.86742718784808
             },
             "outOfSample": {
-              "count": 50,
-              "winRate": 30,
-              "avgReturn": -0.7220869751929591,
-              "totalReturn": -36.104348759647955,
+              "count": 51,
+              "winRate": 31.372549019607842,
+              "avgReturn": -0.6238947053563667,
+              "totalReturn": -31.8186299731747,
               "maxDrawdown": 42.03678417266146
             },
             "inSampleBaseline": {
-              "winRate": 41.1495685094926,
-              "avgReturn": 0.1674000833301424,
-              "count": 112.07777777777778
+              "winRate": 40.092613930606895,
+              "avgReturn": 0.10531269299341624,
+              "count": 112.94444444444444
             },
             "outOfSampleBaseline": {
-              "winRate": 37.919677830525636,
-              "avgReturn": -0.11637059719804568,
-              "count": 48.74444444444445
+              "winRate": 37.407780062331476,
+              "avgReturn": -0.19371614478739477,
+              "count": 48.94444444444444
             },
-            "checkedAt": "2026-12-30T14:13:30.740Z"
+            "checkedAt": "2026-12-31T14:26:49.736Z"
           },
           "bollinger_reversion@1D": {
             "validated": false,
@@ -2836,16 +2836,16 @@
               "maxDrawdown": 4.036525795038781
             },
             "inSampleBaseline": {
-              "winRate": 41.40549071386446,
-              "avgReturn": 0.1834052862169871,
-              "count": 26.18888888888889
+              "winRate": 39.344676098898645,
+              "avgReturn": 0.03629268929040749,
+              "count": 26.4
             },
             "outOfSampleBaseline": {
-              "winRate": 35.787168307937144,
-              "avgReturn": -0.2414920649675392,
-              "count": 11.422222222222222
+              "winRate": 36.4315816937749,
+              "avgReturn": -0.12757694259353172,
+              "count": 12.011111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.743Z"
+            "checkedAt": "2026-12-31T14:26:49.738Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -2871,19 +2871,19 @@
               "maxDrawdown": 23.71822481908396
             },
             "inSampleBaseline": {
-              "winRate": 40.01203638302878,
-              "avgReturn": 0.10527796585878274,
-              "count": 41.733333333333334
+              "winRate": 41.333104782527606,
+              "avgReturn": 0.2518336997303602,
+              "count": 41.44444444444444
             },
             "outOfSampleBaseline": {
-              "winRate": 37.93593301952547,
-              "avgReturn": -0.07651516366768386,
-              "count": 18.166666666666668
+              "winRate": 37.773937822189055,
+              "avgReturn": -0.14775582925016145,
+              "count": 17.122222222222224
             },
-            "checkedAt": "2026-12-30T14:13:30.745Z"
+            "checkedAt": "2026-12-31T14:26:49.740Z"
           },
           "hybrid_confluence@1D": {
-            "validated": false,
+            "validated": true,
             "exploratory": false,
             "strategyId": "hybrid_confluence",
             "label": "Ibrido custom: trend + momentum + filtro esaurimento",
@@ -2906,16 +2906,16 @@
               "maxDrawdown": 13.676861343587898
             },
             "inSampleBaseline": {
-              "winRate": 41.55339461620934,
-              "avgReturn": 0.16672981397716483,
-              "count": 33.27777777777778
+              "winRate": 39.8108149006965,
+              "avgReturn": 0.09121112809289822,
+              "count": 34.41111111111111
             },
             "outOfSampleBaseline": {
-              "winRate": 37.34554970027108,
-              "avgReturn": -0.13840567071382562,
-              "count": 14.966666666666667
+              "winRate": 37.302787622374154,
+              "avgReturn": -0.18101253161243416,
+              "count": 15.21111111111111
             },
-            "checkedAt": "2026-12-30T14:13:30.776Z"
+            "checkedAt": "2026-12-31T14:26:49.757Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -2941,16 +2941,16 @@
               "maxDrawdown": 11.833091822558277
             },
             "inSampleBaseline": {
-              "winRate": 39.720739065345846,
-              "avgReturn": 0.12781289562470505,
-              "count": 37.833333333333336
+              "winRate": 40.66073321964219,
+              "avgReturn": 0.14374427691449956,
+              "count": 37.32222222222222
             },
             "outOfSampleBaseline": {
-              "winRate": 37.36868948659678,
-              "avgReturn": -0.14802564594776968,
-              "count": 16.944444444444443
+              "winRate": 36.25994463305079,
+              "avgReturn": -0.183179017784997,
+              "count": 16.444444444444443
             },
-            "checkedAt": "2026-12-30T14:13:30.780Z"
+            "checkedAt": "2026-12-31T14:26:49.761Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -2958,9 +2958,9 @@
             "strategyId": "engulfing",
             "label": "Pattern Engulfing (candela)",
             "timeframe": "1D",
-            "count": 36,
-            "winRate": 23.076923076923077,
-            "avgReturn": -0.8140698344315985,
+            "count": 37,
+            "winRate": 28.57142857142857,
+            "avgReturn": -0.44979921865268047,
             "inSample": {
               "count": 23,
               "winRate": 60.86956521739131,
@@ -2969,23 +2969,23 @@
               "maxDrawdown": 6.447362970829255
             },
             "outOfSample": {
-              "count": 13,
-              "winRate": 23.076923076923077,
-              "avgReturn": -0.8140698344315985,
-              "totalReturn": -10.58290784761078,
+              "count": 14,
+              "winRate": 28.57142857142857,
+              "avgReturn": -0.44979921865268047,
+              "totalReturn": -6.2971890611375265,
               "maxDrawdown": 12.182906321731874
             },
             "inSampleBaseline": {
-              "winRate": 41.03746233954161,
-              "avgReturn": 0.31374854708014827,
-              "count": 21.92222222222222
+              "winRate": 39.118945859668806,
+              "avgReturn": 0.15318044443642118,
+              "count": 21.233333333333334
             },
             "outOfSampleBaseline": {
-              "winRate": 36.211296419629754,
-              "avgReturn": -0.2548391286514139,
-              "count": 9.833333333333334
+              "winRate": 37.732586948273216,
+              "avgReturn": -0.14921324656357154,
+              "count": 9.588888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.781Z"
+            "checkedAt": "2026-12-31T14:26:49.762Z"
           }
         }
       },
@@ -3015,16 +3015,16 @@
               "maxDrawdown": 181.61523053928062
             },
             "inSampleBaseline": {
-              "winRate": 44.890006246760514,
-              "avgReturn": 0.21236675621444706,
-              "count": 96.58888888888889
+              "winRate": 45.18213398439602,
+              "avgReturn": 0.29119870057553027,
+              "count": 95.4
             },
             "outOfSampleBaseline": {
-              "winRate": 40.45423133169398,
-              "avgReturn": 0.053047951030722316,
-              "count": 39.75555555555555
+              "winRate": 41.520409894853756,
+              "avgReturn": 0.04820395653753588,
+              "count": 40.28888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.639Z"
+            "checkedAt": "2026-12-31T14:26:49.617Z"
           },
           "macd_cross@1D": {
             "validated": false,
@@ -3050,16 +3050,16 @@
               "maxDrawdown": 139.24413974202184
             },
             "inSampleBaseline": {
-              "winRate": 44.274709727733146,
-              "avgReturn": 0.20213729672866887,
-              "count": 90.03333333333333
+              "winRate": 43.56642815348566,
+              "avgReturn": 0.1548714009818073,
+              "count": 90.15555555555555
             },
             "outOfSampleBaseline": {
-              "winRate": 40.898239259069115,
-              "avgReturn": 0.015370254188000773,
-              "count": 38.03333333333333
+              "winRate": 41.233190886868634,
+              "avgReturn": 0.09427718857989736,
+              "count": 38.24444444444445
             },
-            "checkedAt": "2026-12-30T14:13:30.665Z"
+            "checkedAt": "2026-12-31T14:26:49.644Z"
           },
           "bollinger_reversion@1D": {
             "validated": true,
@@ -3085,16 +3085,16 @@
               "maxDrawdown": 0
             },
             "inSampleBaseline": {
-              "winRate": 45.174429053115816,
-              "avgReturn": 0.22579731945908077,
-              "count": 16.433333333333334
+              "winRate": 42.518275124864154,
+              "avgReturn": 0.18600735008430616,
+              "count": 16.511111111111113
             },
             "outOfSampleBaseline": {
-              "winRate": 42.07951616284949,
-              "avgReturn": 0.1677475911435689,
-              "count": 6.888888888888889
+              "winRate": 42.262465929132595,
+              "avgReturn": 0.0024773484634313084,
+              "count": 7.188888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.668Z"
+            "checkedAt": "2026-12-31T14:26:49.647Z"
           },
           "donchian_breakout@1D": {
             "validated": false,
@@ -3120,16 +3120,16 @@
               "maxDrawdown": 15.7993860561241
             },
             "inSampleBaseline": {
-              "winRate": 44.62218281361418,
-              "avgReturn": 0.24072345642775322,
-              "count": 29.333333333333332
+              "winRate": 43.32179282454763,
+              "avgReturn": 0.0923473629753415,
+              "count": 28.477777777777778
             },
             "outOfSampleBaseline": {
-              "winRate": 40.56043620504406,
-              "avgReturn": 0.0612079122197448,
-              "count": 12.71111111111111
+              "winRate": 38.64780513413125,
+              "avgReturn": -0.048451986863679096,
+              "count": 12.544444444444444
             },
-            "checkedAt": "2026-12-30T14:13:30.671Z"
+            "checkedAt": "2026-12-31T14:26:49.649Z"
           },
           "hybrid_confluence@1D": {
             "validated": false,
@@ -3155,16 +3155,16 @@
               "maxDrawdown": 129.94379677455004
             },
             "inSampleBaseline": {
-              "winRate": 43.49706326738857,
-              "avgReturn": 0.13037401967964998,
-              "count": 70.3
+              "winRate": 43.15706679927694,
+              "avgReturn": 0.03301638579238732,
+              "count": 69.53333333333333
             },
             "outOfSampleBaseline": {
-              "winRate": 40.48823967199761,
-              "avgReturn": 0.030405242414583197,
-              "count": 29.9
+              "winRate": 39.37824340656505,
+              "avgReturn": -0.031455319235851084,
+              "count": 30.944444444444443
             },
-            "checkedAt": "2026-12-30T14:13:30.691Z"
+            "checkedAt": "2026-12-31T14:26:49.680Z"
           },
           "volume_breakout@1D": {
             "validated": false,
@@ -3190,16 +3190,16 @@
               "maxDrawdown": 5.392151821214112
             },
             "inSampleBaseline": {
-              "winRate": 44.68408708515623,
-              "avgReturn": 0.3206810108292457,
-              "count": 23.977777777777778
+              "winRate": 44.817939187736364,
+              "avgReturn": 0.3903114504202524,
+              "count": 24.377777777777776
             },
             "outOfSampleBaseline": {
-              "winRate": 43.18847792036199,
-              "avgReturn": 0.13290494491539806,
-              "count": 10.344444444444445
+              "winRate": 42.23177919527249,
+              "avgReturn": 0.013861852755009792,
+              "count": 10.944444444444445
             },
-            "checkedAt": "2026-12-30T14:13:30.695Z"
+            "checkedAt": "2026-12-31T14:26:49.684Z"
           },
           "engulfing@1D": {
             "validated": false,
@@ -3225,16 +3225,16 @@
               "maxDrawdown": 5.921563053534357
             },
             "inSampleBaseline": {
-              "winRate": 48.17269150602485,
-              "avgReturn": 0.2798286760346839,
-              "count": 8.177777777777777
+              "winRate": 44.886823053489714,
+              "avgReturn": 0.4091112565535316,
+              "count": 7.688888888888889
             },
             "outOfSampleBaseline": {
-              "winRate": 45.277777777777786,
-              "avgReturn": 0.3421342154534966,
-              "count": 3.6666666666666665
+              "winRate": 41.43783068783069,
+              "avgReturn": 0.3637493718723214,
+              "count": 3.588888888888889
             },
-            "checkedAt": "2026-12-30T14:13:30.697Z"
+            "checkedAt": "2026-12-31T14:26:49.686Z"
           }
         }
       }
@@ -5239,7 +5239,6 @@
     "CCP.L": {
       "1D": {
         "closes": [
-          235,
           245,
           238,
           243,
@@ -5388,10 +5387,10 @@
           185,
           185,
           185,
-          187
+          185,
+          185
         ],
         "dates": [
-          "2026-06-01",
           "2026-06-02",
           "2026-06-03",
           "2026-06-04",
@@ -5540,17 +5539,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-01",
-            "open": 235,
-            "high": 240,
-            "low": 230,
-            "close": 235,
-            "volume": 3659
-          },
           {
             "date": "2026-06-02",
             "open": 235,
@@ -6737,20 +6729,27 @@
           },
           {
             "date": "2026-12-30",
-            "open": 190,
+            "open": 185,
             "high": 190,
             "low": 180,
-            "close": 187,
-            "volume": 3029
+            "close": 185,
+            "volume": 3037
+          },
+          {
+            "date": "2026-12-31",
+            "open": 187,
+            "high": 190,
+            "low": 180,
+            "close": 185,
+            "volume": 1103
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:29.724Z"
+        "fetchedAt": "2026-12-31T14:26:48.762Z"
       }
     },
     "MANU": {
       "1D": {
         "closes": [
-          22.219999313354492,
           20.09000015258789,
           21.010000228881836,
           21.81999969482422,
@@ -6899,10 +6898,10 @@
           22.600000381469727,
           22.530000686645508,
           21.790000915527344,
-          22.059999465942383
+          22.059999465942383,
+          22.010000228881836
         ],
         "dates": [
-          "2026-05-27",
           "2026-05-28",
           "2026-05-29",
           "2026-06-01",
@@ -7051,17 +7050,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "candles": [
-          {
-            "date": "2026-05-27",
-            "open": 20.489999771118164,
-            "high": 22.940000534057617,
-            "low": 20.489999771118164,
-            "close": 22.219999313354492,
-            "volume": 1098100
-          },
           {
             "date": "2026-05-28",
             "open": 21.75,
@@ -8253,9 +8245,17 @@
             "low": 21.579999923706055,
             "close": 22.059999465942383,
             "volume": 708300
+          },
+          {
+            "date": "2026-12-30",
+            "open": 22.200000762939453,
+            "high": 22.200000762939453,
+            "low": 21.520000457763672,
+            "close": 22.010000228881836,
+            "volume": 223100
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:29.843Z"
+        "fetchedAt": "2026-12-31T14:26:48.967Z"
       }
     },
     "SSL.MI": {
@@ -8410,7 +8410,7 @@
           2.369999885559082,
           2.5,
           2.5199999809265137,
-          2.549999952316284
+          2.640000104904175
         ],
         "dates": [
           "2026-06-02",
@@ -9760,13 +9760,13 @@
           {
             "date": "2026-12-30",
             "open": 2.5299999713897705,
-            "high": 2.5999999046325684,
+            "high": 2.640000104904175,
             "low": 2.509999990463257,
-            "close": 2.549999952316284,
-            "volume": 204697
+            "close": 2.640000104904175,
+            "volume": 418816
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:29.936Z"
+        "fetchedAt": "2026-12-31T14:26:49.050Z"
       }
     },
     "JUVE.MI": {
@@ -9921,7 +9921,7 @@
           1.6109999418258667,
           1.6299999952316284,
           1.7200000286102295,
-          1.680999994277954
+          1.6729999780654907
         ],
         "dates": [
           "2026-06-02",
@@ -11273,17 +11273,16 @@
             "open": 1.7339999675750732,
             "high": 1.7610000371932983,
             "low": 1.6670000553131104,
-            "close": 1.680999994277954,
-            "volume": 1325049
+            "close": 1.6729999780654907,
+            "volume": 1752672
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.199Z"
+        "fetchedAt": "2026-12-31T14:26:49.228Z"
       }
     },
     "AJAX.AS": {
       "1D": {
         "closes": [
-          8.579999923706055,
           8.680000305175781,
           8.5600004196167,
           8.420000076293945,
@@ -11432,10 +11431,10 @@
           7.5,
           7.420000076293945,
           7.320000171661377,
-          7.400000095367432
+          7.340000152587891,
+          7
         ],
         "dates": [
-          "2026-06-03",
           "2026-06-04",
           "2026-06-05",
           "2026-06-08",
@@ -11584,17 +11583,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-03",
-            "open": 8.65999984741211,
-            "high": 8.65999984741211,
-            "low": 8.5,
-            "close": 8.579999923706055,
-            "volume": 1091
-          },
           {
             "date": "2026-06-04",
             "open": 8.779999732971191,
@@ -12784,11 +12776,19 @@
             "open": 7.360000133514404,
             "high": 7.460000038146973,
             "low": 7.260000228881836,
-            "close": 7.400000095367432,
-            "volume": 1919
+            "close": 7.340000152587891,
+            "volume": 2478
+          },
+          {
+            "date": "2026-12-31",
+            "open": 7.300000190734863,
+            "high": 7.300000190734863,
+            "low": 7,
+            "close": 7,
+            "volume": 9189
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.106Z"
+        "fetchedAt": "2026-12-31T14:26:49.138Z"
       }
     },
     "BVB.DE": {
@@ -14299,13 +14299,12 @@
             "volume": 105340
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.030Z"
+        "fetchedAt": "2026-12-31T14:26:49.313Z"
       }
     },
     "FENER.IS": {
       "1D": {
         "closes": [
-          4.309999942779541,
           4.079999923706055,
           3.950000047683716,
           3.9200000762939453,
@@ -14454,10 +14453,10 @@
           1.7200000286102295,
           1.8899999856948853,
           1.9199999570846558,
-          1.9900000095367432
+          1.9900000095367432,
+          2.140000104904175
         ],
         "dates": [
-          "2026-06-02",
           "2026-06-03",
           "2026-06-04",
           "2026-06-05",
@@ -14606,17 +14605,10 @@
           "2026-12-25",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-02",
-            "open": 4.340000152587891,
-            "high": 4.369999885559082,
-            "low": 4.079999923706055,
-            "close": 4.309999942779541,
-            "volume": 420507882
-          },
           {
             "date": "2026-06-03",
             "open": 4.389999866485596,
@@ -15804,19 +15796,26 @@
           {
             "date": "2026-12-30",
             "open": 1.9199999570846558,
-            "high": 2.009999990463257,
+            "high": 2.0399999618530273,
             "low": 1.9199999570846558,
             "close": 1.9900000095367432,
-            "volume": 76408152
+            "volume": 109788838
+          },
+          {
+            "date": "2026-12-31",
+            "open": 1.9900000095367432,
+            "high": 2.1700000762939453,
+            "low": 1.9700000286102295,
+            "close": 2.140000104904175,
+            "volume": 173810206
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.279Z"
+        "fetchedAt": "2026-12-31T14:26:49.410Z"
       }
     },
     "BJKAS.IS": {
       "1D": {
         "closes": [
-          1.7599999904632568,
           1.7799999713897705,
           1.6799999475479126,
           1.649999976158142,
@@ -15965,10 +15964,10 @@
           0.9300000071525574,
           1.0199999809265137,
           1.100000023841858,
-          1.1799999475479126
+          1.149999976158142,
+          1.2599999904632568
         ],
         "dates": [
-          "2026-06-02",
           "2026-06-03",
           "2026-06-04",
           "2026-06-05",
@@ -16117,17 +16116,10 @@
           "2026-12-25",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-02",
-            "open": 1.6100000143051147,
-            "high": 1.7599999904632568,
-            "low": 1.5800000429153442,
-            "close": 1.7599999904632568,
-            "volume": 200569011
-          },
           {
             "date": "2026-06-03",
             "open": 1.8300000429153442,
@@ -17315,19 +17307,26 @@
           {
             "date": "2026-12-30",
             "open": 1.100000023841858,
-            "high": 1.190000057220459,
+            "high": 1.2000000476837158,
             "low": 1.090000033378601,
-            "close": 1.1799999475479126,
-            "volume": 102842225
+            "close": 1.149999976158142,
+            "volume": 141363230
+          },
+          {
+            "date": "2026-12-31",
+            "open": 1.149999976158142,
+            "high": 1.2599999904632568,
+            "low": 1.1299999952316284,
+            "close": 1.2599999904632568,
+            "volume": 121426554
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.469Z"
+        "fetchedAt": "2026-12-31T14:26:49.504Z"
       }
     },
     "GSRAY.IS": {
       "1D": {
         "closes": [
-          1.0800000429153442,
           1.1200000047683716,
           1.100000023841858,
           1.090000033378601,
@@ -17476,10 +17475,10 @@
           0.6399999856948853,
           0.6700000166893005,
           0.6700000166893005,
-          0.6899999976158142
+          0.6700000166893005,
+          0.7099999785423279
         ],
         "dates": [
-          "2026-06-02",
           "2026-06-03",
           "2026-06-04",
           "2026-06-05",
@@ -17628,17 +17627,10 @@
           "2026-12-25",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-02",
-            "open": 1.0700000524520874,
-            "high": 1.100000023841858,
-            "low": 1.059999942779541,
-            "close": 1.0800000429153442,
-            "volume": 238834777
-          },
           {
             "date": "2026-06-03",
             "open": 1.0800000429153442,
@@ -18828,17 +18820,24 @@
             "open": 0.6600000262260437,
             "high": 0.6899999976158142,
             "low": 0.6600000262260437,
-            "close": 0.6899999976158142,
-            "volume": 69519861
+            "close": 0.6700000166893005,
+            "volume": 89335801
+          },
+          {
+            "date": "2026-12-31",
+            "open": 0.6800000071525574,
+            "high": 0.7099999785423279,
+            "low": 0.6700000166893005,
+            "close": 0.7099999785423279,
+            "volume": 135928978
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.387Z"
+        "fetchedAt": "2026-12-31T14:26:49.592Z"
       }
     },
     "SLBEN.LS": {
       "1D": {
         "closes": [
-          7.260000228881836,
           7.179999828338623,
           7.019999980926514,
           7.239999771118164,
@@ -18987,10 +18986,10 @@
           6.400000095367432,
           6.380000114440918,
           6.400000095367432,
+          6.340000152587891,
           6.400000095367432
         ],
         "dates": [
-          "2026-06-03",
           "2026-06-04",
           "2026-06-05",
           "2026-06-08",
@@ -19139,17 +19138,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-03",
-            "open": 7.300000190734863,
-            "high": 7.300000190734863,
-            "low": 7,
-            "close": 7.260000228881836,
-            "volume": 1226
-          },
           {
             "date": "2026-06-04",
             "open": 7.019999980926514,
@@ -20336,20 +20328,27 @@
           },
           {
             "date": "2026-12-30",
+            "open": 6.380000114440918,
+            "high": 6.400000095367432,
+            "low": 6.260000228881836,
+            "close": 6.340000152587891,
+            "volume": 319
+          },
+          {
+            "date": "2026-12-31",
             "open": 6.400000095367432,
             "high": 6.400000095367432,
             "low": 6.260000228881836,
             "close": 6.400000095367432,
-            "volume": 264
+            "volume": 679
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.617Z"
+        "fetchedAt": "2026-12-31T14:26:49.911Z"
       }
     },
     "FCP.LS": {
       "1D": {
         "closes": [
-          3.119999885559082,
           3.259999990463257,
           3.240000009536743,
           3.200000047683716,
@@ -20498,10 +20497,10 @@
           2.5999999046325684,
           2.5,
           2.5,
+          2.5,
           2.5999999046325684
         ],
         "dates": [
-          "2026-06-03",
           "2026-06-04",
           "2026-06-05",
           "2026-06-08",
@@ -20650,17 +20649,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-03",
-            "open": 3.119999885559082,
-            "high": 3.119999885559082,
-            "low": 3.119999885559082,
-            "close": 3.119999885559082,
-            "volume": 282
-          },
           {
             "date": "2026-06-04",
             "open": 3,
@@ -21849,18 +21841,25 @@
             "date": "2026-12-30",
             "open": 2.5999999046325684,
             "high": 2.5999999046325684,
+            "low": 2.5,
+            "close": 2.5,
+            "volume": 548
+          },
+          {
+            "date": "2026-12-31",
+            "open": 2.5999999046325684,
+            "high": 2.5999999046325684,
             "low": 2.5999999046325684,
             "close": 2.5999999046325684,
-            "volume": 29
+            "volume": 434
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.541Z"
+        "fetchedAt": "2026-12-31T14:26:49.832Z"
       }
     },
     "TSPOR.IS": {
       "1D": {
         "closes": [
-          0.9599999785423279,
           0.949999988079071,
           0.949999988079071,
           0.949999988079071,
@@ -22009,10 +22008,10 @@
           0.6700000166893005,
           0.6899999976158142,
           0.6800000071525574,
-          0.7099999785423279
+          0.699999988079071,
+          0.7300000190734863
         ],
         "dates": [
-          "2026-06-02",
           "2026-06-03",
           "2026-06-04",
           "2026-06-05",
@@ -22161,17 +22160,10 @@
           "2026-12-25",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-02",
-            "open": 0.9599999785423279,
-            "high": 0.9700000286102295,
-            "low": 0.9399999976158142,
-            "close": 0.9599999785423279,
-            "volume": 302529823
-          },
           {
             "date": "2026-06-03",
             "open": 0.9599999785423279,
@@ -23361,17 +23353,24 @@
             "open": 0.6800000071525574,
             "high": 0.7200000286102295,
             "low": 0.6800000071525574,
-            "close": 0.7099999785423279,
-            "volume": 116003468
+            "close": 0.699999988079071,
+            "volume": 138424335
+          },
+          {
+            "date": "2026-12-31",
+            "open": 0.699999988079071,
+            "high": 0.75,
+            "low": 0.699999988079071,
+            "close": 0.7300000190734863,
+            "volume": 169525380
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.780Z"
+        "fetchedAt": "2026-12-31T14:26:49.761Z"
       }
     },
     "SCP.LS": {
       "1D": {
         "closes": [
-          0.9549999833106995,
           0.9599999785423279,
           0.9649999737739563,
           0.9549999833106995,
@@ -23520,10 +23519,10 @@
           0.9150000214576721,
           0.9150000214576721,
           0.949999988079071,
+          0.9150000214576721,
           0.9150000214576721
         ],
         "dates": [
-          "2026-06-03",
           "2026-06-04",
           "2026-06-05",
           "2026-06-08",
@@ -23672,17 +23671,10 @@
           "2026-12-24",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2026-12-31"
         ],
         "candles": [
-          {
-            "date": "2026-06-03",
-            "open": 0.9549999833106995,
-            "high": 0.9549999833106995,
-            "low": 0.9549999833106995,
-            "close": 0.9549999833106995,
-            "volume": 0
-          },
           {
             "date": "2026-06-04",
             "open": 0.9599999785423279,
@@ -24874,11 +24866,19 @@
             "low": 0.9150000214576721,
             "close": 0.9150000214576721,
             "volume": 23
+          },
+          {
+            "date": "2026-12-31",
+            "open": 0.9150000214576721,
+            "high": 0.9150000214576721,
+            "low": 0.9150000214576721,
+            "close": 0.9150000214576721,
+            "volume": 51
           }
         ],
-        "fetchedAt": "2026-12-30T14:13:30.695Z"
+        "fetchedAt": "2026-12-31T14:26:49.684Z"
       }
     }
   },
-  "updatedAt": "2026-12-31T00:05:04.428Z"
+  "updatedAt": "2026-12-31T14:26:51.397Z"
 }
