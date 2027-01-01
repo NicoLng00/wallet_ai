@@ -3322,6 +3322,10 @@
             {
               "returnPct": -0.10911066827900122,
               "at": "2026-12-31T21:00:00.824Z"
+            },
+            {
+              "returnPct": 0.06880067968352273,
+              "at": "2027-01-01T09:39:14.961Z"
             }
           ]
         }
@@ -3827,22 +3831,6 @@
     },
     "tradeEpisodes": {
       "bollinger_reversion@1D": [
-        {
-          "tradeId": "SIM-7658822",
-          "symbol": "SLBEN.LS",
-          "returnPct": -0.028195937561275215,
-          "outcomeTag": "forced_loss",
-          "snapshot": {
-            "strategyKey": "bollinger_reversion@1D",
-            "entryPrice": 6.516026739082288,
-            "confidence": 85,
-            "score": 90,
-            "tier": "forced",
-            "volatilityRegime": "normal",
-            "aiEngine": "gemini"
-          },
-          "at": "2026-10-17T06:14:18.822Z"
-        },
         {
           "tradeId": "SIM-5437250",
           "symbol": "SLBEN.LS",
@@ -4626,6 +4614,22 @@
             "aiEngine": "gemini"
           },
           "at": "2026-12-31T21:00:00.825Z"
+        },
+        {
+          "tradeId": "SIM-6354962",
+          "symbol": "BVB.DE",
+          "returnPct": 0.06880067968352273,
+          "outcomeTag": "forced_win",
+          "snapshot": {
+            "strategyKey": "bollinger_reversion@1D",
+            "entryPrice": 3.188866511522922,
+            "confidence": 57,
+            "score": 78,
+            "tier": "forced",
+            "volatilityRegime": "normal",
+            "aiEngine": "gemini"
+          },
+          "at": "2027-01-01T09:39:14.962Z"
         }
       ],
       "engulfing@1D": [
@@ -5170,13 +5174,12 @@
           "version": 1,
           "strategyKey": "bollinger_reversion@1D",
           "failureMode": "forced_loss",
-          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di bollinger_reversion@1D, 6 (75%) hanno chiuso in perdita (rendimento medio -0.48%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
+          "statement": "Negli ultimi 8 trade forzati (fallback giornaliero) di bollinger_reversion@1D, 5 (63%) hanno chiuso in perdita (rendimento medio -0.15%) — atteso: qui non c'è nemmeno una direzione tecnica letta il giorno dell'ingresso, solo la garanzia di un episodio quotidiano per il Learning Loop. Concentrato in volatilità normale.",
           "dominantRegime": "normal",
           "sampleSize": 8,
-          "occurrences": 6,
-          "avgReturn": -0.479,
+          "occurrences": 5,
+          "avgReturn": -0.151,
           "supportingTradeIds": [
-            "SIM-5369359",
             "SIM-1127092",
             "SIM-5119501",
             "SIM-4691152",
@@ -5186,7 +5189,7 @@
           "createdAt": "2026-09-13T06:22:03.691Z",
           "supersedes": null,
           "active": true,
-          "updatedAt": "2026-12-31T21:00:00.825Z"
+          "updatedAt": "2027-01-01T09:39:14.962Z"
         }
       ],
       "engulfing@1D": [
@@ -24885,5 +24888,5 @@
       }
     }
   },
-  "updatedAt": "2027-01-01T01:52:23.134Z"
+  "updatedAt": "2027-01-01T09:39:15.132Z"
 }
