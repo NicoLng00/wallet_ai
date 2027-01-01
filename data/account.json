@@ -95,10 +95,10 @@
       "NVDA": 127.55259224999999,
       "SPY": 684.26266785,
       "QQQ": 626.6677301999999,
-      "BTCUSD": 46512.94899,
+      "BTCUSD": 46785.36387,
       "TSLA": 368.88569115,
       "XAUUSD": 2612.4,
-      "ETHUSD": 1500.8924826,
+      "ETHUSD": 1518.30622545,
       "WTI": 72.8,
       "TLT": 73.58039415,
       "EURUSD": 1.0572109717354647,
@@ -4857,6 +4857,11 @@
   },
   "activity": [
     {
+      "title": "Autopilot: monitora",
+      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
+      "tag": "HOLD"
+    },
+    {
       "title": "Autopilot: chiude TSLA per limite di detenzione (6g) · apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "detail": "chiude TSLA per limite di detenzione (6g); apre TSLA forzato (nessun trade ancora oggi, score 90)",
       "tag": "AUTO"
@@ -5150,14 +5155,9 @@
       "title": "Autopilot (Gemini) sonda forzata (giornaliera): acquisto demo 0.003350 ORCL",
       "detail": "0,37 € · fill simulato 110,34 € · SIM-0037535",
       "tag": "PAPER"
-    },
-    {
-      "title": "Autopilot: monitora",
-      "detail": "46 titoli scansionati, nessun segnale sopra soglia confidenza 60%.",
-      "tag": "HOLD"
     }
   ],
   "autopilotMode": "coverage",
   "liveDataEnabled": true,
-  "updatedAt": "2027-01-01T01:50:26.754Z"
+  "updatedAt": "2027-01-01T09:29:22.065Z"
 }
